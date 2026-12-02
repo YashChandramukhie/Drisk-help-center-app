@@ -1,0 +1,157 @@
+{
+    "id":  "understand-vendor-risk-scores",
+    "slug":  "understand-vendor-risk-scores",
+    "collectionId":  "third-party-risk-management",
+    "type":  "concept",
+    "title":  "Understand vendor risk scores",
+    "summary":  "Vendor risk scores help organise assessment results and support decisions about review and follow-up.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Vendor risk scores help organise assessment results and support decisions about review and follow-up."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Interpret each score using its defined calculation method. A questionnaire score, a vendor criticality rating, and a residual-risk assessment may describe different things."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY BEFORE PUBLICATION: Which scores DRisk provides and how each is calculated.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Identify what the score represents",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Which assessment or information produced the result.",
+                                                          "Whether it represents an individual assessment or the overall vendor.",
+                                                          "Whether a higher value means greater risk or a more favourable result.",
+                                                          "Whether the result is complete, provisional, or manually adjusted.",
+                                                          "When the assessment was performed."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Actual score names, direction, units, and displayed metadata.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "How DRisk calculates the score",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[INSERT VERIFIED METHOD: Document inputs, weights, calculation rules, rating thresholds, and rounding.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm how the method handles:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Unanswered questions.",
+                                                          "Responses marked not applicable.",
+                                                          "Questions requiring manual review.",
+                                                          "Missing supporting evidence.",
+                                                          "Multiple assessments.",
+                                                          "Changes to responses or scoring configuration."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Do not assume an unanswered question has a neutral or zero-risk value."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TP-04-A: Demonstration score and its confirmed explanation.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Understand the rating",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[INSERT VERIFIED TABLE: Include each rating, its range, meaning, and colour.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Document whether thresholds are fixed or configurable and whether users can override a calculated result."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Scores from different questionnaires may not be directly comparable unless their methods support that comparison."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Use the result",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the score alongside the serviceâ€™s importance, supporting information, unresolved findings, and organisational acceptance criteria."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A favourable score does not guarantee that a vendor is secure or suitable. A completed assessment also does not automatically authorise the relationship."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Whether DRisk links scores to approval decisions or follow-up requirements.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common questions",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Why did the score change?Check response changes, reassessment, manual decisions, and the verified recalculation rules."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Why is no score displayed?Check assessment completeness, required review steps, and whether that assessment supports scoring."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Can the score be compared with another vendor?Check that both results use comparable criteria, scope, and assessment methods."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "TP-03 â€” Send a vendor assessment questionnaire",
+                                                          "TP-05 â€” Schedule periodic vendor reviews",
+                                                          "TP-06 â€” Link vendor findings to a Jira or ServiceNow ticket"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

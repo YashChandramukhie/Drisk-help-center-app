@@ -1,0 +1,214 @@
+{
+    "id":  "invite-edit-and-deactivate-users",
+    "slug":  "invite-edit-and-deactivate-users",
+    "collectionId":  "users-and-administration",
+    "type":  "instructional",
+    "title":  "Invite, Edit and Deactivate Users",
+    "summary":  "This article explains how authorised users can invite new users, update existing user information and deactivate accounts that should no longer have access to DRisk.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "This article explains how authorised users can invite new users, update existing user information and deactivate accounts that should no longer have access to DRisk."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Applies to,",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Users authorised to invite, edit or deactivate accounts through User Management."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you start",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "You have permission to perform the required user-management action.",
+                                                          "You have identified the correct person and account.",
+                                                          "For invitations, you have the personâ€™s correct business email address and agreed role and department.",
+                                                          "For access changes or deactivation, you have the required organisational approval.",
+                                                          "You have identified any responsibilities that need to be reassigned before access is removed."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Invite a user",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open User Management.",
+                                                          "Select Users.",
+                                                          "Select Invite user or the equivalent option.",
+                                                          "Enter the userâ€™s name and business email address.",
+                                                          "Select the appropriate department.",
+                                                          "Assign the required role.",
+                                                          "Review the information entered.",
+                                                          "Send the invitation."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The invited user receives an email with instructions for completing registration. If the invitation does not arrive, follow the troubleshooting guidance below."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Edit a user",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open User Management.",
+                                                          "Select Users.",
+                                                          "Locate the required user.",
+                                                          "Open the user record.",
+                                                          "Select Edit.",
+                                                          "Update the relevant editable fields. Check that the changes apply to the correct user.",
+                                                          "Review the changes.",
+                                                          "Save the user record."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Changes to roles or permissions should follow the organisationâ€™s access-approval process."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Deactivate a user",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Deactivate an account when the user no longer requires DRisk access. Follow your organisationâ€™s access-removal process and arrange reassignment of outstanding responsibilities where necessary."
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open the required user record.",
+                                                          "Select Deactivate.",
+                                                          "Review the confirmation message.",
+                                                          "Confirm the deactivation.",
+                                                          "Verify that the userâ€™s status has changed."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "After deactivation, check the account status and confirm that access has been removed as expected. Follow your organisationâ€™s procedures for retaining historical records and reassigning outstanding work."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The invitation was not received",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Confirm the email address.",
+                                                          "Ask the user to check their spam folder.",
+                                                          "Resend the invitation if supported.",
+                                                          "Check whether the organisationâ€™s email controls blocked it."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The user already exists",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Search the Users list using the personâ€™s email address and review the existing account before sending another invitation. Contact an authorised administrator if you are unsure how to proceed."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "A role or department is unavailable",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm that the role or department has been created and that you have permission to assign it."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The account cannot be deactivated",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Read any message displayed and confirm that you have permission to deactivate the account. If DRisk identifies outstanding responsibilities or another restriction, follow the instructions provided. Contact your organisationâ€™s DRisk administrator if the issue remains unresolved."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Next steps",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "After inviting or editing a user",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "For new users, confirm that registration has been completed.",
+                                                          "Review the assigned role and department.",
+                                                          "Confirm that access matches the userâ€™s agreed responsibilities."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "After deactivating a user",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Confirm the updated account status.",
+                                                          "Check that outstanding responsibilities have been reassigned as required."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "AD-01 â€” Understand users, roles and permissions",
+                                                          "GS-03 â€” Sign in and reset your password",
+                                                          "GS-05 â€” Your first 30 days: quick-start checklist",
+                                                          "AD-03 â€” Change a userâ€™s role"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

@@ -1,0 +1,229 @@
+{
+    "id":  "supported-frameworks-and-versions",
+    "slug":  "supported-frameworks-and-versions",
+    "collectionId":  "frameworks-scoping-and-controls",
+    "type":  "concept",
+    "title":  "Supported Frameworks and Versions",
+    "summary":  "This article identifies the compliance frameworks and versions currently supported by DRisk.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "This article identifies the compliance frameworks and versions currently supported by DRisk."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Framework availability may depend on:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Organisation subscription plan",
+                                                          "Product configuration",
+                                                          "Customer region",
+                                                          "Framework licensing",
+                                                          "DRisk release version"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Always confirm the framework name and version before beginning compliance work."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Supported framework catalogue",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Complete this table using information confirmed by the product owner."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "This table must not be treated as confirmation that every listed framework is currently available."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Framework version information",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Frameworks may be revised, amended or replaced. DRisk should clearly identify:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Framework name",
+                                                          "Issuing organisation",
+                                                          "Supported version or publication year",
+                                                          "Amendment or revision information",
+                                                          "Availability status",
+                                                          "Transition information",
+                                                          "Date the DRisk content was last reviewed"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Organisations remain responsible for determining which version applies to their certification, contractual or regulatory obligations."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Availability statuses",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "DRisk may classify frameworks using statuses such as:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use only the statuses actually supported by DRisk."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Subscription availability",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Access to a framework may depend on the organisationâ€™s subscription plan."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Before selecting one:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open the DRisk framework catalogue.",
+                                                          "Locate the required framework.",
+                                                          "Review its version and availability.",
+                                                          "Confirm whether it is included in the organisationâ€™s plan.",
+                                                          "Contact the DRisk account representative if access is unavailable."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Framework updates",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "When DRisk introduces a new framework version, the organisation should review:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Changes to requirements",
+                                                          "Existing control mappings",
+                                                          "Applicability decisions",
+                                                          "Evidence expectations",
+                                                          "Compliance scope",
+                                                          "Readiness calculations",
+                                                          "Statement of Applicability",
+                                                          "Audit plans",
+                                                          "Transition deadlines"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Existing records should not be migrated to a new framework version without appropriate review and approval."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Licensing and official content",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Some standards and framework materials are protected by copyright or licensing restrictions."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "DRisk should reproduce official requirement or control text only where the necessary permission or licence exists. Where DRisk provides a summary, it should not be treated as a replacement for an authorised copy of the original publication."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "View and select a compliance framework",
+                                                          "Add another framework to your account",
+                                                          "Understand framework requirements",
+                                                          "Define your compliance scope",
+                                                          "Reuse controls across frameworks"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Visuals required",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "One optional screenshot:"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[Screenshot: Framework catalogue showing framework names, versions and availability]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Information to confirm before publication",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Complete list of supported frameworks",
+                                                          "Exact supported versions",
+                                                          "Issuing organisations",
+                                                          "Availability by subscription plan",
+                                                          "Frameworks in development or limited release",
+                                                          "Deprecated or archived versions",
+                                                          "Framework-content licensing position",
+                                                          "Update and migration process",
+                                                          "Date each framework was last reviewed",
+                                                          "Team responsible for maintaining framework content",
+                                                          "Whether customers are notified about version changes"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "What you should add or change",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Obtain the official framework catalogue from the product owner.",
+                                                          "Confirm every version before replacing â€œTo be confirmed.â€",
+                                                          "Remove any framework not currently supported.",
+                                                          "Add the applicable plan or availability status.",
+                                                          "Confirm framework names and capitalisation.",
+                                                          "Add a â€œLast reviewedâ€ date after formal verification.",
+                                                          "Test the framework catalogue against what appears in DRisk.",
+                                                          "Report missing, duplicated, outdated or incorrectly labelled frameworks as QA defects."
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

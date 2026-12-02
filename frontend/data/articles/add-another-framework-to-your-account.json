@@ -1,0 +1,221 @@
+{
+    "id":  "add-another-framework-to-your-account",
+    "slug":  "add-another-framework-to-your-account",
+    "collectionId":  "frameworks-scoping-and-controls",
+    "type":  "instructional",
+    "title":  "Add another framework to your account",
+    "summary":  "There are two ways to add a framework:",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "There are two ways to add a framework:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Choose the route appropriate to your organisationâ€™s needs."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you start",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm the required framework, version and organisational approval."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Catalogue access and framework limits depend on the organisationâ€™s plan. Contact your administrator if you are unsure about availability."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Option A: Request a catalogue framework",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open Compliance Management â†’ Framework Catalog.",
+                                                          "Search for the required framework.",
+                                                          "Review its name, version, publisher and description.",
+                                                          "Check its access status.",
+                                                          "Select Request access where available."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The request is sent directly; there is no separate request form in the inspected implementation."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A DRisk operator reviews the request. Approval then starts the framework import."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the framework and its access status before requesting it."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Track the request",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Return to Framework Catalog and check the card."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check the catalogue for progress rather than relying on a notification."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Cancel a pending request",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Where Cancel is available:",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select Cancel on the framework card.",
+                                                          "Review Cancel framework request.",
+                                                          "Select Cancel request, or Keep request to retain it."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Only pending requests can be cancelled through this action."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Verify the imported framework",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "After import completes, open Compliance Management â†’ Frameworks.",
+                                                          "Locate the framework.",
+                                                          "Open it and confirm its version and content.",
+                                                          "Review its controls or sections."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Some catalogue frameworks contain predefined controls. Others provide requirements and sections under which the organisation creates controls."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Follow the guidance displayed for the framework."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Option B: Create a custom framework",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open Compliance Management â†’ Frameworks.",
+                                                          "Select Add Framework.",
+                                                          "Complete the form.",
+                                                          "Select Add.",
+                                                          "Locate the new record and verify its details."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The name-and-version combination must be unique."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A custom framework starts empty. Creating it does not import catalogue requirements or controls. Open it and use the supported control-creation process where needed."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Create a custom framework record with the intended name and version."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Framework limit reached",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the message and contact your administrator. Use View your plan where offered."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The framework is already In use",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Open the existing framework from Frameworks."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "A request remains pending",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Contact your administrator or DRisk support for assistance with the request."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The import failed",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the displayed information. Use Request again where available, or contact support if the failure continues."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "A custom framework already exists",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check its name and version before creating another record."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "FW-01 â€” View and select a compliance framework",
+                                                          "FW-05 â€” Understand framework requirements",
+                                                          "FW-08 â€” Create a customer-defined control",
+                                                          "FW-13 â€” Supported frameworks and versions"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

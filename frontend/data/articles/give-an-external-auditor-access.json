@@ -1,0 +1,299 @@
+{
+    "id":  "give-an-external-auditor-access",
+    "slug":  "give-an-external-auditor-access",
+    "collectionId":  "audit-management",
+    "type":  "instructional",
+    "title":  "Give an External Auditor Access",
+    "summary":  "Article type: How-toCollection: Audit ManagementStatus: DraftVersion: 1.0",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Article type: How-toCollection: Audit ManagementStatus: DraftVersion: 1.0"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Overview",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "DRisk may allow an organisation to provide an external auditor with controlled access to Audit View."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Auditor access should be limited to the relevant audit, records and period. External auditors should not receive unnecessary access to the organisationâ€™s general DRisk workspace."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Applies to",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Audit administrators",
+                                                          "Compliance administrators",
+                                                          "GRC managers",
+                                                          "Users authorised to invite and manage external auditors"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you start",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The auditorâ€™s identity and business email address have been verified.",
+                                                          "The audit scope and period are approved.",
+                                                          "Audit View has been configured and previewed.",
+                                                          "Relevant records and evidence have been reviewed.",
+                                                          "The auditor requires access.",
+                                                          "Access dates and restrictions have been agreed.",
+                                                          "You have permission to invite external auditors."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Invite the auditor",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open Audit Management.",
+                                                          "Select the relevant audit.",
+                                                          "Open Auditors, Access or the equivalent section.",
+                                                          "Select Invite auditor.",
+                                                          "Enter the auditorâ€™s name and verified business email address.",
+                                                          "Assign the external-auditor role.",
+                                                          "Select the audit to which access applies.",
+                                                          "Set an expiry date, if supported.",
+                                                          "Review the permissions.",
+                                                          "Send the invitation."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[Screenshot: External-auditor invitation form]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Suggested caption: Verify the auditorâ€™s identity, audit and access period before sending the invitation."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Verify the access",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "After sending the invitation:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Confirm that the auditor appears in the access list.",
+                                                          "Review the invitation status.",
+                                                          "Confirm the assigned audit and role.",
+                                                          "Verify the expiry date.",
+                                                          "Check that the auditor can access only the intended Audit View.",
+                                                          "Confirm that unrelated modules and records remain unavailable."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Manage access during the audit",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "During the audit:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Monitor whether the invitation has been accepted.",
+                                                          "Respond to access problems through an authorised channel.",
+                                                          "Add records only after internal review.",
+                                                          "Review auditor requests and comments.",
+                                                          "Update access if the scope formally changes.",
+                                                          "Avoid granting broad administrator or organisation-level access."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Remove auditor access",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "When the audit ends:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open the auditâ€™s access settings.",
+                                                          "Locate the external auditor.",
+                                                          "Select Remove access, Deactivate or the equivalent option.",
+                                                          "Confirm the action.",
+                                                          "Verify that access has ended.",
+                                                          "Retain the audit activity records according to the organisationâ€™s retention requirements."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[Screenshot: Auditor-access list showing status and expiry]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The auditor does not receive the invitation",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm the email address, ask the auditor to check spam folders and resend the invitation if supported."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The invitation has expired",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Issue a new invitation after verifying that access is still authorised."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The auditor can access too much information",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Remove or suspend access immediately and report the issue according to the organisationâ€™s security and incident process."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The auditor cannot open selected evidence",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the evidence permissions and confirm that the item was included in Audit View."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The auditorâ€™s engagement ends early",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Remove access promptly rather than waiting for the original expiry date."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Next steps",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Confirm that the auditor activated the account.",
+                                                          "Monitor audit activity and requests.",
+                                                          "Review any findings or evidence requests.",
+                                                          "Export the audit trail where required.",
+                                                          "Remove access when the engagement is complete."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Prepare for an external audit using Audit View",
+                                                          "Review compliance readiness",
+                                                          "View and export the audit trail",
+                                                          "Invite, edit and deactivate users"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Visuals required",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Auditor-invitation form",
+                                                          "Permission or audit-selection screen",
+                                                          "Auditor-access list with status and expiry"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Information to confirm",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Whether auditors use a separate account type",
+                                                          "Mandatory invitation fields",
+                                                          "Whether invitations expire",
+                                                          "Whether access-expiry dates are supported",
+                                                          "Exact external-auditor permissions",
+                                                          "Whether multi-factor authentication is required",
+                                                          "Whether auditor activity is logged",
+                                                          "Whether access ends automatically",
+                                                          "Who may invite, update and remove auditors"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "What you should add or change",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Use only fictional auditor information in screenshots.",
+                                                          "Confirm the external-auditor role and permissions.",
+                                                          "Test access using a separate auditor test account.",
+                                                          "Attempt to access unrelated pages and direct URLs.",
+                                                          "Test expired, removed and deactivated access.",
+                                                          "Confirm that invitation and access actions appear in the audit trail.",
+                                                          "Report excessive access or access continuing after removal as critical QA defects."
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

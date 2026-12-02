@@ -1,0 +1,256 @@
+{
+    "id":  "submit-approve-or-request-changes-to-a-control",
+    "slug":  "submit-approve-or-request-changes-to-a-control",
+    "collectionId":  "frameworks-scoping-and-controls",
+    "type":  "instructional",
+    "title":  "Submit, approve or request changes to a control",
+    "summary":  "Select Save in the Add Control or Edit Control form to submit a control for approval.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Select Save in the Add Control or Edit Control form to submit a control for approval."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Reviewers act on assigned workflow tasks through My Tasks. The configured workflow determines the reviewers, available decisions and approval stages."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If no applicable approval workflow is configured, the control is approved automatically."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you start",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "You have selected the correct framework and control.",
+                                                          "Required fields are complete.",
+                                                          "The information accurately describes the control.",
+                                                          "Supporting documents are available where relevant.",
+                                                          "You are following your organisationâ€™s review process."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The person saving the control is its workflow preparer. There is no control-owner selection in this form."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "1. Submit the control",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open Compliance Management â†’ Frameworks.",
+                                                          "Open the required framework.",
+                                                          "Locate the control.",
+                                                          "Open its three-dot menu and select Edit.",
+                                                          "Review Base Details, SoA Details and Document Reference.",
+                                                          "Select Save."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "For a new control, complete the Add Control form and select Save."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "There is no separate Submit for Approval button in this control form. Save performs submission."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "To retain work without submitting it for control approval, select Save Draft. An applicability exclusion can follow its own approval process."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Select Save to submit the control, or Save Draft to retain a draft."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "2. Check Approval status",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Expand the saved controlâ€™s row and review Approval status."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A general save-success message does not establish which approval outcome occurred."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "3. Review an assigned control",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "As an assigned reviewer:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open My Tasks.",
+                                                          "Open the relevant control-approval task.",
+                                                          "Review the Compliance control preview.",
+                                                          "Check the description, classification, operational status and other available information.",
+                                                          "Review supporting information before deciding."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If you need to inspect the control separately, navigate through Frameworks and locate it by reference."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "4. Record a decision",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The available actions depend on the workflow step."
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select the appropriate action.",
+                                                          "Enter the requested comment.",
+                                                          "Confirm the decision."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Comments allow up to 200 characters. Whether a comment is mandatory depends on the workflow configuration and action."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Approval may require further reviewers or stages before the control reaches Approved. Allow time for processing, then refresh the control to check its status."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "5. Make corrections and resubmit",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Review the workflow comments or assigned revision task.",
+                                                          "Open the control through Frameworks â†’ Edit.",
+                                                          "Make the required corrections.",
+                                                          "Select Save.",
+                                                          "Check Approval status."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Depending on the workflow, resubmission may continue the existing process or start another approval."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If resubmission fails because a workflow remains open, contact the workflow administrator rather than repeatedly submitting."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Editing and re-approval",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "If the control is already Pending Approval, selecting Save is refused with:",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Control is already pending approval."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Complete the review process before revising the submitted information."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "An approved control can be edited. Selecting Save sends it through approval again, even if no fields were changed. Select Cancel after inspecting a record when no save is needed."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Approval status is separate from compliance status. Approval alone does not change the compliance score."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The control becomes Approved immediately",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "No applicable control-approval workflow may be configured. Ask the workflow administrator if this differs from the intended process."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Request Changes is unavailable",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The workflow step may not provide that action. Contact the workflow administrator if it is required."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Submission fails",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Read the error and check the controlâ€™s current status. The approval service or linked-risk checks may be unavailable."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The decision is not immediately reflected",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Allow time for processing and refresh the control. Report a persistent mismatch."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "FW-08 â€” Create a customer-defined control",
+                                                          "TW-02 â€” Set up an approval or escalation rule",
+                                                          "TW-03 â€” Track open and overdue tasks"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

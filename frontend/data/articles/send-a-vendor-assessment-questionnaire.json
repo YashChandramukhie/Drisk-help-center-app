@@ -1,0 +1,159 @@
+{
+    "id":  "send-a-vendor-assessment-questionnaire",
+    "slug":  "send-a-vendor-assessment-questionnaire",
+    "collectionId":  "third-party-risk-management",
+    "type":  "instructional",
+    "title":  "Send a vendor assessment questionnaire",
+    "summary":  "Send an appropriate questionnaire to collect information needed for a vendor assessment.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Send an appropriate questionnaire to collect information needed for a vendor assessment."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Choose questions relevant to the vendorâ€™s service, access, and relationship with your organisation. Review the responses and supporting information before making an assessment decision."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY BEFORE PUBLICATION: Questionnaire availability, supported delivery method, and external respondent access.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The vendor record exists.",
+                                                          "You have permission to create and send assessments.",
+                                                          "The intended recipient is correct and authorised to respond.",
+                                                          "The questionnaire is appropriate for the assessment.",
+                                                          "Any requested deadline has been agreed."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Template availability, customisation, respondent requirements, and assessment prerequisites.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Prepare the questionnaire",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open the vendor record.",
+                                                          "Select [VERIFY: create-assessment action].",
+                                                          "Choose [VERIFY: questionnaire or template].",
+                                                          "Review its questions and instructions.",
+                                                          "Complete the supported assessment details.",
+                                                          "Select the recipient and deadline where supported.",
+                                                          "Review the assessment before sending."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Whether questions can be edited, evidence can be requested, and changes affect only this assessment or the underlying template.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TP-03-A: Questionnaire selection and assessment setup.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Send and track the assessment",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select [VERIFY: send/invite action].",
+                                                          "Review the recipient and any message shown.",
+                                                          "Confirm the submission.",
+                                                          "Check [VERIFY: delivery or assessment-status location].",
+                                                          "Monitor progress using the supported view.",
+                                                          "Review submitted responses and request clarification through the confirmed process."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Delivery channels, authentication, invitation expiry, reminders, resubmission, and exact status names.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TP-03-B: Recipient confirmation without real contact details.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TP-03-C: Demonstration assessment progress.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Expected result",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The questionnaire has been issued through the supported method, and its progress can be checked."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Distinguish between an invitation being sent, a respondent accessing it, and a completed response being submitted."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The recipient cannot access the questionnaire.Check the address, invitation validity, and confirmed access requirements."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The wrong questionnaire was selected.Follow the verified correction or cancellation process before issuing another assessment."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The assessment remains incomplete.Check its progress and use the approved follow-up process."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "TP-02 â€” Add and onboard a vendor",
+                                                          "TP-04 â€” Understand vendor risk scores",
+                                                          "TP-06 â€” Link vendor findings to a Jira or ServiceNow ticket"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

@@ -1,0 +1,187 @@
+{
+    "id":  "add-risks-from-the-ai-risk-bank",
+    "slug":  "add-risks-from-the-ai-risk-bank",
+    "collectionId":  "risk-management",
+    "type":  "instructional",
+    "title":  "Add risks from the AI Risk Bank",
+    "summary":  "Import existing Risk Bank entries into a core process to use them as starting points for risk identification.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Import existing Risk Bank entries into a core process to use them as starting points for risk identification."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "After importing, review each risk, complete its ownership and impact information, and submit it through the identification approval process."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The interface calls this feature Risk Bank. The steps below describe importing existing entries."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure you:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Have permission to import risks from the Risk Bank.",
+                                                          "Can access the relevant department and core process.",
+                                                          "Have checked for similar risks already recorded.",
+                                                          "Know who should own each risk and what its potential consequences are."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Open the Risk Bank import window",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Go to Risk Management â†’ Risk Assessment \u0026 Treatment.",
+                                                          "Open the relevant department.",
+                                                          "If applicable, open the relevant sub-department.",
+                                                          "Open the core process being assessed.",
+                                                          "On Risk Identification, select Import from Risk Bank."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The Add Risk from Risk Bank window opens."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Find and select risks",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Use Search by keyword to find relevant entries.",
+                                                          "Review the available information:",
+                                                          "Select the checkboxes beside the entries you want to import.",
+                                                          "Use the pagination controls to review additional entries if needed. Selections are retained across pages.",
+                                                          "Select Add Risk Identification."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Entries already linked to the core process appear selected and cannot be selected again."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Understand what is imported",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "For a newly created risk, DRisk copies:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Risk Description",
+                                                          "CIA Impact selections"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The Risk Bankâ€™s Affected Area is not copied into the new risk record. The import also does not assign a risk owner or complete the impact description."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Newly imported risks begin in Identification Draft. Importing them does not start identification approval."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If a risk with the same description already exists in the core process, DRisk links that record to the Risk Bank entry instead of creating another risk."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Complete each imported risk",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Find the imported risk in the Risk List.",
+                                                          "Open its actions menu and select Edit risk identification.",
+                                                          "Review the description and CIA selections.",
+                                                          "Adjust the wording to reflect the actual circumstances of the core process.",
+                                                          "Select the Risk Owner.",
+                                                          "Complete the impact description.",
+                                                          "Select the action displayed:",
+                                                          "Submit for Approval when an active identification approval workflow is detected.",
+                                                          "Save otherwise.",
+                                                          "Check the confirmation message and resulting status."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The risk description has a maximum of 250 characters. The impact description has a maximum of 500 characters. Emojis are not accepted in either field."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Review before submitting",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The risk applies to the selected core process.",
+                                                          "The description identifies a meaningful event or exposure.",
+                                                          "The impact description explains the potential consequences.",
+                                                          "The CIA selections are appropriate.",
+                                                          "The correct owner is assigned.",
+                                                          "The risk does not unnecessarily overlap with another record."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Importing a risk does not complete its assessment or treatment."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "RM-02 â€” Create a risk and link it to an asset",
+                                                          "RM-04 â€” Choose a treatment and record residual risk",
+                                                          "RM-05 â€” Review the risk register and heatmap"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

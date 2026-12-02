@@ -1,0 +1,207 @@
+{
+    "id":  "review-the-risk-register-and-heatmap",
+    "slug":  "review-the-risk-register-and-heatmap",
+    "collectionId":  "risk-management",
+    "type":  "instructional",
+    "title":  "Review the risk register and heatmap",
+    "summary":  "Use Risk Registry to review risks across your organisation. Search and filter the list to identify records requiring assessment, treatment or follow-up.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use Risk Registry to review risks across your organisation. Search and filter the list to identify records requiring assessment, treatment or follow-up."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Select View Matrix to open the risk heatmap. Review the underlying assessment information before deciding which actions are needed."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure you:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Have permission to view the relevant risks.",
+                                                          "Know which departments or core processes you are reviewing.",
+                                                          "Understand your organisationâ€™s risk assessment criteria."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The records available to you depend on your permissions and department access."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Open the Risk Registry",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Go to Risk Management â†’ Risk Registry.",
+                                                          "Review the Risk List.",
+                                                          "Use the search field to find a relevant record.",
+                                                          "Use the pagination controls to review additional records."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The registry can include risks at different stages, including drafts, records awaiting approval and risks undergoing assessment or treatment."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Understand the displayed information",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Additional columns may be available through the column chooser."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A dash in the CRS column should not be interpreted as zero."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Some records display Created from TPRM. These risks are maintained through TPRM and are view-only here."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Search and filter risks",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select the filter button beside the Risk Registry heading.",
+                                                          "Set the available filters relevant to your review:",
+                                                          "Select Apply Filter.",
+                                                          "Review the results."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use Reset to clear the filter selections."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check the selected filters before concluding that a risk is missing."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Review an individual risk",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select the relevant Risk ID.",
+                                                          "Review the information available across:",
+                                                          "Risk Identification",
+                                                          "Risk Assessment",
+                                                          "Risk Treatment",
+                                                          "Use Previous and Next to move between available steps.",
+                                                          "Check the description, owner, assessment inputs, treatment information and status."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Later steps may be unavailable until the required information or earlier workflow stages are complete."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the displayed information before opening an edit action. Saving changes can trigger approval again, depending on the riskâ€™s stage."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Open the heatmap",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Return to Risk Registry.",
+                                                          "Select View Matrix.",
+                                                          "Review the Risk Matrix.",
+                                                          "Read the Business Impact and Risk Likelihood labels.",
+                                                          "Review the scores and counts displayed in the cells.",
+                                                          "Select Cancel or the close button to return to the registry."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Read the matrixâ€™s labels and scale rather than assuming that every organisation uses the same configuration."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Matrix scores and CRS are different measures. Do not interpret a likelihood-and-impact cell score as a Composite Risk Score."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Identify records needing attention",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "During the review, look for:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Identification records awaiting approval or requested changes.",
+                                                          "Risks awaiting assessment.",
+                                                          "Risks requiring treatment planning or implementation.",
+                                                          "Higher CRS bands requiring attention under your organisationâ€™s criteria.",
+                                                          "Incomplete descriptions, ownership or assessment information.",
+                                                          "Treatment progress that needs updating.",
+                                                          "Risks whose circumstances have changed."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A workflow status and a score communicate different information. A displayed score does not confirm that every assessment, treatment or approval action is complete."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use your organisationâ€™s agreed process to arrange updates, reassessment or escalation."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "RM-01 â€” How DRisk scores risk",
+                                                          "RM-03 â€” Add risks from the AI Risk Bank",
+                                                          "RM-04 â€” Choose a treatment and record residual risk"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

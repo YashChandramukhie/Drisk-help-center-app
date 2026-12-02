@@ -1,0 +1,181 @@
+{
+    "id":  "connect-servicenow",
+    "slug":  "connect-servicenow",
+    "collectionId":  "integrations",
+    "type":  "instructional",
+    "title":  "Connect ServiceNow",
+    "summary":  "Configure a ServiceNow connection through Integration Hub for the integration workflows enabled in your organisationâ€™s DRisk environment.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Configure a ServiceNow connection through Integration Hub for the integration workflows enabled in your organisationâ€™s DRisk environment."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Creating a connection record, validating it and synchronising information are separate activities. A provider marked Active does not mean that a working connection has already been configured."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "You have permission to manage integration connections.",
+                                                          "Your organisation has authorised the intended ServiceNow integration.",
+                                                          "Your administrator has confirmed the ServiceNow instance and supported workflow.",
+                                                          "You have the configuration values and secret reference required by your deployment."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm whether you should use a test or production instance before proceeding."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Open the connection form",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Go to Integration Hub â†’ Integration Connections.",
+                                                          "Select New Connection.",
+                                                          "Under Provider, select ServiceNow.",
+                                                          "Check that Provider Summary identifies ServiceNow."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The provider catalogue identifies ServiceNow under the ITSM category with Token authentication."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Enter the connection details",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Complete the fields displayed for ServiceNow."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The inspected ServiceNow form describes starter mode, which stores secret references. Do not assume that this field accepts a raw token in the same way as the Jira connection form."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Ask your administrator for the correct reference and required configuration. Do not substitute a password or invent a reference value."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The form also displays Connection Status. A selected status alone does not establish that the connection has been validated."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Create the connection",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Review the provider, connection name and instance details.",
+                                                          "Check the assignment-group value and secret reference with the responsible administrator.",
+                                                          "Select Create Connection.",
+                                                          "Read the confirmation or validation message.",
+                                                          "Return to Integration Connections and locate the saved connection."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If the result is unclear, check whether the connection was saved before attempting to create it again."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Validate the connection",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open the saved connection.",
+                                                          "Select Test Connection.",
+                                                          "Review the displayed result.",
+                                                          "Check Last Validation for the recorded outcome."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If validation fails, ask the administrator to check the instance configuration, secret reference and access required for the intended operation."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A successful validation does not establish that every ServiceNow application or record type is supported."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Verify the intended integration workflow",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "After configuration and validation, verify the specific workflow your organisation intends to use with an authorised demonstration record."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The operation uses the intended ServiceNow instance.",
+                                                          "Information appears in the expected location.",
+                                                          "The resulting record contains the expected information.",
+                                                          "Any returned status is reflected correctly in DRisk."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use Run Manual Sync only after your administrator has confirmed what it synchronises and which records it affects."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review Last Sync and Recent Sync Runs where available. Do not assume that creating or testing a connection automatically synchronises records."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "TP-06 â€” Link vendor findings to a Jira or ServiceNow ticket"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

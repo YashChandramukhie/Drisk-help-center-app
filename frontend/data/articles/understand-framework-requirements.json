@@ -1,50 +1,300 @@
 {
-  "id": "understand-framework-requirements",
-  "slug": "understand-framework-requirements",
-  "collectionId": "frameworks-scoping-and-controls",
-  "type": "concept",
-  "title": "Understand framework requirements",
-  "summary": "A draft explanation of how to read and interpret requirements within a selected framework.",
-  "keywords": [
-    "framework",
-    "requirements",
-    "applicability",
-    "compliance"
-  ],
-  "status": "draft",
-  "relatedArticleIds": [
-    "view-and-select-compliance-framework",
-    "create-customer-defined-control",
-    "map-controls-to-requirements"
-  ],
-  "contentOwner": "To be assigned",
-  "lastReviewedDate": null,
-  "sections": [
-    {
-      "id": "definition",
-      "title": "Definition",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "A framework requirement describes an expectation that an organisation may need to address. The exact fields, labels, identifiers, and applicability rules in DRisk must be confirmed from the product and framework source."
-        }
-      ]
-    },
-    {
-      "id": "how-it-works",
-      "title": "How it works in DRisk",
-      "blocks": [
-        {
-          "type": "ordered-list",
-          "items": [
-            "Locate the selected framework and open the relevant requirement.",
-            "Read the requirement wording and any available context.",
-            "Identify the controls, activities, or evidence that may address the requirement.",
-            "Record questions when the requirement needs interpretation or product-team confirmation."
-          ]
-        }
-      ]
-    }
-  ]
-}
+    "id":  "understand-framework-requirements",
+    "slug":  "understand-framework-requirements",
+    "collectionId":  "frameworks-scoping-and-controls",
+    "type":  "concept",
+    "title":  "Understand framework requirements",
+    "summary":  "Compliance frameworks describe requirements, criteria or outcomes against which an organisation can assess its activities.",
+    "keywords":  [
 
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+                              "view-and-select-compliance-framework",
+                              "create-customer-defined-control",
+                              "map-controls-to-requirements"
+                          ],
+    "contentOwner":  "To be assigned",
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Compliance frameworks describe requirements, criteria or outcomes against which an organisation can assess its activities."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Understanding them helps you identify suitable controls, maintain supporting evidence and recognise incomplete work."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Records, statuses and scores in DRisk support this assessment. They do not, by themselves, establish compliance or certification."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "What is a framework requirement?"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A requirement describes something an organisation is expected to establish, perform, maintain or demonstrate."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Requirements can concern governance, risk management, information security, privacy, operational processes, monitoring or improvement."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Read each requirement in the context of the selected framework and the organisationâ€™s activities."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "How framework content is organised",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Frameworks use different structures, including:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Clauses and sections.",
+                                                          "Domains and categories.",
+                                                          "Principles and criteria.",
+                                                          "Outcomes.",
+                                                          "Controls and safeguards.",
+                                                          "Sub-requirements."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "These terms have framework-specific meanings. Use the references, headings and descriptions displayed in DRisk to identify the item you are reviewing."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Consult the relevant framework publication when its meaning is uncertain."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Requirements and controls",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A requirement describes an expectation. A control is a measure used to manage risk or support that expectation."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "For example, an expectation concerning authorised access might be supported by:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Approval before access is granted.",
+                                                          "Appropriate user permissions.",
+                                                          "Periodic access reviews.",
+                                                          "Removal of unnecessary access."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Conceptually, one control can support several requirements, and one requirement can need several controls. The mapping and reuse actions available in DRisk must be checked separately."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A controlâ€™s description should reflect the activity the organisation actually performs."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Frameworks can have different starting content",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The supplied DRisk screens show different ways of organising framework content:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Some supplied framework pages explicitly state that they have no predefined controls."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "View SOA, Evaluate SOA and ISMS Scope appeared on several framework screens. Check the selected frameworkâ€™s content and available actions before following a procedure demonstrated for another framework."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Requirements and evidence",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Evidence supports an assessment of whether a requirement or control has been addressed."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Examples include:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Policies and procedures.",
+                                                          "System and review records.",
+                                                          "Screenshots.",
+                                                          "Meeting minutes.",
+                                                          "Training records.",
+                                                          "Risk assessments.",
+                                                          "Audit reports.",
+                                                          "Completed checklists."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "When reviewing evidence, check that it:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Relates to the item being assessed.",
+                                                          "Covers the relevant scope and period.",
+                                                          "Reflects the current operating environment.",
+                                                          "Supports the conclusion being recorded.",
+                                                          "Is accessible to authorised reviewers."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A documentâ€™s presence alone does not demonstrate adequate or effective implementation."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Scope and applicability",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Scope defines the boundaries of the compliance activity. Applicability concerns whether a particular item is relevant within those boundaries."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Consider the organisationâ€™s activities, risks, dependencies and obligations. Do not assume that every requirement or control can be excluded."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Where a Not Applicable decision is permitted, record a clear justification and follow the organisationâ€™s review process."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use implementation information to describe incomplete work rather than treating incompleteness as a reason for exclusion."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Interpret statuses separately",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A saved record is not necessarily approved. An approved record does not automatically demonstrate effective implementation."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the underlying details before drawing conclusions from a summary."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Understand scores before using them",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "DRisk describes CGS as Control Gap Score. Its calculation guidance indicates that a higher CGS represents a larger gap."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Interpret CGS using its calculation and settings rather than as a percentage of completed implementation."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Open Compliance Management â†’ CGS Scoring Settings â†’ How CGS Works to review the explanation available in the platform."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Ask the responsible compliance owner if a calculation or result is unclear."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Check the framework and version",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Before beginning work, confirm:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The framework name and edition.",
+                                                          "The content represented in the DRisk record.",
+                                                          "The version agreed for the organisationâ€™s compliance activity.",
+                                                          "Any relevant amendments or transition arrangements."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "For example, the supplied ISO/IEC 27001:2022 framework card describes Annex A information security controls. Review that description when determining what the record covers; reviewing Annex A controls does not cover every requirement of the complete management-system standard."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use the authoritative framework publication when exact wording or interpretation is required."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Confirm your responsibilities",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Your work may involve reviewing requirements, assessing applicability, maintaining control information, providing evidence or reviewing records."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm your assigned responsibilities and permissions before changing information. Raise unclear requirements or missing information with the responsible owner."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Next steps",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Confirm the framework and version.",
+                                                          "Review the agreed scope.",
+                                                          "Locate the items relevant to your responsibilities.",
+                                                          "Review applicability, implementation information and evidence.",
+                                                          "Raise uncertainties with the responsible owner.",
+                                                          "Follow the relevant procedure before updating records."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "FW-01 â€” View and select a compliance framework",
+                                                          "FW-02 â€” Define your compliance scope",
+                                                          "FW-03 â€” Generate and download your Statement of Applicability",
+                                                          "FW-04 â€” Mark a control Not Applicable and record the justification",
+                                                          "GS-02 â€” DRisk platform terminology",
+                                                          "AD-01 â€” Understand users, roles and permissions"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

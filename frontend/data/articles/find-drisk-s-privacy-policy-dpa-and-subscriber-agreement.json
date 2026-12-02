@@ -1,0 +1,177 @@
+{
+    "id":  "find-drisk-s-privacy-policy-dpa-and-subscriber-agreement",
+    "slug":  "find-drisk-s-privacy-policy-dpa-and-subscriber-agreement",
+    "collectionId":  "trust-and-data-protection",
+    "type":  "concept",
+    "title":  "Find DRiskâ€™s Privacy Policy, DPA and Subscriber Agreement",
+    "summary":  "Use this guide to locate DRiskâ€™s privacy information and the contractual documents relevant to your organisationâ€™s subscription.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use this guide to locate DRiskâ€™s privacy information and the contractual documents relevant to your organisationâ€™s subscription."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The documents serve different purposes. Check their scope, version, and applicability before relying on them."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Official document titles. Earlier drafting used â€œSubscription Services Agreementâ€; confirm whether the published title is â€œSubscriber Agreement,â€ â€œSubscription Services Agreement,â€ or another name, and update this article accordingly.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Which document do you need?"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: These descriptions against the approved documents, including the Privacy Policyâ€™s scope and the formal title of the DPA.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Find the Privacy Policy",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open [INSERT VERIFIED DRISK WEBSITE ADDRESS].",
+                                                          "Navigate to [VERIFY: footer or legal-information location].",
+                                                          "Select [INSERT EXACT PRIVACY POLICY LINK LABEL].",
+                                                          "Check the policyâ€™s scope, effective date, and contact information."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Privacy Policy: [INSERT VERIFIED PUBLIC URL]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TR-02-A: Website location of the approved legal-document links.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Find the DPA",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use [VERIFY: public legal page, customer portal, executed agreement pack, or authorised request process]."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "DPA: [INSERT VERIFIED URL OR ACCESS INSTRUCTIONS]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check whether the document is incorporated into your organisationâ€™s agreement and whether its schedules require customer-specific information."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Whether access is public or restricted and whether a separate signature is required. Do not assume either.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Find the Subscriber Agreement",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use [VERIFY: public agreement page or customer-specific contract location]."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Subscriber Agreement: [INSERT VERIFIED URL OR ACCESS INSTRUCTIONS]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "For the terms applicable to your organisation, consult the accepted or executed agreement together with the relevant order form and incorporated documents."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A public copy may not reflect negotiated amendments or the version applicable to an existing subscription."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Approved guidance on document precedence and how customers obtain their contractual copies.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Check that you have the right document",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The documentâ€™s full title.",
+                                                          "The named contracting or operating entity.",
+                                                          "Its version or effective date.",
+                                                          "Whether it covers your enquiry or subscription.",
+                                                          "Whether an order form, schedule, or amendment also applies."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Do not assume that every document displayed on the website automatically applies to every customer."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "If you cannot find a document",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Contact [INSERT APPROVED LEGAL, PRIVACY, OR CUSTOMER-SUPPORT CONTACT]."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Specify the document required and whether you need the current public version or your organisationâ€™s applicable contractual copy."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Do not upload confidential agreements to a public support form unless that channel is approved for receiving them."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Expected result",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "You can locate the relevant document or request the appropriate copy through the authorised channel."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "TR-01 â€” How DRisk protects your data"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

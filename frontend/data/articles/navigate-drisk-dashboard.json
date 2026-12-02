@@ -1,60 +1,262 @@
 {
-  "id": "navigate-drisk-dashboard",
-  "slug": "navigate-drisk-dashboard",
-  "collectionId": "getting-started",
-  "type": "instructional",
-  "title": "Navigate the DRisk dashboard",
-  "summary": "A draft guide to finding the main areas of the DRisk dashboard.",
-  "keywords": [
-    "dashboard",
-    "navigation",
-    "overview",
-    "platform basics"
-  ],
-  "status": "draft",
-  "relatedArticleIds": [
-    "drisk-platform-terminology",
-    "understand-users-roles-permissions"
-  ],
-  "contentOwner": "To be assigned",
-  "lastReviewedDate": null,
-  "sections": [
-    {
-      "id": "purpose",
-      "title": "Purpose",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "Use the dashboard to orient yourself and find the areas your organisation has enabled. This sample does not name specific controls or menu items because the approved interface details are not yet available."
-        }
-      ]
-    },
-    {
-      "id": "steps",
-      "title": "Steps",
-      "blocks": [
-        {
-          "type": "ordered-list",
-          "items": [
-            "Sign in using the access method provided by your organisation.",
-            "Review the information shown on the first page after sign-in.",
-            "Identify the navigation area that leads to frameworks, requirements, controls, evidence, or readiness information.",
-            "Open the area relevant to the task you need to complete.",
-            "Use the Help Centre article for that area when more detail is available."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "expected-result",
-      "title": "Expected result",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "You should be able to identify the correct area for your next task. Confirm the wording and expected navigation path with the product team before publishing this article."
-        }
-      ]
-    }
-  ]
-}
+    "id":  "navigate-drisk-dashboard",
+    "slug":  "navigate-drisk-dashboard",
+    "collectionId":  "getting-started",
+    "type":  "instructional",
+    "title":  "Navigate the DRisk Dashboard",
+    "summary":  "DRisk provides navigation to your organisationâ€™s available modules. This guide explains how to move between modules, review the Compliance Dashboard and locate assigned work.",
+    "keywords":  [
 
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+                              "drisk-platform-terminology",
+                              "understand-users-roles-permissions"
+                          ],
+    "contentOwner":  "To be assigned",
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "DRisk provides navigation to your organisationâ€™s available modules. This guide explains how to move between modules, review the Compliance Dashboard and locate assigned work."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The dashboard information visible to each user may differ depending on their role, permissions and the modules enabled for their organisation."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Applies to",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Active DRisk users with access to Compliance Management and the Compliance Dashboard."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you start",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Your DRisk account has been activated.",
+                                                          "You can successfully sign in.",
+                                                          "Your organisation has assigned the required role and permissions to you.",
+                                                          "The relevant DRisk modules are enabled for your organisation."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Use the main navigation",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "After signing in, you normally land on the Compliance Dashboard. The main navigation provides access to the DRisk modules available to your organisation."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Depending on your permissions, it may include:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Compliance Management",
+                                                          "Risk Management",
+                                                          "Audit Management",
+                                                          "TPRM (Third-Party Risk Management)",
+                                                          "My Tasks",
+                                                          "Task Board",
+                                                          "Document Management",
+                                                          "User Management",
+                                                          "Workflow Setup",
+                                                          "Integration Hub"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Select a module to open its main workspace."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Modules that are not included in your organisationâ€™s plan or permitted by your assigned role may not appear."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Review dashboard information",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The example dashboard includes:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Controls Evidence Coverage, including controls with and without evidence.",
+                                                          "Upcoming Audit Countdown.",
+                                                          "Overall Framework Compliance Score.",
+                                                          "Controls With Evidence.",
+                                                          "User Task Completion Rate.",
+                                                          "Controls by Compliance Status.",
+                                                          "Compliance Trend Over Time."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The information displayed may vary with the selected dashboard, filters and your access. Review chart legends and active filters before interpreting results."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Dashboard information provides a summary. Open the relevant module or record to examine the underlying details. A displayed percentage does not by itself establish compliance."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "View your assigned work",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "To review work assigned to you:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select My Tasks from the navigation.",
+                                                          "Review the tasks available to your account.",
+                                                          "Open the relevant task and read its instructions and displayed details.",
+                                                          "Follow TW-03 â€” Track open and overdue tasks for guidance on monitoring outstanding work."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Task Board provides a separate area for viewing task progress."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Use the user menu",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Select your name or profile area in the top-right corner to open the user menu."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The menu includes:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Account: Opens your user profile, where you can view your personal and organisation information. Select Edit Profile to access the available editing options.",
+                                                          "Two-step verification: Opens Account security, where you can view the two-step verification information available for your account. If it is disabled for your organisation, the page directs you to an administrator.",
+                                                          "Logout: Signs you out of DRisk."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "An expected module is not visible"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The module may not be enabled for your organisation, or your role may not include access. Contact your DRisk administrator."
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Dashboard information is incomplete"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check whether filters are applied and confirm that the relevant records have been created. Refresh the page if recently updated information is not displayed."
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "A dashboard item cannot be opened"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "You may not have permission to view the underlying record. Contact your administrator or the record owner."
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The dashboard does not load"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check your internet connection and refresh the page. Sign out and sign in again if the issue continues. If the dashboard still does not load, contact your organisationâ€™s DRisk administrator and include any error message displayed."
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Information appears outdated"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Refresh the page and check the relevant module directly. Information received through an integration may depend on the most recent synchronisation."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Next steps",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "After becoming familiar with the dashboard:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Review your assigned tasks.",
+                                                          "Explore the modules available to you.",
+                                                          "Review the terminology used throughout DRisk.",
+                                                          "Complete the first-30-days checklist.",
+                                                          "Contact your administrator if you require additional access."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "GS-01 â€” Welcome to DRisk",
+                                                          "GS-02 â€” DRisk platform terminology",
+                                                          "GS-03 â€” Sign in and reset your password",
+                                                          "GS-05 â€” Your first 30 days: quick-start checklist",
+                                                          "GS-06 â€” Overview of DRisk modules",
+                                                          "AD-01 â€” Understand users, roles and permissions",
+                                                          "TW-03 â€” Track open and overdue tasks"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

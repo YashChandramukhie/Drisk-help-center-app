@@ -1,0 +1,202 @@
+{
+    "id":  "create-a-risk",
+    "slug":  "create-a-risk",
+    "collectionId":  "risk-management",
+    "type":  "instructional",
+    "title":  "Create a risk",
+    "summary":  "Create a risk within the core process it affects. Record the risk description, potential consequences, CIA impact and responsible risk owner.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Create a risk within the core process it affects. Record the risk description, potential consequences, CIA impact and responsible risk owner."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Creating a risk begins the identification stage. Assessment and treatment are completed separately."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure you:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Have permission to create risks.",
+                                                          "Can access the relevant department and core process.",
+                                                          "Know who should own the risk.",
+                                                          "Have checked for an existing risk describing the same event."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The department and core process must already be available."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Open the risk identification form",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Go to Risk Management â†’ Risk Assessment \u0026 Treatment.",
+                                                          "Open the relevant department.",
+                                                          "If applicable, open the relevant sub-department.",
+                                                          "Open the core process affected by the risk.",
+                                                          "On the Risk Identification step, select Add Risk."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The Add New Risk panel opens."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Enter the risk information",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Emojis are not accepted in the risk and impact descriptions."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Example",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Risk Description",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Departing employees retain access to the customer-information system because account removal is delayed."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "CIA Impact",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confidentiality and Integrity"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Impact Description",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Former employees could access or alter customer records after leaving, resulting in unauthorised disclosure, inaccurate information and investigation costs."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Adapt the example to your organisationâ€™s actual circumstances."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Add or submit the risk",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Review the description, CIA selections, owner and impact description.",
+                                                          "Select the primary action displayed:",
+                                                          "Submit for Approval when an active identification approval workflow is detected.",
+                                                          "Add Risk when no active identification approval workflow is detected.",
+                                                          "Check the confirmation message.",
+                                                          "Find the new record in the Risk List and review its status."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "DRisk assigns the Risk ID automatically."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "There is no Save Draft button in the manual creation form."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Understand what happens next",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If an identification approval workflow is configured, the risk is submitted through that workflow."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If no approval workflow is configured, identification can be approved automatically and the risk moves to Assessment Pending."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check the resulting status before continuing. A successful identification submission does not mean the assessment or treatment has been completed."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Check the saved record",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The risk appears under the intended core process.",
+                                                          "Its description and potential consequences are correct.",
+                                                          "The correct owner is selected.",
+                                                          "The CIA categories reflect the risk.",
+                                                          "The displayed status matches the confirmation message."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "When identification is approved, continue with the risk assessment process."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "RM-01 â€” How DRisk scores risk",
+                                                          "RM-03 â€” Add risks from the AI Risk Bank",
+                                                          "RM-04 â€” Choose a treatment and record residual risk",
+                                                          "RM-05 â€” Review the risk register and heatmap"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

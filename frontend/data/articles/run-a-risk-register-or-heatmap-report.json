@@ -1,0 +1,193 @@
+{
+    "id":  "run-a-risk-register-or-heatmap-report",
+    "slug":  "run-a-risk-register-or-heatmap-report",
+    "collectionId":  "reports-and-dashboards",
+    "type":  "instructional",
+    "title":  "Run a risk register or heatmap report",
+    "summary":  "Use Risk Registry to review organisational risks in a list and open View Matrix to inspect the risk matrix.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use Risk Registry to review organisational risks in a list and open View Matrix to inspect the risk matrix."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The registry displays individual risk records, workflow statuses and available Composite Risk Scores (CRS). The matrix presents a grid organised by risk likelihood and business impact."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "This article covers the on-screen registry and matrix views."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "You have access to Risk Registry and the relevant risk records.",
+                                                          "The risk assessments needed for your review have been completed and saved.",
+                                                          "You understand your organisationâ€™s risk assessment criteria."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Some records may still be awaiting identification approval, assessment or treatment. Review their workflow statuses when interpreting the information."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "1. Open the risk register",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Expand Risk Management in the navigation menu.",
+                                                          "Select Risk Registry.",
+                                                          "Review the records under Risk List."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The registry includes the following columns:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use the page controls at the bottom of the list to move through additional records."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review individual risks, workflow statuses and available Composite Risk Scores"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "2. Find the risks you want to review",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Use Search to locate relevant records.",
+                                                          "Review each recordâ€™s Status alongside its score.",
+                                                          "Use Add Columns if you need to inspect the additional column options available in your environment."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A dash in a score field does not establish that the risk has no exposure. Check the underlying record and assessment before drawing a conclusion."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "3. Open the risk matrix",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select View Matrix above the risk list.",
+                                                          "Review the Risk Matrix dialogue.",
+                                                          "Read the likelihood and impact labels before interpreting the cells."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "In the supplied example, the matrix uses:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The cells use colours and display numeric values. Interpret these using the applicable assessment criteria and confirmed matrix calculation rules."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the risk matrix by likelihood and business impact"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select Cancel or the Ã— to close the matrix and return to the registry."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Interpret the information carefully",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The registryâ€™s CRS Band and the likelihoodâ€“impact matrix describe different aspects of risk. Do not assume that a matrix cell colour directly represents a recordâ€™s CRS band."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Before using either view in a review or meeting:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Check the relevant riskâ€™s workflow status and assessment information.",
+                                                          "Confirm which records and assessment values are included in the matrix.",
+                                                          "Investigate unexpected differences between the list and matrix.",
+                                                          "Review the underlying records before making treatment or acceptance decisions."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If every matrix cell displays zero while the registry contains risks, do not interpret this as confirmation that the organisation has no risks. The matrixâ€™s inclusion rules or data loading may require investigation."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Expected result",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "You can review individual risks in Risk Registry and open the Risk Matrix to inspect its likelihood and business impact layout."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Next steps",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review risks requiring further assessment or treatment. See RM-04 â€” Choose a treatment and record residual risk for treatment guidance."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "RM-01 â€” How DRisk scores risk",
+                                                          "RM-04 â€” Choose a treatment and record residual risk",
+                                                          "RM-05 â€” Review the risk register and heatmap"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

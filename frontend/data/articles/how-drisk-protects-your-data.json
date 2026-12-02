@@ -1,0 +1,184 @@
+{
+    "id":  "how-drisk-protects-your-data",
+    "slug":  "how-drisk-protects-your-data",
+    "collectionId":  "trust-and-data-protection",
+    "type":  "concept",
+    "title":  "How DRisk protects your data",
+    "summary":  "This article summarises DRiskâ€™s verified safeguards for customer data and explains where to find further information.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "This article summarises DRiskâ€™s verified safeguards for customer data and explains where to find further information."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Read it alongside the applicable Privacy Policy, Data Processing Addendum, and subscription agreement. Those documents explain the relevant privacy information and contractual commitments."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[BEFORE PUBLICATION: Replace the verification sections below with approved statements supported by current security documentation. Remove any section that cannot be substantiated.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Access to your information",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[INSERT VERIFIED SUMMARY: Explain how customer access is authenticated and authorised, how organisational access is separated, and how authorised personnel access customer information.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Distinguish between permissions configured by your organisation and access managed by DRisk."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Supported authentication methods, role permissions, privileged access, and access-review practices. Do not claim that MFA or single sign-on is available unless confirmed.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Data transmission and storage",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[INSERT VERIFIED SUMMARY: Describe protection of data in transit and at rest, including the scope of those protections.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Hosting environment, applicable encryption controls, storage locations, and any exceptions. Do not publish technical specifications or data-residency guarantees without approval.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Operational safeguards",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[INSERT VERIFIED SUMMARY: Describe the confirmed practices used to maintain and monitor the service.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Include only substantiated information about areas such as:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Security monitoring and logging.",
+                                                          "Vulnerability management.",
+                                                          "Change management.",
+                                                          "Backup and recovery.",
+                                                          "Security incident handling."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Which practices apply to the production service. Do not publish recovery targets, monitoring coverage, or testing frequencies unless approved.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Service providers",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[INSERT VERIFIED SUMMARY: Explain the role of approved service providers and direct readers to the current sub-processor information, where available.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Published sub-processor list, responsible operating entity, and the applicable contractual arrangements.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Retention and deletion",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Retention and deletion arrangements should be understood in the context of the applicable agreement and privacy documentation."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[INSERT VERIFIED SUMMARY: Explain the confirmed customer request process and any relevant distinctions between active data, retained records, and backups.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Actual retention periods, deletion timelines, exceptions, and authorised request channels. Avoid promising immediate or complete deletion unless supported.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Your organisationâ€™s responsibilities",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use the service in accordance with your organisationâ€™s access and information-handling rules. Keep account credentials secure and share information only with authorised people."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Alignment with the applicable Acceptable Use Policy and subscription terms.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Questions about security or privacy",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Contact [INSERT APPROVED SECURITY OR PRIVACY CONTACT]."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "For a suspected security incident, use [INSERT APPROVED INCIDENT-REPORTING CHANNEL]."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Do not include passwords, tokens, or unnecessary sensitive information in an initial enquiry."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Further information",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "[INSERT VERIFIED LINK: Privacy Policy]",
+                                                          "[INSERT VERIFIED LINK: Data Processing Addendum]",
+                                                          "[INSERT VERIFIED LINK: Applicable subscription agreement]",
+                                                          "[INSERT VERIFIED LINK: Public security information or sub-processor list, if available]"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Do not describe DRisk as certified or independently audited against a standard unless the current status and scope have been confirmed."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "TR-02 â€” Find DRiskâ€™s Privacy Policy, DPA and Subscriber Agreement",
+                                                          "AD-01 â€” Understand users, roles and permissions"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

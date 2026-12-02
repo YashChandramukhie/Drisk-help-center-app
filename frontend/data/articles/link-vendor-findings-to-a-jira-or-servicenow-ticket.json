@@ -1,0 +1,196 @@
+{
+    "id":  "link-vendor-findings-to-a-jira-or-servicenow-ticket",
+    "slug":  "link-vendor-findings-to-a-jira-or-servicenow-ticket",
+    "collectionId":  "third-party-risk-management",
+    "type":  "instructional",
+    "title":  "Link vendor findings to a Jira or ServiceNow ticket",
+    "summary":  "Associate a vendor finding with a Jira or ServiceNow work item so that follow-up work can be coordinated through the supported integration.",
+    "keywords":  [
+
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Associate a vendor finding with a Jira or ServiceNow work item so that follow-up work can be coordinated through the supported integration."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Keep the findingâ€™s description, required action, and completion criteria clear enough for the receiving team to act."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY BEFORE PUBLICATION: Whether DRisk supports creating external work items, linking existing items, or both. Confirm availability separately for Jira and ServiceNow.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The vendor finding has been recorded.",
+                                                          "The relevant integration is connected.",
+                                                          "You can manage the findingâ€™s external relationships.",
+                                                          "The connected account can access the intended destination.",
+                                                          "Information being shared is appropriate for the destinationâ€™s users.",
+                                                          "You have checked for an existing linked work item."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Supported finding types, permissions, and destination record types.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Open the finding",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open the vendor record.",
+                                                          "Navigate to [VERIFY: findings location].",
+                                                          "Open the intended finding.",
+                                                          "Review its description, supporting information, and required follow-up.",
+                                                          "Select [VERIFY: external-ticket action].",
+                                                          "Choose Jira or ServiceNow where supported."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TP-06-A: Demonstration finding and verified integration actions.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Create or link a work item",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Create a new work item",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select [VERIFY: create-external-item action].",
+                                                          "Choose the supported destination and record type.",
+                                                          "Review the transferred information.",
+                                                          "Complete required destination fields.",
+                                                          "Confirm creation.",
+                                                          "Check that the external identifier is recorded."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Link an existing work item",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select [VERIFY: link-existing-item action].",
+                                                          "Find or enter the external identifier using the supported method.",
+                                                          "Check the destination record.",
+                                                          "Confirm the relationship."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[EDITORIAL NOTE: Retain only the paths supported by each connector.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Field mappings, attachment handling, duplicate prevention, and whether one finding can have multiple linked items.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TP-06-B: Verified destination or existing-item selection.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TP-06-C: Saved external reference.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Track follow-up",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Open the external reference to review progress. If DRisk displays external status, check its confirmed update method and timing."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Status mapping, synchronisation direction, refresh timing, and handling of deleted or inaccessible external items.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Completing an external work item does not automatically establish that the vendor finding has been resolved. Review the outcome and supporting information before closing the finding through the approved process."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Expected result",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The finding is associated with the intended external work item, allowing authorised users to trace follow-up work."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Creation fails.Check required fields, connector access, and the error message."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The result is unclear.Check both systems before retrying to avoid duplicates."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The linked status is outdated.Check the source record and verified synchronisation behaviour."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The wrong item was linked.Use the supported correction process. Distinguish removing a relationship from deleting either record."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "IN-01 â€” Connect Jira",
+                                                          "IN-02 â€” Connect ServiceNow",
+                                                          "TP-03 â€” Send a vendor assessment questionnaire",
+                                                          "TP-04 â€” Understand vendor risk scores"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

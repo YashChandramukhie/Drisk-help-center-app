@@ -1,55 +1,125 @@
 {
-  "id": "upload-and-link-evidence",
-  "slug": "upload-and-link-evidence",
-  "collectionId": "evidence",
-  "type": "instructional",
-  "title": "Upload and link evidence",
-  "summary": "A draft guide for adding evidence and connecting it to the relevant compliance work.",
-  "keywords": [
-    "evidence",
-    "upload",
-    "link evidence",
-    "documents"
-  ],
-  "status": "draft",
-  "relatedArticleIds": [
-    "create-customer-defined-control",
-    "map-controls-to-requirements",
-    "review-compliance-readiness"
-  ],
-  "contentOwner": "To be assigned",
-  "lastReviewedDate": null,
-  "sections": [
-    {
-      "id": "prerequisites",
-      "title": "Prerequisites",
-      "blocks": [
-        {
-          "type": "bullet-list",
-          "items": [
-            "Use an approved document or record that supports the relevant compliance work.",
-            "Check that the evidence does not contain information that your organisation should not upload.",
-            "Confirm the control, requirement, or assessment item to which the evidence should be linked."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "steps",
-      "title": "Steps",
-      "blocks": [
-        {
-          "type": "ordered-list",
-          "items": [
-            "Open the approved DRisk area for managing evidence.",
-            "Choose the workflow for adding a document or evidence record.",
-            "Provide the information requested by your configured workflow and add the approved file if appropriate.",
-            "Link the evidence to the relevant control, requirement, or assessment item.",
-            "Review the saved record and confirm that the link is understandable to another reviewer."
-          ]
-        }
-      ]
-    }
-  ]
-}
+    "id":  "upload-and-link-evidence",
+    "slug":  "upload-and-link-evidence",
+    "collectionId":  "evidence",
+    "type":  "troubleshooting",
+    "title":  "Upload evidence in Folderize and link it to controls",
+    "summary":  "Upload supporting documents to a control to demonstrate how your organisation meets its requirements. You can add evidence through the controlâ€™s Document Reference tab.",
+    "keywords":  [
 
+                 ],
+    "status":  "published",
+    "relatedArticleIds":  [
+                              "create-customer-defined-control",
+                              "map-controls-to-requirements",
+                              "review-compliance-readiness"
+                          ],
+    "contentOwner":  "To be assigned",
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Upload supporting documents to a control to demonstrate how your organisation meets its requirements. You can add evidence through the controlâ€™s Document Reference tab."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "You need:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Access to the relevant framework and control.",
+                                                          "Permission to edit the control and upload evidence.",
+                                                          "A supporting document in PDF, Word, Excel or image format."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The maximum file size is 10 MB per file."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use documents relevant to the control, such as access review records, training records, completed assessments or configuration screenshots."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Upload evidence to a control",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Go to Compliance Management â†’ Frameworks.",
+                                                          "Open the framework containing the control.",
+                                                          "Find the control and open its actions menu.",
+                                                          "Select Edit.",
+                                                          "Open the Document Reference tab.",
+                                                          "Under Evidence, select Add Evidence.",
+                                                          "Drag your file into the upload area, or select Browse File to choose it.",
+                                                          "Select Add.",
+                                                          "Complete any other required fields in the control form.",
+                                                          "Select Save."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Selecting Add prepares the file for upload. The file is uploaded when you save the control."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Confirm that the evidence was attached",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "After saving:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Find the control again.",
+                                                          "Expand the control row.",
+                                                          "Check the Evidence Documents section for the uploaded document."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "You can also select Edit â†’ Document Reference and check Attached Evidence Documents."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If you uploaded several files, confirm that each file appears. If an upload failed, retry only the missing files."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Attaching evidence does not automatically confirm that the control has been approved or that the document is sufficient for an audit."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Troubleshooting",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "EV-03 â€” Find controls with missing evidence"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}
