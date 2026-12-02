@@ -12,6 +12,7 @@
     "evidence",
     "evaluation"
   ],
+  "version": "0.1",
   "status": "draft",
   "relatedArticleIds": [
     "drisk-platform-terminology",

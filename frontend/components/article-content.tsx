@@ -11,6 +11,21 @@ function ContentBlockView({ block }: { block: ContentBlock }) {
       return <ol>{block.items.map((item) => <li key={item}>{item}</li>)}</ol>;
     case "bullet-list":
       return <ul>{block.items.map((item) => <li key={item}>{item}</li>)}</ul>;
+    case "table":
+      return (
+        <div className="overflow-x-auto">
+          <table>
+            <thead>
+              <tr>{block.rows[0].map((cell) => <th key={cell}>{cell}</th>)}</tr>
+            </thead>
+            <tbody>
+              {block.rows.slice(1).map((row, rowIndex) => (
+                <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={`${rowIndex}-${cellIndex}`}>{cell}</td>)}</tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
     case "image":
       return (
         <figure>

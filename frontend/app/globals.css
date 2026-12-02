@@ -186,4 +186,30 @@
     color: var(--color-N-600);
     font-size: 0.875rem;
   }
+
+  .article-content table {
+    margin-top: 1.5rem;
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+
+  .article-content th,
+  .article-content td {
+    border: 1px solid var(--color-N-200);
+    padding: 0.75rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .article-content th {
+    background: var(--color-N-100);
+    font-weight: 600;
+    color: var(--color-N-900);
+  }
+
+  .article-content td {
+    color: var(--color-N-700);
+    line-height: 1.5;
+  }
 }

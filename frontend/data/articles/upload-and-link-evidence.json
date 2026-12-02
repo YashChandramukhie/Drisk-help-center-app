@@ -3,53 +3,91 @@
   "slug": "upload-and-link-evidence",
   "collectionId": "evidence",
   "type": "instructional",
-  "title": "Upload and link evidence",
-  "summary": "A draft guide for adding evidence and connecting it to the relevant compliance work.",
-  "keywords": [
-    "evidence",
-    "upload",
-    "link evidence",
-    "documents"
-  ],
+  "title": "Upload evidence in Folderize and link it to controls",
+  "summary": "Learn how to upload supporting evidence to Folderize and associate it with the correct control. Draft instructions require verification against the live platform.",
+  "keywords": ["Folderize", "evidence", "upload", "controls", "link evidence"],
+  "version": "0.1",
   "status": "draft",
   "relatedArticleIds": [
     "create-customer-defined-control",
     "map-controls-to-requirements",
     "review-compliance-readiness"
   ],
-  "contentOwner": "To be assigned",
+  "contentOwner": null,
   "lastReviewedDate": null,
   "sections": [
     {
-      "id": "prerequisites",
-      "title": "Prerequisites",
+      "id": "overview",
+      "title": "Overview",
       "blocks": [
-        {
-          "type": "bullet-list",
-          "items": [
-            "Use an approved document or record that supports the relevant compliance work.",
-            "Check that the evidence does not contain information that your organisation should not upload.",
-            "Confirm the control, requirement, or assessment item to which the evidence should be linked."
-          ]
-        }
+        {"type": "paragraph", "text": "Upload supporting evidence to Folderize and link it to the control it supports. Linking evidence helps reviewers find the information needed to assess how a control has been implemented or operated."},
+        {"type": "paragraph", "text": "Evidence could include a completed access review, a training attendance record, or a configuration report. Choose information relevant to the control and the period being reviewed."}
       ]
     },
     {
-      "id": "steps",
-      "title": "Steps",
+      "id": "before-you-begin",
+      "title": "Before you begin",
       "blocks": [
-        {
-          "type": "ordered-list",
-          "items": [
-            "Open the approved DRisk area for managing evidence.",
-            "Choose the workflow for adding a document or evidence record.",
-            "Provide the information requested by your configured workflow and add the approved file if appropriate.",
-            "Link the evidence to the relevant control, requirement, or assessment item.",
-            "Review the saved record and confirm that the link is understandable to another reviewer."
-          ]
-        }
+        {"type": "bullet-list", "items": [
+          "Make sure you have access to the relevant organisation and permission to upload and link evidence.",
+          "Check that the control you want to support already exists.",
+          "Prepare a readable, relevant file that is appropriate to share.",
+          "Identify the activity or review period the evidence covers."
+        ]},
+        {"type": "paragraph", "text": "[VERIFY: Required permissions, supported file formats, maximum file size, and any subscription restrictions.]"}
+      ]
+    },
+    {
+      "id": "upload-evidence",
+      "title": "Upload your evidence",
+      "blocks": [
+        {"type": "ordered-list", "items": [
+          "Open Folderize from [VERIFY: navigation location].",
+          "Open [VERIFY: the destination folder or evidence location].",
+          "Select [VERIFY: upload action].",
+          "Choose the file from your device.",
+          "Complete the required fields shown on screen. Use a clear title that identifies the evidence and its period, where appropriate.",
+          "Select [VERIFY: upload/save action] and wait for the operation to finish.",
+          "Confirm that the evidence appears in the intended location. Open or download it using the available action to check that you uploaded the correct file."
+        ]},
+        {"type": "paragraph", "text": "[SCREENSHOT EV-01-A: Upload screen with fictional sample information.]"}
+      ]
+    },
+    {
+      "id": "link-evidence",
+      "title": "Link the evidence to a control",
+      "blocks": [
+        {"type": "ordered-list", "items": [
+          "Open [VERIFY: the uploaded evidence record or the target control—the supported starting point].",
+          "Select [VERIFY: action for linking evidence and controls].",
+          "Find the intended control. Check its identifier and description before selecting it.",
+          "Confirm the relationship using [VERIFY: save/link action].",
+          "Open the control and check that the intended evidence is listed."
+        ]},
+        {"type": "paragraph", "text": "[VERIFY: Whether linking happens during upload or afterwards, and whether one evidence item can support multiple controls.]"},
+        {"type": "paragraph", "text": "[SCREENSHOT EV-01-B: Selection of a demonstration control.]"},
+        {"type": "paragraph", "text": "[SCREENSHOT EV-01-C: Saved control showing the linked evidence.]"}
+      ]
+    },
+    {
+      "id": "expected-result",
+      "title": "Expected result",
+      "blocks": [
+        {"type": "paragraph", "text": "The correct evidence is saved in Folderize and associated with the intended control."},
+        {"type": "paragraph", "text": "Uploading a file and linking it to a control does not, by itself, establish that the evidence is sufficient or that the control is effective. The responsible reviewer should assess its relevance and completeness."}
+      ]
+    },
+    {
+      "id": "common-problems",
+      "title": "Common problems",
+      "blocks": [
+        {"type": "heading", "text": "The upload fails", "level": 3},
+        {"type": "paragraph", "text": "Read the error message and check the confirmed file format and size limits. Check whether the file was saved before retrying to avoid duplicates."},
+        {"type": "heading", "text": "The control cannot be found", "level": 3},
+        {"type": "paragraph", "text": "Check the organisation, control identifier, and your access permissions."},
+        {"type": "heading", "text": "The file is uploaded but does not appear against the control", "level": 3},
+        {"type": "paragraph", "text": "Check whether linking requires a separate action and whether the relationship was saved."}
       ]
     }
   ]
 }
-

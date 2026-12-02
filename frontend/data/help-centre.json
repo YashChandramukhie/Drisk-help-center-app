@@ -75,15 +75,19 @@
   "articleFiles": [
     "articles/welcome-to-drisk.json",
     "articles/drisk-platform-terminology.json",
+    "articles/sign-in-and-reset-your-password.json",
     "articles/navigate-drisk-dashboard.json",
+    "articles/your-first-30-days.json",
+    "articles/overview-of-drisk-modules.json",
     "articles/understand-users-roles-permissions.json",
+    "articles/invite-edit-and-deactivate-users.json",
+    "articles/change-a-user-s-role.json",
     "articles/view-and-select-compliance-framework.json",
     "articles/understand-framework-requirements.json",
     "articles/create-customer-defined-control.json",
     "articles/map-controls-to-requirements.json",
     "articles/upload-and-link-evidence.json",
     "articles/review-compliance-readiness.json",
-    "articles/manage-organisation-settings.json",
     "articles/report-an-issue.json"
   ]
 }

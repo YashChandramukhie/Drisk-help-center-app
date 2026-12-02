@@ -9,6 +9,7 @@ import {
   getCollection,
   getVisibleArticle,
   helpCentre,
+  isGenuineContentOwner,
   visibleArticles,
 } from "../../../lib/content";
 import type { HelpCentreArticle } from "../../../lib/content";
@@ -33,11 +34,11 @@ export default async function ArticlePage({
   if (!article) notFound();
 
   const collection = getCollection(article.collectionId);
-  const relatedArticles = article.relatedArticleIds
-    .map((relatedId) => helpCentre.articles.find((candidate) => candidate.id === relatedId))
-    .filter((relatedArticle): relatedArticle is HelpCentreArticle =>
-      visibleArticles.some((visibleArticle) => visibleArticle.id === relatedArticle?.id),
-    );
+  const relatedLinks = article.relatedLinks ?? article.relatedArticleIds.map((relatedId) => ({
+    articleId: relatedId,
+    label: relatedId,
+    resolved: helpCentre.articles.some((candidate) => candidate.id === relatedId),
+  }));
 
   return (
     <>
@@ -57,20 +58,46 @@ export default async function ArticlePage({
             </div>
             <h1 className="mt-3 text-h1-m font-bold md:text-h1">{article.title}</h1>
             <p className="mt-5 text-lg leading-8 text-N-600">{article.summary}</p>
+            <dl className="mt-6 flex flex-wrap gap-x-6 gap-y-3 text-sm text-N-600">
+              <div>
+                <dt className="font-semibold text-N-900">Version</dt>
+                <dd>{article.version}</dd>
+              </div>
+              {article.lastReviewedDate !== null && (
+                <div>
+                  <dt className="font-semibold text-N-900">Last reviewed</dt>
+                  <dd>{article.lastReviewedDate}</dd>
+                </div>
+              )}
+              {isGenuineContentOwner(article.contentOwner) && (
+                <div>
+                  <dt className="font-semibold text-N-900">Content owner</dt>
+                  <dd>{article.contentOwner}</dd>
+                </div>
+              )}
+            </dl>
             <ArticleContent sections={article.sections} />
           </article>
 
-          {relatedArticles.length > 0 && (
+          {relatedLinks.length > 0 && (
             <aside aria-labelledby="related-heading" className="mt-14 border-t border-N-200 pt-8">
               <h2 id="related-heading" className="text-h2-m font-semibold md:text-h2">Related articles</h2>
               <ul className="mt-4 space-y-3">
-                {relatedArticles.map((relatedArticle) => (
-                  <li key={relatedArticle.id}>
-                    <Link href={`/articles/${relatedArticle.slug}`} className="font-semibold text-P-600 hover:text-P-800 hover:underline">
-                      {relatedArticle.title}
-                    </Link>
+                {relatedLinks.map((relatedLink) => {
+                  const relatedArticle = helpCentre.articles.find((candidate) => candidate.id === relatedLink.articleId);
+                  const isVisible = relatedArticle && visibleArticles.some((candidate) => candidate.id === relatedArticle.id);
+                  return <li key={relatedLink.articleId}>
+                    {isVisible ? (
+                      <Link href={`/articles/${relatedArticle.slug}`} className="font-semibold text-P-600 hover:text-P-800 hover:underline">
+                        {relatedLink.label}
+                      </Link>
+                    ) : (
+                      <span className="text-N-600" title="This related article is not imported into the repository.">
+                        {relatedLink.label} <span className="text-xs uppercase tracking-wide text-amber-700">(unresolved)</span>
+                      </span>
+                    )}
                   </li>
-                ))}
+                })}
               </ul>
             </aside>
           )}

@@ -11,6 +11,9 @@ function articleText(article: HelpCentreArticle): string {
       if (block.type === "ordered-list" || block.type === "bullet-list") {
         return block.items.join(" ");
       }
+      if (block.type === "table") {
+        return block.rows.flat().join(" ");
+      }
       return block.type === "image" ? `${block.alt} ${block.caption ?? ""}` : block.text;
     })
     .join(" ");
