@@ -11,6 +11,7 @@
     "link evidence",
     "documents"
   ],
+  "version": "0.1",
   "status": "draft",
   "relatedArticleIds": [
     "create-customer-defined-control",

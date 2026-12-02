@@ -11,7 +11,13 @@ function articleText(article: HelpCentreArticle): string {
       if (block.type === "ordered-list" || block.type === "bullet-list") {
         return block.items.join(" ");
       }
-      return block.type === "image" ? `${block.alt} ${block.caption ?? ""}` : block.text;
+      if (block.type === "image") {
+        return `${block.alt} ${block.caption ?? ""}`;
+      }
+      if (block.type === "table") {
+        return block.rows.flat().join(" ");
+      }
+      return block.text;
     })
     .join(" ");
 }

@@ -1,0 +1,229 @@
+{
+    "id":  "invite-edit-and-deactivate-users",
+    "slug":  "invite-edit-and-deactivate-users",
+    "collectionId":  "users-and-administration",
+    "type":  "instructional",
+    "title":  "Invite, Edit and Deactivate Users",
+    "summary":  "This article explains how authorised users can invite new users, update existing user information and deactivate accounts that should no longer have access to DRisk.",
+    "keywords":  [
+                     "Invite, Edit and Deactivate Users",
+                     "DRisk",
+                     "Users and Administration"
+                 ],
+    "version":  "0.1",
+    "status":  "review",
+    "relatedArticleIds":  [
+                              "understand-users-roles-permissions",
+                              "sign-in-and-reset-your-password",
+                              "your-first-30-days",
+                              "change-a-user-s-role"
+                          ],
+    "relatedLinks":  [
+                         {
+                             "articleId":  "understand-users-roles-permissions",
+                             "label":  "AD-01 — Understand users, roles and permissions",
+                             "resolved":  true
+                         },
+                         {
+                             "articleId":  "sign-in-and-reset-your-password",
+                             "label":  "GS-03 — Sign in and reset your password",
+                             "resolved":  true
+                         },
+                         {
+                             "articleId":  "your-first-30-days",
+                             "label":  "GS-05 — Your first 30 days: quick-start checklist",
+                             "resolved":  true
+                         },
+                         {
+                             "articleId":  "change-a-user-s-role",
+                             "label":  "AD-03 — Change a user’s role",
+                             "resolved":  true
+                         }
+                     ],
+    "contentOwner":  "To be assigned",
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "This article explains how authorised users can invite new users, update existing user information and deactivate accounts that should no longer have access to DRisk."
+                                        }
+                                    ]
+                     },
+                     {
+                         "id":  "applies-to",
+                         "title":  "Applies to,",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Users authorised to invite, edit or deactivate accounts through User Management."
+                                        }
+                                    ]
+                     },
+                     {
+                         "id":  "before-you-start",
+                         "title":  "Before you start",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "You have permission to perform the required user-management action.",
+                                                          "You have identified the correct person and account.",
+                                                          "For invitations, you have the person’s correct business email address and agreed role and department.",
+                                                          "For access changes or deactivation, you have the required organisational approval.",
+                                                          "You have identified any responsibilities that need to be reassigned before access is removed."
+                                                      ]
+                                        }
+                                    ]
+                     },
+                     {
+                         "id":  "invite-a-user",
+                         "title":  "Invite a user",
+                         "blocks":  [
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open User Management.",
+                                                          "Select Users.",
+                                                          "Select Invite user or the equivalent option.",
+                                                          "Enter the user’s name and business email address.",
+                                                          "Select the appropriate department.",
+                                                          "Assign the required role.",
+                                                          "Review the information entered.",
+                                                          "Send the invitation."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The invited user receives an email with instructions for completing registration. If the invitation does not arrive, follow the troubleshooting guidance below."
+                                        }
+                                    ]
+                     },
+                     {
+                         "id":  "edit-a-user",
+                         "title":  "Edit a user",
+                         "blocks":  [
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open User Management.",
+                                                          "Select Users.",
+                                                          "Locate the required user.",
+                                                          "Open the user record.",
+                                                          "Select Edit.",
+                                                          "Update the relevant editable fields. Check that the changes apply to the correct user.",
+                                                          "Review the changes.",
+                                                          "Save the user record."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Changes to roles or permissions should follow the organisation’s access-approval process."
+                                        }
+                                    ]
+                     },
+                     {
+                         "id":  "deactivate-a-user",
+                         "title":  "Deactivate a user",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Deactivate an account when the user no longer requires DRisk access. Follow your organisation’s access-removal process and arrange reassignment of outstanding responsibilities where necessary."
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open the required user record.",
+                                                          "Select Deactivate.",
+                                                          "Review the confirmation message.",
+                                                          "Confirm the deactivation.",
+                                                          "Verify that the user’s status has changed."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "After deactivation, check the account status and confirm that access has been removed as expected. Follow your organisation’s procedures for retaining historical records and reassigning outstanding work."
+                                        }
+                                    ]
+                     },
+                     {
+                         "id":  "the-invitation-was-not-received",
+                         "title":  "The invitation was not received",
+                         "blocks":  [
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Confirm the email address.",
+                                                          "Ask the user to check their spam folder.",
+                                                          "Resend the invitation if supported.",
+                                                          "Check whether the organisation’s email controls blocked it."
+                                                      ]
+                                        }
+                                    ]
+                     },
+                     {
+                         "id":  "the-user-already-exists",
+                         "title":  "The user already exists",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Search the Users list using the person’s email address and review the existing account before sending another invitation. Contact an authorised administrator if you are unsure how to proceed."
+                                        }
+                                    ]
+                     },
+                     {
+                         "id":  "a-role-or-department-is-unavailable",
+                         "title":  "A role or department is unavailable",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm that the role or department has been created and that you have permission to assign it."
+                                        }
+                                    ]
+                     },
+                     {
+                         "id":  "the-account-cannot-be-deactivated",
+                         "title":  "The account cannot be deactivated",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Read any message displayed and confirm that you have permission to deactivate the account. If DRisk identifies outstanding responsibilities or another restriction, follow the instructions provided. Contact your organisation’s DRisk administrator if the issue remains unresolved."
+                                        }
+                                    ]
+                     },
+                     {
+                         "id":  "after-inviting-or-editing-a-user",
+                         "title":  "After inviting or editing a user",
+                         "blocks":  [
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "For new users, confirm that registration has been completed.",
+                                                          "Review the assigned role and department.",
+                                                          "Confirm that access matches the user’s agreed responsibilities."
+                                                      ]
+                                        }
+                                    ]
+                     },
+                     {
+                         "id":  "after-deactivating-a-user",
+                         "title":  "After deactivating a user",
+                         "blocks":  [
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Confirm the updated account status.",
+                                                          "Check that outstanding responsibilities have been reassigned as required."
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

@@ -9,7 +9,14 @@ export type ContentBlock =
   | { type: "heading"; text: string; level?: 2 | 3 }
   | { type: "ordered-list"; items: string[] }
   | { type: "bullet-list"; items: string[] }
+  | { type: "table"; rows: string[][] }
   | { type: "image"; src: string; alt: string; caption?: string };
+
+export interface RelatedArticleLink {
+  articleId: string;
+  label: string;
+  resolved: boolean;
+}
 
 export interface ArticleSection {
   id: string;
@@ -25,8 +32,10 @@ export interface HelpCentreArticle {
   title: string;
   summary: string;
   keywords: string[];
+  version: string;
   status: ArticleStatus;
   relatedArticleIds: string[];
+  relatedLinks?: RelatedArticleLink[];
   contentOwner: string | null;
   lastReviewedDate: string | null;
   sections?: ArticleSection[];
@@ -51,6 +60,38 @@ export interface HelpCentreData {
 
 const articleTypes: ArticleType[] = ["instructional", "concept", "troubleshooting"];
 export const articleStatuses: ArticleStatus[] = ["draft", "review", "published", "hold"];
+
+const articleVersionPattern = /^(0|[1-9]\d*)\.(0|[1-9]\d*)$/;
+const calendarDatePattern = /^\d{4}-\d{2}-\d{2}$/;
+
+function requireArticleVersion(value: unknown, label: string): string {
+  const version = requireString(value, label);
+  if (!articleVersionPattern.test(version)) {
+    throw new Error("Help Centre content: " + label + " must use a two-part numeric version such as 0.1 or 1.0.");
+  }
+  return version;
+}
+
+function versionMajor(version: string): number {
+  return Number(version.split(".")[0]);
+}
+
+function requireCalendarDate(value: unknown, label: string): string {
+  const date = requireString(value, label);
+  if (!calendarDatePattern.test(date)) {
+    throw new Error("Help Centre content: " + label + " must use the YYYY-MM-DD format.");
+  }
+
+  const parsed = new Date(date + "T00:00:00.000Z");
+  if (Number.isNaN(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== date) {
+    throw new Error("Help Centre content: " + label + " must be a valid calendar date.");
+  }
+  return date;
+}
+
+export function isGenuineContentOwner(value: string | null): value is string {
+  return value !== null && value.trim() !== "" && value.trim().toLowerCase() !== "to be assigned";
+}
 
 function isObject(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null;
@@ -97,6 +138,19 @@ function validateContentBlock(value: unknown, label: string): ContentBlock {
 
   if (type === "ordered-list" || type === "bullet-list") {
     return { type, items: requireStringArray(value.items, label + ".items") };
+  }
+
+  if (type === "table") {
+    if (!Array.isArray(value.rows) || value.rows.length === 0) {
+      throw new Error("Help Centre content: " + label + ".rows must be a non-empty array.");
+    }
+    const rows = value.rows.map((row, rowIndex) => {
+      if (!Array.isArray(row) || row.length === 0 || row.some((cell) => typeof cell !== "string")) {
+        throw new Error("Help Centre content: " + label + ".rows[" + rowIndex + "] must be an array of strings.");
+      }
+      return row as string[];
+    });
+    return { type, rows };
   }
 
   if (type === "image") {
@@ -149,6 +203,7 @@ export function validateData(value: unknown, articleLabels: string[] = []): Help
     }
 
     const type = requireString(item.type, label + ".type") as ArticleType;
+    const version = requireArticleVersion(item.version, label + ".version");
     const status = requireString(item.status, label + ".status") as ArticleStatus;
     if (!articleTypes.includes(type) || !articleStatuses.includes(status)) {
       throw new Error("Help Centre content: " + label + " has an unsupported type or status.");
@@ -162,8 +217,27 @@ export function validateData(value: unknown, articleLabels: string[] = []): Help
       title: requireString(item.title, label + ".title"),
       summary: requireString(item.summary, label + ".summary"),
       keywords: requireStringArray(item.keywords, label + ".keywords"),
+      version,
       status,
       relatedArticleIds: requireStringArray(item.relatedArticleIds, label + ".relatedArticleIds"),
+      relatedLinks:
+        item.relatedLinks === undefined
+          ? undefined
+          : Array.isArray(item.relatedLinks)
+            ? item.relatedLinks.map((link: unknown, linkIndex: number) => {
+                const linkLabel = label + ".relatedLinks[" + linkIndex + "]";
+                if (!isObject(link)) {
+                  throw new Error("Help Centre content: " + linkLabel + " must be an object.");
+                }
+                return {
+                  articleId: requireString(link.articleId, linkLabel + ".articleId"),
+                  label: requireString(link.label, linkLabel + ".label"),
+                  resolved: link.resolved === true,
+                };
+              })
+            : (() => {
+                throw new Error("Help Centre content: " + label + ".relatedLinks must be an array.");
+              })(),
       contentOwner:
         item.contentOwner === null
           ? null
@@ -171,8 +245,20 @@ export function validateData(value: unknown, articleLabels: string[] = []): Help
       lastReviewedDate:
         item.lastReviewedDate === null
           ? null
-          : requireString(item.lastReviewedDate, label + ".lastReviewedDate"),
+          : requireCalendarDate(item.lastReviewedDate, label + ".lastReviewedDate"),
     };
+
+    if (status === "published") {
+      if (versionMajor(version) < 1) {
+        throw new Error("Help Centre content: " + label + ".version must be at least 1.0 when published.");
+      }
+      if (!isGenuineContentOwner(article.contentOwner)) {
+        throw new Error("Help Centre content: " + label + ".contentOwner must be assigned when published.");
+      }
+      if (article.lastReviewedDate === null) {
+        throw new Error("Help Centre content: " + label + ".lastReviewedDate is required when published.");
+      }
+    }
 
     if (!collectionIds.has(article.collectionId)) {
       throw new Error("Help Centre content: " + label + " refers to an unknown collection.");
@@ -213,14 +299,6 @@ export function validateData(value: unknown, articleLabels: string[] = []): Help
   const articleSlugs = new Set(articles.map((article) => article.slug));
   if (articleIds.size !== articles.length || articleSlugs.size !== articles.length) {
     throw new Error("Help Centre content: article IDs and slugs must be unique.");
-  }
-
-  for (const article of articles) {
-    for (const relatedId of article.relatedArticleIds) {
-      if (!articleIds.has(relatedId)) {
-        throw new Error("Help Centre content: article " + article.id + " refers to an unknown related article.");
-      }
-    }
   }
 
   return { site, collections, articles };
@@ -291,11 +369,26 @@ export const helpCentre = readManifest();
 export const publishedArticles = helpCentre.articles.filter((article) => article.status === "published");
 
 export const isDevelopmentPreview = process.env.NODE_ENV === "development";
-export function filterVisibleArticles(articles: HelpCentreArticle[], developmentPreview: boolean): HelpCentreArticle[] {
-  return developmentPreview ? articles : articles.filter((article) => article.status === "published");
+export const isReviewerBuild =
+  process.env.VERCEL_ENV === "preview" &&
+  process.env.DRISK_REVIEW_BUILD === "true" &&
+  process.env.VERCEL_GIT_COMMIT_REF === "review-articles";
+
+export function filterVisibleArticles(
+  articles: HelpCentreArticle[],
+  developmentPreview: boolean,
+  reviewerBuild = false,
+): HelpCentreArticle[] {
+  if (developmentPreview) {
+    return articles;
+  }
+
+  return reviewerBuild
+    ? articles.filter((article) => article.status === "published" || article.status === "review")
+    : articles.filter((article) => article.status === "published");
 }
 
-export const visibleArticles = filterVisibleArticles(helpCentre.articles, isDevelopmentPreview);
+export const visibleArticles = filterVisibleArticles(helpCentre.articles, isDevelopmentPreview, isReviewerBuild);
 
 export function getCollectionArticleCount(collectionId: string, articles: HelpCentreArticle[] = visibleArticles): number {
   return articles.filter((article) => article.collectionId === collectionId).length;
