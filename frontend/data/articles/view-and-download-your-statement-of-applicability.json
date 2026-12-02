@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -48,7 +48,7 @@
                                             "items":  [
                                                           "You can access the required framework.",
                                                           "You have confirmed its name and version.",
-                                                          "You understand the organisation’s agreed scope.",
+                                                          "You understand the organisationâ€™s agreed scope.",
                                                           "You have permission to view and download the information."
                                                       ]
                                         },
@@ -112,7 +112,7 @@
                                                           "Review the control references and names.",
                                                           "Check the Applicable, Status and Docs columns.",
                                                           "Expand an entry to inspect its Justification, Document Reference and Remarks.",
-                                                          "Use Expand all where you need to review a group’s entries."
+                                                          "Use Expand all where you need to review a groupâ€™s entries."
                                                       ]
                                         },
                                         {
@@ -157,7 +157,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Downloading does not approve the document. Follow your organisation’s review and document-control procedures before sharing or submitting it."
+                                            "text":  "Downloading does not approve the document. Follow your organisationâ€™s review and document-control procedures before sharing or submitting it."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -169,7 +169,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review the selected update mode and follow your organisation’s process before running an evaluation. Check any resulting changes before relying on them."
+                                            "text":  "Review the selected update mode and follow your organisationâ€™s process before running an evaluation. Check any resulting changes before relying on them."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -226,7 +226,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Complete the organisation’s review and approval process.",
+                                                          "Complete the organisationâ€™s review and approval process.",
                                                           "Store the reviewed version securely.",
                                                           "Share it through authorised channels.",
                                                           "Review it when scope, applicability or implementation information changes."
@@ -239,10 +239,10 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "FW-01 — View and select a compliance framework",
-                                                          "FW-02 — Define your compliance scope",
-                                                          "FW-04 — Mark a control Not Applicable and record the justification",
-                                                          "FW-05 — Understand framework requirements"
+                                                          "FW-01 â€” View and select a compliance framework",
+                                                          "FW-02 â€” Define your compliance scope",
+                                                          "FW-04 â€” Mark a control Not Applicable and record the justification",
+                                                          "FW-05 â€” Understand framework requirements"
                                                       ]
                                         }
                                     ]

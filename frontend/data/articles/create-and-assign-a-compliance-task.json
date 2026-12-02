@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -167,7 +167,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review the task’s progress with the assignee and follow up before the due date."
+                                            "text":  "Review the taskâ€™s progress with the assignee and follow up before the due date."
                                         },
                                         {
                                             "type":  "heading",
@@ -177,8 +177,8 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "TW-03 — Track open and overdue tasks",
-                                                          "AD-01 — Understand users, roles and permissions"
+                                                          "TW-03 â€” Track open and overdue tasks",
+                                                          "AD-01 â€” Understand users, roles and permissions"
                                                       ]
                                         }
                                     ]

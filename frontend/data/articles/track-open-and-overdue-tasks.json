@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -41,12 +41,12 @@
                                             "items":  [
                                                           "Can access the relevant task board.",
                                                           "Know which work you are reviewing.",
-                                                          "Understand how your organisation uses the board’s statuses."
+                                                          "Understand how your organisation uses the boardâ€™s statuses."
                                                       ]
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Boards can have different status columns. In this article, “open tasks” means unfinished work; it does not refer to a confirmed status named Open."
+                                            "text":  "Boards can have different status columns. In this article, â€œopen tasksâ€ means unfinished work; it does not refer to a confirmed status named Open."
                                         },
                                         {
                                             "type":  "heading",
@@ -74,7 +74,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Review the board’s status columns and task counts.",
+                                                          "Review the boardâ€™s status columns and task counts.",
                                                           "Look through the columns representing unfinished work.",
                                                           "Use Search tasks by title, description, or ID to find a particular task.",
                                                           "Select a task card to open its details."
@@ -86,7 +86,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review the board’s status columns and the due dates shown on task cards."
+                                            "text":  "Review the boardâ€™s status columns and the due dates shown on task cards."
                                         },
                                         {
                                             "type":  "heading",
@@ -113,7 +113,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "A red date is a prompt to investigate. Review the task’s actual position before deciding whether it needs escalation."
+                                            "text":  "A red date is a prompt to investigate. Review the taskâ€™s actual position before deciding whether it needs escalation."
                                         },
                                         {
                                             "type":  "heading",
@@ -161,7 +161,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "If escalation is needed, follow your organisation’s agreed process. An overdue task should not be assumed to trigger an automatic escalation."
+                                            "text":  "If escalation is needed, follow your organisationâ€™s agreed process. An overdue task should not be assumed to trigger an automatic escalation."
                                         },
                                         {
                                             "type":  "heading",
@@ -170,7 +170,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review tasks in the board’s completion column when checking whether work has finished."
+                                            "text":  "Review tasks in the boardâ€™s completion column when checking whether work has finished."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -202,8 +202,8 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "TW-01 — Create and assign a compliance task",
-                                                          "TW-02 — Set up an approval or escalation rule"
+                                                          "TW-01 â€” Create and assign a compliance task",
+                                                          "TW-02 â€” Set up an approval or escalation rule"
                                                       ]
                                         }
                                     ]

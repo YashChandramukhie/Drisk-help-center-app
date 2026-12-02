@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
                               "welcome-to-drisk",
                               "understand-framework-requirements",
@@ -87,13 +87,13 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "GS-01 — Welcome to DRisk",
-                                                          "GS-03 — Sign in and reset your password",
-                                                          "GS-04 — Navigate the DRisk dashboard",
-                                                          "GS-05 — Your first 30 days: quick-start checklist",
-                                                          "GS-06 — Overview of DRisk modules",
-                                                          "AD-01 — Understand users, roles and permissions",
-                                                          "FW-05 — Understand framework requirements"
+                                                          "GS-01 â€” Welcome to DRisk",
+                                                          "GS-03 â€” Sign in and reset your password",
+                                                          "GS-04 â€” Navigate the DRisk dashboard",
+                                                          "GS-05 â€” Your first 30 days: quick-start checklist",
+                                                          "GS-06 â€” Overview of DRisk modules",
+                                                          "AD-01 â€” Understand users, roles and permissions",
+                                                          "FW-05 â€” Understand framework requirements"
                                                       ]
                                         }
                                     ]

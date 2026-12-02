@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -43,7 +43,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "The risk’s identification and assessment have been approved.",
+                                                          "The riskâ€™s identification and assessment have been approved.",
                                                           "The risk is available in the Risk Treatment step.",
                                                           "You have permission to treat the risk.",
                                                           "You know the treatment approach, responsible people and implementation date."
@@ -61,10 +61,10 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Risk Management → Risk Assessment \u0026 Treatment.",
+                                                          "Go to Risk Management â†’ Risk Assessment \u0026 Treatment.",
                                                           "Open the relevant department, sub-department if applicable, and core process.",
                                                           "Go to Risk Assessment.",
-                                                          "Review the risk’s assessment information."
+                                                          "Review the riskâ€™s assessment information."
                                                       ]
                                         },
                                         {
@@ -77,7 +77,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Editing an already approved assessment can send it back for approval. Read the form’s warning before saving changes."
+                                            "text":  "Editing an already approved assessment can send it back for approval. Read the formâ€™s warning before saving changes."
                                         },
                                         {
                                             "type":  "heading",
@@ -99,7 +99,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Choose the option appropriate to your organisation’s decision. Transferring a risk does not necessarily remove all responsibility or consequences."
+                                            "text":  "Choose the option appropriate to your organisationâ€™s decision. Transferring a risk does not necessarily remove all responsibility or consequences."
                                         },
                                         {
                                             "type":  "heading",
@@ -146,7 +146,7 @@
                                             "items":  [
                                                           "Open Edit risk treatment.",
                                                           "Select Manage Action Plan Items.",
-                                                          "Update each item’s status to reflect its actual progress.",
+                                                          "Update each itemâ€™s status to reflect its actual progress.",
                                                           "Return to the treatment form and save.",
                                                           "Review the updated assessment and residual risk information."
                                                       ]
@@ -216,8 +216,8 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "RM-01 — How DRisk scores risk",
-                                                          "RM-05 — Review the risk register and heatmap"
+                                                          "RM-01 â€” How DRisk scores risk",
+                                                          "RM-05 â€” Review the risk register and heatmap"
                                                       ]
                                         }
                                     ]

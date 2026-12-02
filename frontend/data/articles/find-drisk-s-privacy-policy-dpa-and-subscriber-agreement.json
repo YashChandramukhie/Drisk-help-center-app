@@ -3,12 +3,12 @@
     "slug":  "find-drisk-s-privacy-policy-dpa-and-subscriber-agreement",
     "collectionId":  "trust-and-data-protection",
     "type":  "concept",
-    "title":  "Find DRisk’s Privacy Policy, DPA and Subscriber Agreement",
-    "summary":  "Use this guide to locate DRisk’s privacy information and the contractual documents relevant to your organisation’s subscription.",
+    "title":  "Find DRiskâ€™s Privacy Policy, DPA and Subscriber Agreement",
+    "summary":  "Use this guide to locate DRiskâ€™s privacy information and the contractual documents relevant to your organisationâ€™s subscription.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -21,7 +21,7 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Use this guide to locate DRisk’s privacy information and the contractual documents relevant to your organisation’s subscription."
+                                            "text":  "Use this guide to locate DRiskâ€™s privacy information and the contractual documents relevant to your organisationâ€™s subscription."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -29,7 +29,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "[VERIFY: Official document titles. Earlier drafting used “Subscription Services Agreement”; confirm whether the published title is “Subscriber Agreement,” “Subscription Services Agreement,” or another name, and update this article accordingly.]"
+                                            "text":  "[VERIFY: Official document titles. Earlier drafting used â€œSubscription Services Agreementâ€; confirm whether the published title is â€œSubscriber Agreement,â€ â€œSubscription Services Agreement,â€ or another name, and update this article accordingly.]"
                                         },
                                         {
                                             "type":  "paragraph",
@@ -37,7 +37,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "[VERIFY: These descriptions against the approved documents, including the Privacy Policy’s scope and the formal title of the DPA.]"
+                                            "text":  "[VERIFY: These descriptions against the approved documents, including the Privacy Policyâ€™s scope and the formal title of the DPA.]"
                                         },
                                         {
                                             "type":  "heading",
@@ -50,7 +50,7 @@
                                                           "Open [INSERT VERIFIED DRISK WEBSITE ADDRESS].",
                                                           "Navigate to [VERIFY: footer or legal-information location].",
                                                           "Select [INSERT EXACT PRIVACY POLICY LINK LABEL].",
-                                                          "Check the policy’s scope, effective date, and contact information."
+                                                          "Check the policyâ€™s scope, effective date, and contact information."
                                                       ]
                                         },
                                         {
@@ -79,7 +79,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Check whether the document is incorporated into your organisation’s agreement and whether its schedules require customer-specific information."
+                                            "text":  "Check whether the document is incorporated into your organisationâ€™s agreement and whether its schedules require customer-specific information."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -123,7 +123,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "The document’s full title.",
+                                                          "The documentâ€™s full title.",
                                                           "The named contracting or operating entity.",
                                                           "Its version or effective date.",
                                                           "Whether it covers your enquiry or subscription.",
@@ -145,7 +145,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Specify the document required and whether you need the current public version or your organisation’s applicable contractual copy."
+                                            "text":  "Specify the document required and whether you need the current public version or your organisationâ€™s applicable contractual copy."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -168,7 +168,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "TR-01 — How DRisk protects your data"
+                                                          "TR-01 â€” How DRisk protects your data"
                                                       ]
                                         }
                                     ]

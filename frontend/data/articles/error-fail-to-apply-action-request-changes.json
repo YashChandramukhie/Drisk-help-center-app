@@ -3,12 +3,12 @@
     "slug":  "error-fail-to-apply-action-request-changes",
     "collectionId":  "troubleshooting-and-known-issues",
     "type":  "troubleshooting",
-    "title":  "Error: “Fail to apply action ‘Request Changes’”",
-    "summary":  "The message “Fail to apply action ‘Request Changes’” appears when attempting to request changes to a submitted item.",
+    "title":  "Error: â€œFail to apply action â€˜Request Changesâ€™â€",
+    "summary":  "The message â€œFail to apply action â€˜Request Changesâ€™â€ appears when attempting to request changes to a submitted item.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -21,7 +21,7 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The message “Fail to apply action ‘Request Changes’” appears when attempting to request changes to a submitted item."
+                                            "text":  "The message â€œFail to apply action â€˜Request Changesâ€™â€ appears when attempting to request changes to a submitted item."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -137,8 +137,8 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "FW-11 — Submit, approve or request changes to a control",
-                                                          "KI-01 — Approval card shows the wrong description"
+                                                          "FW-11 â€” Submit, approve or request changes to a control",
+                                                          "KI-01 â€” Approval card shows the wrong description"
                                                       ]
                                         },
                                         {

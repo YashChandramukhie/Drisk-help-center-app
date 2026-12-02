@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -25,7 +25,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "An approval rule routes an item for an authorised decision. An escalation rule brings an item to another person’s attention or changes its handling when a defined condition occurs."
+                                            "text":  "An approval rule routes an item for an authorised decision. An escalation rule brings an item to another personâ€™s attention or changes its handling when a defined condition occurs."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -175,9 +175,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "TW-01 — Create and assign a compliance task",
-                                                          "TW-03 — Track open and overdue tasks",
-                                                          "DP-03 — Send a policy for review and approval"
+                                                          "TW-01 â€” Create and assign a compliance task",
+                                                          "TW-03 â€” Track open and overdue tasks",
+                                                          "DP-03 â€” Send a policy for review and approval"
                                                       ]
                                         }
                                     ]

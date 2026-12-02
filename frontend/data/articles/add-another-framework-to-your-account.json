@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -25,7 +25,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Choose the route appropriate to your organisation’s needs."
+                                            "text":  "Choose the route appropriate to your organisationâ€™s needs."
                                         },
                                         {
                                             "type":  "heading",
@@ -38,7 +38,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Catalogue access and framework limits depend on the organisation’s plan. Contact your administrator if you are unsure about availability."
+                                            "text":  "Catalogue access and framework limits depend on the organisationâ€™s plan. Contact your administrator if you are unsure about availability."
                                         },
                                         {
                                             "type":  "heading",
@@ -48,7 +48,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Open Compliance Management → Framework Catalog.",
+                                                          "Open Compliance Management â†’ Framework Catalog.",
                                                           "Search for the required framework.",
                                                           "Review its name, version, publisher and description.",
                                                           "Check its access status.",
@@ -110,7 +110,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "After import completes, open Compliance Management → Frameworks.",
+                                                          "After import completes, open Compliance Management â†’ Frameworks.",
                                                           "Locate the framework.",
                                                           "Open it and confirm its version and content.",
                                                           "Review its controls or sections."
@@ -132,7 +132,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Open Compliance Management → Frameworks.",
+                                                          "Open Compliance Management â†’ Frameworks.",
                                                           "Select Add Framework.",
                                                           "Complete the form.",
                                                           "Select Add.",
@@ -209,10 +209,10 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "FW-01 — View and select a compliance framework",
-                                                          "FW-05 — Understand framework requirements",
-                                                          "FW-08 — Create a customer-defined control",
-                                                          "FW-13 — Supported frameworks and versions"
+                                                          "FW-01 â€” View and select a compliance framework",
+                                                          "FW-05 â€” Understand framework requirements",
+                                                          "FW-08 â€” Create a customer-defined control",
+                                                          "FW-13 â€” Supported frameworks and versions"
                                                       ]
                                         }
                                     ]

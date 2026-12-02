@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -29,7 +29,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The suggested timing is flexible. Complete only the activities relevant to your responsibilities and access, following your organisation’s onboarding plan. This checklist does not require every user to configure or use every module."
+                                            "text":  "The suggested timing is flexible. Complete only the activities relevant to your responsibilities and access, following your organisationâ€™s onboarding plan. This checklist does not require every user to configure or use every module."
                                         },
                                         {
                                             "type":  "heading",
@@ -54,14 +54,14 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Have your administrator’s invitation or an existing DRisk account available.",
+                                                          "Have your administratorâ€™s invitation or an existing DRisk account available.",
                                                           "Know who to contact for access and onboarding assistance.",
                                                           "Agree your initial responsibilities with your manager or administrator."
                                                       ]
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "Days 1–3: Set up your access",
+                                            "text":  "Days 1â€“3: Set up your access",
                                             "level":  3
                                         },
                                         {
@@ -71,20 +71,20 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Complete registration using your administrator’s invitation, if you have not already done so.",
+                                                          "Complete registration using your administratorâ€™s invitation, if you have not already done so.",
                                                           "Sign in to DRisk.",
                                                           "Review your profile information.",
                                                           "Confirm that the correct organisation is displayed.",
                                                           "Confirm your assigned access and responsibilities with your administrator. Check your department where applicable.",
                                                           "Review the modules available to you.",
                                                           "Contact your administrator if required modules are missing.",
-                                                          "Review your organisation’s security and acceptable-use requirements.",
-                                                          "Check the Two-step verification information in your user menu and follow your organisation’s account-security instructions."
+                                                          "Review your organisationâ€™s security and acceptable-use requirements.",
+                                                          "Check the Two-step verification information in your user menu and follow your organisationâ€™s account-security instructions."
                                                       ]
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "Days 4–7: Learn the platform",
+                                            "text":  "Days 4â€“7: Learn the platform",
                                             "level":  3
                                         },
                                         {
@@ -100,7 +100,7 @@
                                                           "Review the Task Board, if available to your role.",
                                                           "Open each module relevant to your responsibilities.",
                                                           "Learn how to locate records, use filters and review statuses.",
-                                                          "Identify your organisation’s DRisk administrator or support contact."
+                                                          "Identify your organisationâ€™s DRisk administrator or support contact."
                                                       ]
                                         },
                                         {
@@ -149,7 +149,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Review the organisation’s risk register.",
+                                                          "Review the organisationâ€™s risk register.",
                                                           "Check whether you own any risks or treatment actions.",
                                                           "Review treatment-action deadlines and progress, where recorded.",
                                                           "Confirm that relevant risks are linked to the appropriate assets."
@@ -218,11 +218,11 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "EV-01 — Upload evidence in Folderize and link it to controls",
-                                                          "RM-02 — Create a risk and link it to an asset",
-                                                          "DP-03 — Send a policy for review and approval",
-                                                          "TP-02 — Add and onboard a vendor",
-                                                          "TW-03 — Track open and overdue tasks"
+                                                          "EV-01 â€” Upload evidence in Folderize and link it to controls",
+                                                          "RM-02 â€” Create a risk and link it to an asset",
+                                                          "DP-03 â€” Send a policy for review and approval",
+                                                          "TP-02 â€” Add and onboard a vendor",
+                                                          "TW-03 â€” Track open and overdue tasks"
                                                       ]
                                         },
                                         {
@@ -249,7 +249,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Follow your organisation’s approval procedures before changing important compliance records."
+                                            "text":  "Follow your organisationâ€™s approval procedures before changing important compliance records."
                                         },
                                         {
                                             "type":  "heading",
@@ -304,7 +304,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review the item’s description, related record, owner and due date. Contact the person who assigned it if further clarification is required."
+                                            "text":  "Review the itemâ€™s description, related record, owner and due date. Contact the person who assigned it if further clarification is required."
                                         },
                                         {
                                             "type":  "heading",
@@ -341,7 +341,7 @@
                                                           "Maintain accurate controls, risks, evidence and documents.",
                                                           "Respond to review and approval requests.",
                                                           "Report access or platform issues promptly.",
-                                                          "Follow your organisation’s compliance procedures.",
+                                                          "Follow your organisationâ€™s compliance procedures.",
                                                           "Review Help Centre articles when using an unfamiliar feature."
                                                       ]
                                         },
@@ -353,14 +353,14 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "GS-01 — Welcome to DRisk",
-                                                          "GS-02 — DRisk platform terminology",
-                                                          "GS-03 — Sign in and reset your password",
-                                                          "GS-04 — Navigate the DRisk dashboard",
-                                                          "GS-06 — Overview of DRisk modules",
-                                                          "AD-01 — Understand users, roles and permissions",
-                                                          "AU-01 — Review compliance readiness",
-                                                          "TW-03 — Track open and overdue tasks"
+                                                          "GS-01 â€” Welcome to DRisk",
+                                                          "GS-02 â€” DRisk platform terminology",
+                                                          "GS-03 â€” Sign in and reset your password",
+                                                          "GS-04 â€” Navigate the DRisk dashboard",
+                                                          "GS-06 â€” Overview of DRisk modules",
+                                                          "AD-01 â€” Understand users, roles and permissions",
+                                                          "AU-01 â€” Review compliance readiness",
+                                                          "TW-03 â€” Track open and overdue tasks"
                                                       ]
                                         }
                                     ]

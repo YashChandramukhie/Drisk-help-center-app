@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -168,9 +168,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "IN-01 — Connect Jira",
-                                                          "IN-04 — Send a risk treatment action to Jira and track its status",
-                                                          "TP-06 — Link vendor findings to a Jira or ServiceNow ticket"
+                                                          "IN-01 â€” Connect Jira",
+                                                          "IN-04 â€” Send a risk treatment action to Jira and track its status",
+                                                          "TP-06 â€” Link vendor findings to a Jira or ServiceNow ticket"
                                                       ]
                                         },
                                         {

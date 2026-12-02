@@ -5,6 +5,7 @@ import { Breadcrumbs } from "../../../components/breadcrumbs";
 import { DraftPreviewNotice } from "../../../components/draft-preview-notice";
 import { SiteFooter } from "../../../components/site-footer";
 import { SiteHeader } from "../../../components/site-header";
+import { ArticleTitle } from "../../../components/article-title";
 import {
   getCollection,
   getVisibleArticle,
@@ -55,7 +56,7 @@ export default async function ArticlePage({
                 </span>
               )}
             </div>
-            <h1 className="mt-3 text-h1-m font-bold md:text-h1">{article.title}</h1>
+            <h1 className="mt-3 text-h1-m font-bold md:text-h1"><ArticleTitle>{article.title}</ArticleTitle></h1>
             <p className="mt-5 text-lg leading-8 text-N-600">{article.summary}</p>
             <ArticleContent sections={article.sections} />
           </article>

@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
                               "navigate-drisk-dashboard",
                               "welcome-to-drisk"
@@ -53,7 +53,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "A user is an individual who has access to an organisation’s DRisk workspace."
+                                            "text":  "A user is an individual who has access to an organisationâ€™s DRisk workspace."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -120,7 +120,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Permissions should be reviewed when a user’s responsibilities change."
+                                            "text":  "Permissions should be reviewed when a userâ€™s responsibilities change."
                                         },
                                         {
                                             "type":  "heading",
@@ -152,7 +152,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Account statusA user’s account status indicates their current account state. Review the status displayed in the user record and contact an authorised administrator if clarification or an access change is required."
+                                            "text":  "Account statusA userâ€™s account status indicates their current account state. Review the status displayed in the user record and contact an authorised administrator if clarification or an access change is required."
                                         },
                                         {
                                             "type":  "heading",
@@ -177,7 +177,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Next stepsIf you need a new account, a change to your role or an update to your department, contact your organisation’s DRisk administrator. Explain the access required for your responsibilities."
+                                            "text":  "Next stepsIf you need a new account, a change to your role or an update to your department, contact your organisationâ€™s DRisk administrator. Explain the access required for your responsibilities."
                                         },
                                         {
                                             "type":  "heading",
@@ -187,12 +187,12 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "GS-01 — Welcome to DRisk",
-                                                          "GS-02 — DRisk platform terminology",
-                                                          "GS-03 — Sign in and reset your password",
-                                                          "GS-05 — Your first 30 days: quick-start checklist",
-                                                          "AD-02 — Invite, edit and deactivate users",
-                                                          "AD-03 — Change a user’s role"
+                                                          "GS-01 â€” Welcome to DRisk",
+                                                          "GS-02 â€” DRisk platform terminology",
+                                                          "GS-03 â€” Sign in and reset your password",
+                                                          "GS-05 â€” Your first 30 days: quick-start checklist",
+                                                          "AD-02 â€” Invite, edit and deactivate users",
+                                                          "AD-03 â€” Change a userâ€™s role"
                                                       ]
                                         }
                                     ]

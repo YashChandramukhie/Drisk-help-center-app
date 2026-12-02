@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -46,7 +46,7 @@
                                             "items":  [
                                                           "You have permission to perform the required user-management action.",
                                                           "You have identified the correct person and account.",
-                                                          "For invitations, you have the person’s correct business email address and agreed role and department.",
+                                                          "For invitations, you have the personâ€™s correct business email address and agreed role and department.",
                                                           "For access changes or deactivation, you have the required organisational approval.",
                                                           "You have identified any responsibilities that need to be reassigned before access is removed."
                                                       ]
@@ -62,7 +62,7 @@
                                                           "Open User Management.",
                                                           "Select Users.",
                                                           "Select Invite user or the equivalent option.",
-                                                          "Enter the user’s name and business email address.",
+                                                          "Enter the userâ€™s name and business email address.",
                                                           "Select the appropriate department.",
                                                           "Assign the required role.",
                                                           "Review the information entered.",
@@ -93,7 +93,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Changes to roles or permissions should follow the organisation’s access-approval process."
+                                            "text":  "Changes to roles or permissions should follow the organisationâ€™s access-approval process."
                                         },
                                         {
                                             "type":  "heading",
@@ -102,7 +102,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Deactivate an account when the user no longer requires DRisk access. Follow your organisation’s access-removal process and arrange reassignment of outstanding responsibilities where necessary."
+                                            "text":  "Deactivate an account when the user no longer requires DRisk access. Follow your organisationâ€™s access-removal process and arrange reassignment of outstanding responsibilities where necessary."
                                         },
                                         {
                                             "type":  "bullet-list",
@@ -111,12 +111,12 @@
                                                           "Select Deactivate.",
                                                           "Review the confirmation message.",
                                                           "Confirm the deactivation.",
-                                                          "Verify that the user’s status has changed."
+                                                          "Verify that the userâ€™s status has changed."
                                                       ]
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "After deactivation, check the account status and confirm that access has been removed as expected. Follow your organisation’s procedures for retaining historical records and reassigning outstanding work."
+                                            "text":  "After deactivation, check the account status and confirm that access has been removed as expected. Follow your organisationâ€™s procedures for retaining historical records and reassigning outstanding work."
                                         },
                                         {
                                             "type":  "heading",
@@ -134,7 +134,7 @@
                                                           "Confirm the email address.",
                                                           "Ask the user to check their spam folder.",
                                                           "Resend the invitation if supported.",
-                                                          "Check whether the organisation’s email controls blocked it."
+                                                          "Check whether the organisationâ€™s email controls blocked it."
                                                       ]
                                         },
                                         {
@@ -144,7 +144,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Search the Users list using the person’s email address and review the existing account before sending another invitation. Contact an authorised administrator if you are unsure how to proceed."
+                                            "text":  "Search the Users list using the personâ€™s email address and review the existing account before sending another invitation. Contact an authorised administrator if you are unsure how to proceed."
                                         },
                                         {
                                             "type":  "heading",
@@ -162,7 +162,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Read any message displayed and confirm that you have permission to deactivate the account. If DRisk identifies outstanding responsibilities or another restriction, follow the instructions provided. Contact your organisation’s DRisk administrator if the issue remains unresolved."
+                                            "text":  "Read any message displayed and confirm that you have permission to deactivate the account. If DRisk identifies outstanding responsibilities or another restriction, follow the instructions provided. Contact your organisationâ€™s DRisk administrator if the issue remains unresolved."
                                         },
                                         {
                                             "type":  "heading",
@@ -179,7 +179,7 @@
                                             "items":  [
                                                           "For new users, confirm that registration has been completed.",
                                                           "Review the assigned role and department.",
-                                                          "Confirm that access matches the user’s agreed responsibilities."
+                                                          "Confirm that access matches the userâ€™s agreed responsibilities."
                                                       ]
                                         },
                                         {
@@ -202,10 +202,10 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "AD-01 — Understand users, roles and permissions",
-                                                          "GS-03 — Sign in and reset your password",
-                                                          "GS-05 — Your first 30 days: quick-start checklist",
-                                                          "AD-03 — Change a user’s role"
+                                                          "AD-01 â€” Understand users, roles and permissions",
+                                                          "GS-03 â€” Sign in and reset your password",
+                                                          "GS-05 â€” Your first 30 days: quick-start checklist",
+                                                          "AD-03 â€” Change a userâ€™s role"
                                                       ]
                                         }
                                     ]

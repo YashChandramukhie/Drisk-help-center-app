@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -48,7 +48,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Record the affected item’s identifier.",
+                                                          "Record the affected itemâ€™s identifier.",
                                                           "Note the description shown on the approval card.",
                                                           "Open the underlying record, if accessible.",
                                                           "Compare the relevant description and submission information.",
@@ -120,8 +120,8 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "FW-11 — Submit, approve or request changes to a control",
-                                                          "KI-02 — Error: “Fail to apply action ‘Request Changes’”"
+                                                          "FW-11 â€” Submit, approve or request changes to a control",
+                                                          "KI-02 â€” Error: â€œFail to apply action â€˜Request Changesâ€™â€"
                                                       ]
                                         },
                                         {

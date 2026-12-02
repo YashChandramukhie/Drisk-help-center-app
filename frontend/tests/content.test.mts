@@ -136,8 +136,7 @@ test("uses the 60-article source inventory and intended collection mappings", ()
     assert.equal(article.id, expected.slug, `${expected.id} preserves its article identity`);
     assert.equal(article.slug, expected.slug, `${expected.id} preserves its URL slug`);
   }
-  assert.equal(imported.filter(({ id }) => id.startsWith("TP-")).every(({ slug }) => bySlug.get(slug)?.status === "hold"), true);
-  assert.equal(imported.filter(({ id }) => !id.startsWith("TP-")).every(({ slug }) => bySlug.get(slug)?.status === "draft"), true);
+  assert.equal(imported.every(({ slug }) => bySlug.get(slug)?.status === "published"), true);
 });
 
 test("preserves all imported verification notes, with TP-01 correctly excluded", () => {
@@ -155,7 +154,7 @@ test("preserves all imported verification notes, with TP-01 correctly excluded",
   }
 });
 
-test("preserves IDs, slugs and draft statuses for active prototype articles", () => {
+test("preserves IDs, slugs and statuses for existing prototype articles", () => {
   const expected = new Map([
     ["manage-organisation-settings", "manage-organisation-settings"],
     ["report-an-issue", "report-an-issue"],

@@ -4,11 +4,11 @@
     "collectionId":  "document-and-policy-management",
     "type":  "instructional",
     "title":  "Use the policy template library",
-    "summary":  "Use a policy template as a starting point for preparing your organisation’s policy.",
+    "summary":  "Use a policy template as a starting point for preparing your organisationâ€™s policy.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -21,11 +21,11 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Use a policy template as a starting point for preparing your organisation’s policy."
+                                            "text":  "Use a policy template as a starting point for preparing your organisationâ€™s policy."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "DRisk’s Import template picker lets you browse available templates and preview their contents. Review and adapt the wording before submitting the document for review."
+                                            "text":  "DRiskâ€™s Import template picker lets you browse available templates and preview their contents. Review and adapt the wording before submitting the document for review."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -73,7 +73,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Depending on the layout, document actions may also be available through the document’s three-dot menu."
+                                            "text":  "Depending on the layout, document actions may also be available through the documentâ€™s three-dot menu."
                                         },
                                         {
                                             "type":  "heading",
@@ -90,7 +90,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review the selected template’s description, version and content preview before proceeding."
+                                            "text":  "Review the selected templateâ€™s description, version and content preview before proceeding."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -121,7 +121,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review the entire document and replace sample text, instructions and placeholders with your organisation’s information."
+                                            "text":  "Review the entire document and replace sample text, instructions and placeholders with your organisationâ€™s information."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -143,7 +143,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Do not retain a requirement simply because it appears in the template. Confirm that it reflects the organisation’s approved practices and obligations."
+                                            "text":  "Do not retain a requirement simply because it appears in the template. Confirm that it reflects the organisationâ€™s approved practices and obligations."
                                         },
                                         {
                                             "type":  "heading",
@@ -177,9 +177,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "DP-02 — Upload a policy and manage versions",
-                                                          "DP-03 — Send a policy for review and approval",
-                                                          "DP-04 — Link a policy to controls"
+                                                          "DP-02 â€” Upload a policy and manage versions",
+                                                          "DP-03 â€” Send a policy for review and approval",
+                                                          "DP-04 â€” Link a policy to controls"
                                                       ]
                                         }
                                     ]

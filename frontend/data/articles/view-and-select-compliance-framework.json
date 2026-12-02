@@ -4,11 +4,11 @@
     "collectionId":  "frameworks-scoping-and-controls",
     "type":  "instructional",
     "title":  "View and Select a Compliance Framework",
-    "summary":  "Use Frameworks to find and open the frameworks available in your organisation’s DRisk workspace.",
+    "summary":  "Use Frameworks to find and open the frameworks available in your organisationâ€™s DRisk workspace.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
                               "understand-framework-requirements",
                               "welcome-to-drisk"
@@ -22,7 +22,7 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Use Frameworks to find and open the frameworks available in your organisation’s DRisk workspace."
+                                            "text":  "Use Frameworks to find and open the frameworks available in your organisationâ€™s DRisk workspace."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -30,7 +30,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Before beginning work, confirm that the framework and version match your organisation’s agreed compliance requirements."
+                                            "text":  "Before beginning work, confirm that the framework and version match your organisationâ€™s agreed compliance requirements."
                                         },
                                         {
                                             "type":  "heading",
@@ -108,7 +108,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Check the framework’s content before beginning work"
+                                            "text":  "Check the frameworkâ€™s content before beginning work"
                                         },
                                         {
                                             "type":  "heading",
@@ -122,7 +122,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Open Compliance Management → Framework Catalog.",
+                                                          "Open Compliance Management â†’ Framework Catalog.",
                                                           "Select All families, or choose a relevant family filter.",
                                                           "Search by framework name, version, publisher or description.",
                                                           "Review the matching cards and the access information displayed."
@@ -150,7 +150,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Follow FW-12 — Add another framework to your account for the verified framework-access process."
+                                            "text":  "Follow FW-12 â€” Add another framework to your account for the verified framework-access process."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -168,7 +168,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Open Compliance Management → Frameworks.",
+                                                          "Open Compliance Management â†’ Frameworks.",
                                                           "Select Add Framework.",
                                                           "Complete the New Framework form.",
                                                           "Review the details.",
@@ -182,7 +182,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Creating a framework record is separate from obtaining access to a catalogue framework. Check the resulting framework’s requirements and controls before beginning further work."
+                                            "text":  "Creating a framework record is separate from obtaining access to a catalogue framework. Check the resulting frameworkâ€™s requirements and controls before beginning further work."
                                         },
                                         {
                                             "type":  "heading",
@@ -232,7 +232,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review the framework’s structure and any guidance displayed. Some frameworks require your organisation to add controls under the relevant sections."
+                                            "text":  "Review the frameworkâ€™s structure and any guidance displayed. Some frameworks require your organisation to add controls under the relevant sections."
                                         },
                                         {
                                             "type":  "heading",
@@ -260,11 +260,11 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "FW-02 — Define your compliance scope",
-                                                          "FW-05 — Understand framework requirements",
-                                                          "FW-08 — Create a customer-defined control",
-                                                          "FW-12 — Add another framework to your account",
-                                                          "FW-13 — Supported frameworks and versions"
+                                                          "FW-02 â€” Define your compliance scope",
+                                                          "FW-05 â€” Understand framework requirements",
+                                                          "FW-08 â€” Create a customer-defined control",
+                                                          "FW-12 â€” Add another framework to your account",
+                                                          "FW-13 â€” Supported frameworks and versions"
                                                       ]
                                         }
                                     ]

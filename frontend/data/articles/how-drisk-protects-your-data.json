@@ -4,11 +4,11 @@
     "collectionId":  "trust-and-data-protection",
     "type":  "concept",
     "title":  "How DRisk protects your data",
-    "summary":  "This article summarises DRisk’s verified safeguards for customer data and explains where to find further information.",
+    "summary":  "This article summarises DRiskâ€™s verified safeguards for customer data and explains where to find further information.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -21,7 +21,7 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "This article summarises DRisk’s verified safeguards for customer data and explains where to find further information."
+                                            "text":  "This article summarises DRiskâ€™s verified safeguards for customer data and explains where to find further information."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -120,12 +120,12 @@
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "Your organisation’s responsibilities",
+                                            "text":  "Your organisationâ€™s responsibilities",
                                             "level":  3
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Use the service in accordance with your organisation’s access and information-handling rules. Keep account credentials secure and share information only with authorised people."
+                                            "text":  "Use the service in accordance with your organisationâ€™s access and information-handling rules. Keep account credentials secure and share information only with authorised people."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -174,8 +174,8 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "TR-02 — Find DRisk’s Privacy Policy, DPA and Subscriber Agreement",
-                                                          "AD-01 — Understand users, roles and permissions"
+                                                          "TR-02 â€” Find DRiskâ€™s Privacy Policy, DPA and Subscriber Agreement",
+                                                          "AD-01 â€” Understand users, roles and permissions"
                                                       ]
                                         }
                                     ]

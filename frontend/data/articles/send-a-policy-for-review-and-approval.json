@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -51,7 +51,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Check the document’s current content and review position before starting."
+                                            "text":  "Check the documentâ€™s current content and review position before starting."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -90,7 +90,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Select reviewers according to your organisation’s policy approval arrangements. Appearing in the selector does not, by itself, establish that a person has authority to approve that policy."
+                                            "text":  "Select reviewers according to your organisationâ€™s policy approval arrangements. Appearing in the selector does not, by itself, establish that a person has authority to approve that policy."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -101,7 +101,7 @@
                                             "items":  [
                                                           "Review the Version field.",
                                                           "Retain the suggested label or enter the intended publication label.",
-                                                          "Check that it follows your organisation’s document naming convention."
+                                                          "Check that it follows your organisationâ€™s document naming convention."
                                                       ]
                                         },
                                         {
@@ -131,7 +131,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Do not switch off Send for review to bypass the organisation’s required approval process."
+                                            "text":  "Do not switch off Send for review to bypass the organisationâ€™s required approval process."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -146,7 +146,7 @@
                                             "items":  [
                                                           "Confirm that the intended document was submitted.",
                                                           "Check its displayed status before making further changes.",
-                                                          "Respond to reviewer feedback through your organisation’s agreed process.",
+                                                          "Respond to reviewer feedback through your organisationâ€™s agreed process.",
                                                           "Confirm which version any approval decision covers.",
                                                           "Verify publication separately before treating the revised policy as the current published policy."
                                                       ]
@@ -195,9 +195,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "DP-01 — Use the policy template library",
-                                                          "DP-02 — Upload a policy and manage versions",
-                                                          "DP-04 — Link a policy to controls"
+                                                          "DP-01 â€” Use the policy template library",
+                                                          "DP-02 â€” Upload a policy and manage versions",
+                                                          "DP-04 â€” Link a policy to controls"
                                                       ]
                                         }
                                     ]

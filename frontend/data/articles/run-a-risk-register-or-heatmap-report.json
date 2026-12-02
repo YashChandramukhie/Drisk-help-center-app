@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -45,7 +45,7 @@
                                             "items":  [
                                                           "You have access to Risk Registry and the relevant risk records.",
                                                           "The risk assessments needed for your review have been completed and saved.",
-                                                          "You understand your organisation’s risk assessment criteria."
+                                                          "You understand your organisationâ€™s risk assessment criteria."
                                                       ]
                                         },
                                         {
@@ -86,7 +86,7 @@
                                             "type":  "bullet-list",
                                             "items":  [
                                                           "Use Search to locate relevant records.",
-                                                          "Review each record’s Status alongside its score.",
+                                                          "Review each recordâ€™s Status alongside its score.",
                                                           "Use Add Columns if you need to inspect the additional column options available in your environment."
                                                       ]
                                         },
@@ -122,7 +122,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Select Cancel or the × to close the matrix and return to the registry."
+                                                          "Select Cancel or the Ã— to close the matrix and return to the registry."
                                                       ]
                                         },
                                         {
@@ -132,7 +132,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The registry’s CRS Band and the likelihood–impact matrix describe different aspects of risk. Do not assume that a matrix cell colour directly represents a record’s CRS band."
+                                            "text":  "The registryâ€™s CRS Band and the likelihoodâ€“impact matrix describe different aspects of risk. Do not assume that a matrix cell colour directly represents a recordâ€™s CRS band."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -141,7 +141,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Check the relevant risk’s workflow status and assessment information.",
+                                                          "Check the relevant riskâ€™s workflow status and assessment information.",
                                                           "Confirm which records and assessment values are included in the matrix.",
                                                           "Investigate unexpected differences between the list and matrix.",
                                                           "Review the underlying records before making treatment or acceptance decisions."
@@ -149,7 +149,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "If every matrix cell displays zero while the registry contains risks, do not interpret this as confirmation that the organisation has no risks. The matrix’s inclusion rules or data loading may require investigation."
+                                            "text":  "If every matrix cell displays zero while the registry contains risks, do not interpret this as confirmation that the organisation has no risks. The matrixâ€™s inclusion rules or data loading may require investigation."
                                         },
                                         {
                                             "type":  "heading",
@@ -172,7 +172,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review risks requiring further assessment or treatment. See RM-04 — Choose a treatment and record residual risk for treatment guidance."
+                                            "text":  "Review risks requiring further assessment or treatment. See RM-04 â€” Choose a treatment and record residual risk for treatment guidance."
                                         },
                                         {
                                             "type":  "heading",
@@ -182,9 +182,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "RM-01 — How DRisk scores risk",
-                                                          "RM-04 — Choose a treatment and record residual risk",
-                                                          "RM-05 — Review the risk register and heatmap"
+                                                          "RM-01 â€” How DRisk scores risk",
+                                                          "RM-04 â€” Choose a treatment and record residual risk",
+                                                          "RM-05 â€” Review the risk register and heatmap"
                                                       ]
                                         }
                                     ]

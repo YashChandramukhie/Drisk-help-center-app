@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -34,7 +34,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Auditor access should be limited to the relevant audit, records and period. External auditors should not receive unnecessary access to the organisation’s general DRisk workspace."
+                                            "text":  "Auditor access should be limited to the relevant audit, records and period. External auditors should not receive unnecessary access to the organisationâ€™s general DRisk workspace."
                                         },
                                         {
                                             "type":  "heading",
@@ -62,7 +62,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "The auditor’s identity and business email address have been verified.",
+                                                          "The auditorâ€™s identity and business email address have been verified.",
                                                           "The audit scope and period are approved.",
                                                           "Audit View has been configured and previewed.",
                                                           "Relevant records and evidence have been reviewed.",
@@ -83,7 +83,7 @@
                                                           "Select the relevant audit.",
                                                           "Open Auditors, Access or the equivalent section.",
                                                           "Select Invite auditor.",
-                                                          "Enter the auditor’s name and verified business email address.",
+                                                          "Enter the auditorâ€™s name and verified business email address.",
                                                           "Assign the external-auditor role.",
                                                           "Select the audit to which access applies.",
                                                           "Set an expiry date, if supported.",
@@ -98,7 +98,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Suggested caption: Verify the auditor’s identity, audit and access period before sending the invitation."
+                                            "text":  "Suggested caption: Verify the auditorâ€™s identity, audit and access period before sending the invitation."
                                         },
                                         {
                                             "type":  "heading",
@@ -152,12 +152,12 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Open the audit’s access settings.",
+                                                          "Open the auditâ€™s access settings.",
                                                           "Locate the external auditor.",
                                                           "Select Remove access, Deactivate or the equivalent option.",
                                                           "Confirm the action.",
                                                           "Verify that access has ended.",
-                                                          "Retain the audit activity records according to the organisation’s retention requirements."
+                                                          "Retain the audit activity records according to the organisationâ€™s retention requirements."
                                                       ]
                                         },
                                         {
@@ -195,7 +195,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Remove or suspend access immediately and report the issue according to the organisation’s security and incident process."
+                                            "text":  "Remove or suspend access immediately and report the issue according to the organisationâ€™s security and incident process."
                                         },
                                         {
                                             "type":  "heading",
@@ -208,7 +208,7 @@
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "The auditor’s engagement ends early",
+                                            "text":  "The auditorâ€™s engagement ends early",
                                             "level":  3
                                         },
                                         {

@@ -4,11 +4,11 @@
     "collectionId":  "evidence",
     "type":  "troubleshooting",
     "title":  "Upload evidence in Folderize and link it to controls",
-    "summary":  "Upload supporting documents to a control to demonstrate how your organisation meets its requirements. You can add evidence through the control’s Document Reference tab.",
+    "summary":  "Upload supporting documents to a control to demonstrate how your organisation meets its requirements. You can add evidence through the controlâ€™s Document Reference tab.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
                               "create-customer-defined-control",
                               "map-controls-to-requirements",
@@ -23,7 +23,7 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Upload supporting documents to a control to demonstrate how your organisation meets its requirements. You can add evidence through the control’s Document Reference tab."
+                                            "text":  "Upload supporting documents to a control to demonstrate how your organisation meets its requirements. You can add evidence through the controlâ€™s Document Reference tab."
                                         },
                                         {
                                             "type":  "heading",
@@ -58,7 +58,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Compliance Management → Frameworks.",
+                                                          "Go to Compliance Management â†’ Frameworks.",
                                                           "Open the framework containing the control.",
                                                           "Find the control and open its actions menu.",
                                                           "Select Edit.",
@@ -93,7 +93,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "You can also select Edit → Document Reference and check Attached Evidence Documents."
+                                            "text":  "You can also select Edit â†’ Document Reference and check Attached Evidence Documents."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -116,7 +116,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "EV-03 — Find controls with missing evidence"
+                                                          "EV-03 â€” Find controls with missing evidence"
                                                       ]
                                         }
                                     ]

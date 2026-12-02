@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -47,7 +47,7 @@
                                                           "Required fields are complete.",
                                                           "The information accurately describes the control.",
                                                           "Supporting documents are available where relevant.",
-                                                          "You are following your organisation’s review process."
+                                                          "You are following your organisationâ€™s review process."
                                                       ]
                                         },
                                         {
@@ -62,7 +62,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Open Compliance Management → Frameworks.",
+                                                          "Open Compliance Management â†’ Frameworks.",
                                                           "Open the required framework.",
                                                           "Locate the control.",
                                                           "Open its three-dot menu and select Edit.",
@@ -93,7 +93,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Expand the saved control’s row and review Approval status."
+                                            "text":  "Expand the saved controlâ€™s row and review Approval status."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -156,7 +156,7 @@
                                             "type":  "bullet-list",
                                             "items":  [
                                                           "Review the workflow comments or assigned revision task.",
-                                                          "Open the control through Frameworks → Edit.",
+                                                          "Open the control through Frameworks â†’ Edit.",
                                                           "Make the required corrections.",
                                                           "Select Save.",
                                                           "Check Approval status."
@@ -226,7 +226,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Read the error and check the control’s current status. The approval service or linked-risk checks may be unavailable."
+                                            "text":  "Read the error and check the controlâ€™s current status. The approval service or linked-risk checks may be unavailable."
                                         },
                                         {
                                             "type":  "heading",
@@ -245,9 +245,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "FW-08 — Create a customer-defined control",
-                                                          "TW-02 — Set up an approval or escalation rule",
-                                                          "TW-03 — Track open and overdue tasks"
+                                                          "FW-08 â€” Create a customer-defined control",
+                                                          "TW-02 â€” Set up an approval or escalation rule",
+                                                          "TW-03 â€” Track open and overdue tasks"
                                                       ]
                                         }
                                     ]

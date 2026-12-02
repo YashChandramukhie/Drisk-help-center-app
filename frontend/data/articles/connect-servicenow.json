@@ -4,11 +4,11 @@
     "collectionId":  "integrations",
     "type":  "instructional",
     "title":  "Connect ServiceNow",
-    "summary":  "Configure a ServiceNow connection through Integration Hub for the integration workflows enabled in your organisation’s DRisk environment.",
+    "summary":  "Configure a ServiceNow connection through Integration Hub for the integration workflows enabled in your organisationâ€™s DRisk environment.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -21,7 +21,7 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Configure a ServiceNow connection through Integration Hub for the integration workflows enabled in your organisation’s DRisk environment."
+                                            "text":  "Configure a ServiceNow connection through Integration Hub for the integration workflows enabled in your organisationâ€™s DRisk environment."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -57,7 +57,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Integration Hub → Integration Connections.",
+                                                          "Go to Integration Hub â†’ Integration Connections.",
                                                           "Select New Connection.",
                                                           "Under Provider, select ServiceNow.",
                                                           "Check that Provider Summary identifies ServiceNow."
@@ -172,7 +172,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "TP-06 — Link vendor findings to a Jira or ServiceNow ticket"
+                                                          "TP-06 â€” Link vendor findings to a Jira or ServiceNow ticket"
                                                       ]
                                         }
                                     ]

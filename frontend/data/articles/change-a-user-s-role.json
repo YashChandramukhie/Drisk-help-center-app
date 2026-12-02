@@ -3,12 +3,12 @@
     "slug":  "change-a-user-s-role",
     "collectionId":  "users-and-administration",
     "type":  "instructional",
-    "title":  "Change a User’s Role",
-    "summary":  "This article explains how an authorised user can change another user’s role in DRisk.",
+    "title":  "Change a Userâ€™s Role",
+    "summary":  "This article explains how an authorised user can change another userâ€™s role in DRisk.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -21,11 +21,11 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "This article explains how an authorised user can change another user’s role in DRisk."
+                                            "text":  "This article explains how an authorised user can change another userâ€™s role in DRisk."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Changing a role may increase or reduce the user’s access to modules, records and administrative functions. Role changes should therefore be reviewed carefully."
+                                            "text":  "Changing a role may increase or reduce the userâ€™s access to modules, records and administrative functions. Role changes should therefore be reviewed carefully."
                                         },
                                         {
                                             "type":  "heading",
@@ -49,17 +49,17 @@
                                             "type":  "bullet-list",
                                             "items":  [
                                                           "You have permission to manage user roles.",
-                                                          "You have obtained any approval required by your organisation’s access-management process.",
-                                                          "The new role is appropriate for the user’s responsibilities.",
+                                                          "You have obtained any approval required by your organisationâ€™s access-management process.",
+                                                          "The new role is appropriate for the userâ€™s responsibilities.",
                                                           "Any required separation of duties has been considered.",
                                                           "The role already exists in DRisk.",
                                                           "Open User Management.",
                                                           "Select Users.",
                                                           "Locate and open the required user. Check their name and email address to confirm that you have selected the correct account.",
-                                                          "Find the user’s current role.",
+                                                          "Find the userâ€™s current role.",
                                                           "Select Change role or Edit.",
                                                           "Select the new role.",
-                                                          "Confirm that the selected role provides the access agreed for the user’s responsibilities. Refer to the role’s permission configuration where available.",
+                                                          "Confirm that the selected role provides the access agreed for the userâ€™s responsibilities. Refer to the roleâ€™s permission configuration where available.",
                                                           "Save or confirm the change.",
                                                           "Verify that the new role appears in the user record."
                                                       ]
@@ -82,7 +82,7 @@
                                             "items":  [
                                                           "Confirm that the intended role assignment is displayed.",
                                                           "Ask the user to confirm that they can access the areas needed for their responsibilities.",
-                                                          "Verify that access no longer authorised has been removed, using your organisation’s approved access-review process.",
+                                                          "Verify that access no longer authorised has been removed, using your organisationâ€™s approved access-review process.",
                                                           "Check whether existing tasks, ownerships and approval responsibilities remain appropriate.",
                                                           "Record the reason for the change and its approval reference in the appropriate organisational record, where required."
                                                       ]
@@ -99,7 +99,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Confirm that the role exists and that you are authorised to assign it. Contact your organisation’s DRisk administrator if it remains unavailable."
+                                            "text":  "Confirm that the role exists and that you are authorised to assign it. Contact your organisationâ€™s DRisk administrator if it remains unavailable."
                                         },
                                         {
                                             "type":  "heading",
@@ -108,7 +108,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Confirm that the change was saved and review the user’s current role assignments. If access differs from what is expected, contact your organisation’s DRisk administrator and explain which access remains available."
+                                            "text":  "Confirm that the change was saved and review the userâ€™s current role assignments. If access differs from what is expected, contact your organisationâ€™s DRisk administrator and explain which access remains available."
                                         },
                                         {
                                             "type":  "heading",
@@ -117,7 +117,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review the selected role against the user’s approved responsibilities. Ask an authorised administrator to investigate any missing access before making further permission changes."
+                                            "text":  "Review the selected role against the userâ€™s approved responsibilities. Ask an authorised administrator to investigate any missing access before making further permission changes."
                                         },
                                         {
                                             "type":  "heading",
@@ -126,7 +126,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Read any message displayed and confirm that you have permission to change the user’s role. If the action remains unavailable or fails, contact your organisation’s DRisk administrator."
+                                            "text":  "Read any message displayed and confirm that you have permission to change the userâ€™s role. If the action remains unavailable or fails, contact your organisationâ€™s DRisk administrator."
                                         },
                                         {
                                             "type":  "heading",
@@ -150,8 +150,8 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "AD-01 — Understand users, roles and permissions",
-                                                          "AD-02 — Invite, edit and deactivate users"
+                                                          "AD-01 â€” Understand users, roles and permissions",
+                                                          "AD-02 â€” Invite, edit and deactivate users"
                                                       ]
                                         }
                                     ]

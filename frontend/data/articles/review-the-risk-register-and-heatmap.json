@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -41,7 +41,7 @@
                                             "items":  [
                                                           "Have permission to view the relevant risks.",
                                                           "Know which departments or core processes you are reviewing.",
-                                                          "Understand your organisation’s risk assessment criteria."
+                                                          "Understand your organisationâ€™s risk assessment criteria."
                                                       ]
                                         },
                                         {
@@ -56,7 +56,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Risk Management → Risk Registry.",
+                                                          "Go to Risk Management â†’ Risk Registry.",
                                                           "Review the Risk List.",
                                                           "Use the search field to find a relevant record.",
                                                           "Use the pagination controls to review additional records."
@@ -128,7 +128,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review the displayed information before opening an edit action. Saving changes can trigger approval again, depending on the risk’s stage."
+                                            "text":  "Review the displayed information before opening an edit action. Saving changes can trigger approval again, depending on the riskâ€™s stage."
                                         },
                                         {
                                             "type":  "heading",
@@ -148,7 +148,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Read the matrix’s labels and scale rather than assuming that every organisation uses the same configuration."
+                                            "text":  "Read the matrixâ€™s labels and scale rather than assuming that every organisation uses the same configuration."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -169,7 +169,7 @@
                                                           "Identification records awaiting approval or requested changes.",
                                                           "Risks awaiting assessment.",
                                                           "Risks requiring treatment planning or implementation.",
-                                                          "Higher CRS bands requiring attention under your organisation’s criteria.",
+                                                          "Higher CRS bands requiring attention under your organisationâ€™s criteria.",
                                                           "Incomplete descriptions, ownership or assessment information.",
                                                           "Treatment progress that needs updating.",
                                                           "Risks whose circumstances have changed."
@@ -181,7 +181,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Use your organisation’s agreed process to arrange updates, reassessment or escalation."
+                                            "text":  "Use your organisationâ€™s agreed process to arrange updates, reassessment or escalation."
                                         },
                                         {
                                             "type":  "heading",
@@ -196,9 +196,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "RM-01 — How DRisk scores risk",
-                                                          "RM-03 — Add risks from the AI Risk Bank",
-                                                          "RM-04 — Choose a treatment and record residual risk"
+                                                          "RM-01 â€” How DRisk scores risk",
+                                                          "RM-03 â€” Add risks from the AI Risk Bank",
+                                                          "RM-04 â€” Choose a treatment and record residual risk"
                                                       ]
                                         }
                                     ]

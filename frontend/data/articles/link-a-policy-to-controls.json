@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -45,7 +45,7 @@
                                                           "The policy already exists in Document Management.",
                                                           "You know the space containing the document.",
                                                           "You can access the document and edit the relevant control.",
-                                                          "You have checked the policy’s content and approval position."
+                                                          "You have checked the policyâ€™s content and approval position."
                                                       ]
                                         },
                                         {
@@ -59,7 +59,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Compliance Management → Frameworks.",
+                                                          "Go to Compliance Management â†’ Frameworks.",
                                                           "Open the framework containing the control.",
                                                           "Find the control and open its actions menu.",
                                                           "Select Edit.",
@@ -132,7 +132,7 @@
                                                           "The policy covers the activity described by the control.",
                                                           "Its scope includes the relevant people, systems and processes.",
                                                           "Its responsibilities and requirements are current.",
-                                                          "Its approval position meets your organisation’s requirements.",
+                                                          "Its approval position meets your organisationâ€™s requirements.",
                                                           "Additional operational evidence is needed."
                                                       ]
                                         },
@@ -146,7 +146,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The control points to the document’s current content rather than a fixed approved version."
+                                            "text":  "The control points to the documentâ€™s current content rather than a fixed approved version."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -188,9 +188,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "DP-02 — Upload a policy and manage versions",
-                                                          "DP-03 — Send a policy for review and approval",
-                                                          "EV-01 — Upload evidence in Folderize and link it to controls"
+                                                          "DP-02 â€” Upload a policy and manage versions",
+                                                          "DP-03 â€” Send a policy for review and approval",
+                                                          "EV-01 â€” Upload evidence in Folderize and link it to controls"
                                                       ]
                                         }
                                     ]

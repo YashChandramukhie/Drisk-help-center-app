@@ -4,11 +4,11 @@
     "collectionId":  "frameworks-scoping-and-controls",
     "type":  "instructional",
     "title":  "Map Controls to Requirements",
-    "summary":  "Control mapping connects an organisation’s controls to the framework requirements they support.",
+    "summary":  "Control mapping connects an organisationâ€™s controls to the framework requirements they support.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
                               "understand-framework-requirements",
                               "create-customer-defined-control",
@@ -23,7 +23,7 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Control mapping connects an organisation’s controls to the framework requirements they support."
+                                            "text":  "Control mapping connects an organisationâ€™s controls to the framework requirements they support."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -257,7 +257,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Review the requirement’s overall control coverage.",
+                                                          "Review the requirementâ€™s overall control coverage.",
                                                           "Assign a control owner and target date.",
                                                           "Add implementation details.",
                                                           "Upload and link supporting evidence.",

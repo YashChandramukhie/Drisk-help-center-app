@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "hold",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -38,7 +38,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Open TPRM → Vendor Registry to view the recorded vendors."
+                                            "text":  "Open TPRM â†’ Vendor Registry to view the recorded vendors."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -59,7 +59,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The Overview tab brings together the vendor’s recorded information."
+                                            "text":  "The Overview tab brings together the vendorâ€™s recorded information."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -85,7 +85,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review a vendor’s recorded details, risk information and outstanding actions"
+                                            "text":  "Review a vendorâ€™s recorded details, risk information and outstanding actions"
                                         },
                                         {
                                             "type":  "heading",
@@ -94,7 +94,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Use the tabs within a vendor’s details page to access the relevant area."
+                                            "text":  "Use the tabs within a vendorâ€™s details page to access the relevant area."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -120,15 +120,15 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "These scores describe different aspects of the vendor’s risk position. The VRS Calculation Breakdown shows the displayed components and their contribution to the total."
+                                            "text":  "These scores describe different aspects of the vendorâ€™s risk position. The VRS Calculation Breakdown shows the displayed components and their contribution to the total."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "For calculation details and interpretation, see TP-04 — Understand vendor risk scores."
+                                            "text":  "For calculation details and interpretation, see TP-04 â€” Understand vendor risk scores."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review scores alongside the vendor’s service, data access, assessments, evidence and unresolved findings. A vendor’s Status, risk Tier and VRS Band are separate indicators and should be read together."
+                                            "text":  "Review scores alongside the vendorâ€™s service, data access, assessments, evidence and unresolved findings. A vendorâ€™s Status, risk Tier and VRS Band are separate indicators and should be read together."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -150,7 +150,7 @@
                                                           "Review previous assessments and supporting information.",
                                                           "Investigate outstanding findings, alerts and remediation tasks.",
                                                           "Check the next review date and any overdue indicators.",
-                                                          "Follow your organisation’s approval and risk acceptance process."
+                                                          "Follow your organisationâ€™s approval and risk acceptance process."
                                                       ]
                                         },
                                         {
@@ -164,7 +164,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "To record a new vendor, continue to TP-02 — Add and onboard a vendor."
+                                            "text":  "To record a new vendor, continue to TP-02 â€” Add and onboard a vendor."
                                         },
                                         {
                                             "type":  "heading",
@@ -174,11 +174,11 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "TP-02 — Add and onboard a vendor",
-                                                          "TP-03 — Send a vendor assessment questionnaire",
-                                                          "TP-04 — Understand vendor risk scores",
-                                                          "TP-05 — Schedule periodic vendor reviews",
-                                                          "TP-06 — Link vendor findings to a Jira or ServiceNow ticket"
+                                                          "TP-02 â€” Add and onboard a vendor",
+                                                          "TP-03 â€” Send a vendor assessment questionnaire",
+                                                          "TP-04 â€” Understand vendor risk scores",
+                                                          "TP-05 â€” Schedule periodic vendor reviews",
+                                                          "TP-06 â€” Link vendor findings to a Jira or ServiceNow ticket"
                                                       ]
                                         }
                                     ]

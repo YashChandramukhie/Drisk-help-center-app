@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -47,7 +47,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "For connection setup, see IN-01 — Connect Jira. For creating treatment action-plan items, see RM-04 — Choose a treatment and record residual risk."
+                                            "text":  "For connection setup, see IN-01 â€” Connect Jira. For creating treatment action-plan items, see RM-04 â€” Choose a treatment and record residual risk."
                                         },
                                         {
                                             "type":  "heading",
@@ -57,7 +57,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Open the relevant risk in Risk Management → Risk Assessment \u0026 Treatment.",
+                                                          "Open the relevant risk in Risk Management â†’ Risk Assessment \u0026 Treatment.",
                                                           "Open its treatment details and select Edit risk treatment.",
                                                           "Select Manage Action Plan Items.",
                                                           "Review the action-plan items, including their titles, assignees, dates, statuses and weightages.",
@@ -155,9 +155,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "IN-01 — Connect Jira",
-                                                          "RM-04 — Choose a treatment and record residual risk",
-                                                          "TW-03 — Track open and overdue tasks"
+                                                          "IN-01 â€” Connect Jira",
+                                                          "RM-04 â€” Choose a treatment and record residual risk",
+                                                          "TW-03 â€” Track open and overdue tasks"
                                                       ]
                                         }
                                     ]

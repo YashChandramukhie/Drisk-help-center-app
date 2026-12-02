@@ -4,11 +4,11 @@
     "collectionId":  "getting-started",
     "type":  "instructional",
     "title":  "Navigate the DRisk Dashboard",
-    "summary":  "DRisk provides navigation to your organisation’s available modules. This guide explains how to move between modules, review the Compliance Dashboard and locate assigned work.",
+    "summary":  "DRisk provides navigation to your organisationâ€™s available modules. This guide explains how to move between modules, review the Compliance Dashboard and locate assigned work.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
                               "drisk-platform-terminology",
                               "understand-users-roles-permissions"
@@ -22,7 +22,7 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "DRisk provides navigation to your organisation’s available modules. This guide explains how to move between modules, review the Compliance Dashboard and locate assigned work."
+                                            "text":  "DRisk provides navigation to your organisationâ€™s available modules. This guide explains how to move between modules, review the Compliance Dashboard and locate assigned work."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -91,7 +91,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Modules that are not included in your organisation’s plan or permitted by your assigned role may not appear."
+                                            "text":  "Modules that are not included in your organisationâ€™s plan or permitted by your assigned role may not appear."
                                         },
                                         {
                                             "type":  "heading",
@@ -137,7 +137,7 @@
                                                           "Select My Tasks from the navigation.",
                                                           "Review the tasks available to your account.",
                                                           "Open the relevant task and read its instructions and displayed details.",
-                                                          "Follow TW-03 — Track open and overdue tasks for guidance on monitoring outstanding work."
+                                                          "Follow TW-03 â€” Track open and overdue tasks for guidance on monitoring outstanding work."
                                                       ]
                                         },
                                         {
@@ -208,7 +208,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Check your internet connection and refresh the page. Sign out and sign in again if the issue continues. If the dashboard still does not load, contact your organisation’s DRisk administrator and include any error message displayed."
+                                            "text":  "Check your internet connection and refresh the page. Sign out and sign in again if the issue continues. If the dashboard still does not load, contact your organisationâ€™s DRisk administrator and include any error message displayed."
                                         },
                                         {
                                             "type":  "bullet-list",
@@ -247,13 +247,13 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "GS-01 — Welcome to DRisk",
-                                                          "GS-02 — DRisk platform terminology",
-                                                          "GS-03 — Sign in and reset your password",
-                                                          "GS-05 — Your first 30 days: quick-start checklist",
-                                                          "GS-06 — Overview of DRisk modules",
-                                                          "AD-01 — Understand users, roles and permissions",
-                                                          "TW-03 — Track open and overdue tasks"
+                                                          "GS-01 â€” Welcome to DRisk",
+                                                          "GS-02 â€” DRisk platform terminology",
+                                                          "GS-03 â€” Sign in and reset your password",
+                                                          "GS-05 â€” Your first 30 days: quick-start checklist",
+                                                          "GS-06 â€” Overview of DRisk modules",
+                                                          "AD-01 â€” Understand users, roles and permissions",
+                                                          "TW-03 â€” Track open and overdue tasks"
                                                       ]
                                         }
                                     ]

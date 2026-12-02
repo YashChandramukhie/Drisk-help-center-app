@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -57,7 +57,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Risk Management → Risk Assessment \u0026 Treatment.",
+                                                          "Go to Risk Management â†’ Risk Assessment \u0026 Treatment.",
                                                           "Open the relevant department.",
                                                           "If applicable, open the relevant sub-department.",
                                                           "Open the core process being assessed.",
@@ -105,7 +105,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The Risk Bank’s Affected Area is not copied into the new risk record. The import also does not assign a risk owner or complete the impact description."
+                                            "text":  "The Risk Bankâ€™s Affected Area is not copied into the new risk record. The import also does not assign a risk owner or complete the impact description."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -176,9 +176,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "RM-02 — Create a risk and link it to an asset",
-                                                          "RM-04 — Choose a treatment and record residual risk",
-                                                          "RM-05 — Review the risk register and heatmap"
+                                                          "RM-02 â€” Create a risk and link it to an asset",
+                                                          "RM-04 â€” Choose a treatment and record residual risk",
+                                                          "RM-05 â€” Review the risk register and heatmap"
                                                       ]
                                         }
                                     ]

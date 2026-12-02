@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -96,9 +96,9 @@
                                                           "Locate the existing policy.",
                                                           "Confirm its document space, folder and title.",
                                                           "Check that it is not currently locked for review.",
-                                                          "From the same folder’s + menu, select Upload.",
+                                                          "From the same folderâ€™s + menu, select Upload.",
                                                           "Choose the revised PDF.",
-                                                          "Make sure File Name matches the existing policy’s title, excluding the .pdf extension.",
+                                                          "Make sure File Name matches the existing policyâ€™s title, excluding the .pdf extension.",
                                                           "Select Upload.",
                                                           "Reopen the policy and check the current content and version history."
                                                       ]
@@ -126,7 +126,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Depending on the document’s history, entries can show:"
+                                            "text":  "Depending on the documentâ€™s history, entries can show:"
                                         },
                                         {
                                             "type":  "bullet-list",
@@ -139,7 +139,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "A draft version is not the same as a published release. Check the entry’s status and approval information."
+                                            "text":  "A draft version is not the same as a published release. Check the entryâ€™s status and approval information."
                                         },
                                         {
                                             "type":  "heading",
@@ -156,7 +156,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "For uploaded PDFs, do not rely on Open, Compare or Restore to verify or recover an earlier file until your administrator confirms that these actions work correctly in your deployment. Keep approved source copies in your organisation’s authorised location."
+                                            "text":  "For uploaded PDFs, do not rely on Open, Compare or Restore to verify or recover an earlier file until your administrator confirms that these actions work correctly in your deployment. Keep approved source copies in your organisationâ€™s authorised location."
                                         },
                                         {
                                             "type":  "heading",
@@ -176,9 +176,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "DP-01 — Use the policy template library",
-                                                          "DP-03 — Send a policy for review and approval",
-                                                          "DP-04 — Link a policy to controls"
+                                                          "DP-01 â€” Use the policy template library",
+                                                          "DP-03 â€” Send a policy for review and approval",
+                                                          "DP-04 â€” Link a policy to controls"
                                                       ]
                                         }
                                     ]

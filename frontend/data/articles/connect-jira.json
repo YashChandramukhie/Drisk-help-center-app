@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -41,14 +41,14 @@
                                             "items":  [
                                                           "Have permission to manage integration connections in DRisk.",
                                                           "Have organisational authorisation to connect the intended Jira environment.",
-                                                          "Know the Jira site’s base URL and relevant project keys.",
+                                                          "Know the Jira siteâ€™s base URL and relevant project keys.",
                                                           "Have the username or email and API token for the authorised connection account.",
                                                           "Know which Jira boards the connection should use."
                                                       ]
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Ask your Jira administrator to confirm the account’s required access."
+                                            "text":  "Ask your Jira administrator to confirm the accountâ€™s required access."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -62,7 +62,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Integration Hub → Integration Connections.",
+                                                          "Go to Integration Hub â†’ Integration Connections.",
                                                           "Select New Connection.",
                                                           "In Create Integration Connection, select Jira under Provider."
                                                       ]
@@ -131,7 +131,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "If an expected board is unavailable, ask your Jira administrator to check the connection account’s access."
+                                            "text":  "If an expected board is unavailable, ask your Jira administrator to check the connection accountâ€™s access."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -139,7 +139,7 @@
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "Check the connection’s position",
+                                            "text":  "Check the connectionâ€™s position",
                                             "level":  3
                                         },
                                         {
@@ -194,8 +194,8 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "IN-04 — Send a risk treatment action to Jira and track its status",
-                                                          "KI-04 — Jira tickets not syncing"
+                                                          "IN-04 â€” Send a risk treatment action to Jira and track its status",
+                                                          "KI-04 â€” Jira tickets not syncing"
                                                       ]
                                         }
                                     ]

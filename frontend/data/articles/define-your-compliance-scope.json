@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -50,7 +50,7 @@
                                                           "You have confirmed its name and version.",
                                                           "You understand the activities the organisation intends to cover.",
                                                           "Relevant business and compliance owners can review the boundaries.",
-                                                          "You know your organisation’s scope-review and approval process."
+                                                          "You know your organisationâ€™s scope-review and approval process."
                                                       ]
                                         },
                                         {
@@ -111,11 +111,11 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Use the + and − controls to adjust the zoom and the fit-view control to bring the diagram into view. The miniature overview helps you navigate larger diagrams."
+                                            "text":  "Use the + and âˆ’ controls to adjust the zoom and the fit-view control to bring the diagram into view. The miniature overview helps you navigate larger diagrams."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Compare the structure with the organisation’s current activities. Ask the responsible administrator to investigate missing or incorrect records."
+                                            "text":  "Compare the structure with the organisationâ€™s current activities. Ask the responsible administrator to investigate missing or incorrect records."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -194,7 +194,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review each process against the organisation’s agreed boundaries."
+                                            "text":  "Review each process against the organisationâ€™s agreed boundaries."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -210,7 +210,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Caption: Check each process’s inclusion value and any recorded justification."
+                                            "text":  "Caption: Check each processâ€™s inclusion value and any recorded justification."
                                         },
                                         {
                                             "type":  "heading",
@@ -228,7 +228,7 @@
                                                           "Relevant processes and dependencies have been considered.",
                                                           "Inclusion values agree with the intended boundaries.",
                                                           "Exclusions have appropriate explanations.",
-                                                          "The recorded information is consistent with the organisation’s scope documentation."
+                                                          "The recorded information is consistent with the organisationâ€™s scope documentation."
                                                       ]
                                         },
                                         {
@@ -249,7 +249,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Update the relevant information, verify the saved result and download a fresh workbook when needed. Retain reviewed copies according to the organisation’s document-control procedures."
+                                            "text":  "Update the relevant information, verify the saved result and download a fresh workbook when needed. Retain reviewed copies according to the organisationâ€™s document-control procedures."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -294,10 +294,10 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "FW-01 — View and select a compliance framework",
-                                                          "FW-03 — Generate and download your Statement of Applicability",
-                                                          "FW-04 — Mark a control Not Applicable and record the justification",
-                                                          "FW-05 — Understand framework requirements"
+                                                          "FW-01 â€” View and select a compliance framework",
+                                                          "FW-03 â€” Generate and download your Statement of Applicability",
+                                                          "FW-04 â€” Mark a control Not Applicable and record the justification",
+                                                          "FW-05 â€” Understand framework requirements"
                                                       ]
                                         }
                                     ]

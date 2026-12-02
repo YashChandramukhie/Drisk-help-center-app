@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -38,7 +38,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Use My Tasks and Task Board to review assigned work. The following sections explain the purpose of each module. The modules and features available to you may depend on your organisation’s configuration, subscription plan and assigned permissions."
+                                            "text":  "Use My Tasks and Task Board to review assigned work. The following sections explain the purpose of each module. The modules and features available to you may depend on your organisationâ€™s configuration, subscription plan and assigned permissions."
                                         },
                                         {
                                             "type":  "heading",
@@ -302,7 +302,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Next stepsChoose the module relevant to your responsibilities and follow its task-specific Help Centre articles. If you need an introduction to the platform, see GS-01 — Welcome to DRisk."
+                                            "text":  "Next stepsChoose the module relevant to your responsibilities and follow its task-specific Help Centre articles. If you need an introduction to the platform, see GS-01 â€” Welcome to DRisk."
                                         },
                                         {
                                             "type":  "heading",
@@ -312,12 +312,12 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "GS-01 — Welcome to DRisk",
-                                                          "GS-02 — DRisk platform terminology",
-                                                          "GS-04 — Navigate the DRisk dashboard",
-                                                          "GS-05 — Your first 30 days: quick-start checklist",
-                                                          "AD-01 — Understand users, roles and permissions",
-                                                          "FW-01 — View and select a compliance framework"
+                                                          "GS-01 â€” Welcome to DRisk",
+                                                          "GS-02 â€” DRisk platform terminology",
+                                                          "GS-04 â€” Navigate the DRisk dashboard",
+                                                          "GS-05 â€” Your first 30 days: quick-start checklist",
+                                                          "AD-01 â€” Understand users, roles and permissions",
+                                                          "FW-01 â€” View and select a compliance framework"
                                                       ]
                                         }
                                     ]

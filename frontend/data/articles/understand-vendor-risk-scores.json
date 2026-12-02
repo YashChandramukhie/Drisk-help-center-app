@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "hold",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -111,7 +111,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review the score alongside the service’s importance, supporting information, unresolved findings, and organisational acceptance criteria."
+                                            "text":  "Review the score alongside the serviceâ€™s importance, supporting information, unresolved findings, and organisational acceptance criteria."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -146,9 +146,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "TP-03 — Send a vendor assessment questionnaire",
-                                                          "TP-05 — Schedule periodic vendor reviews",
-                                                          "TP-06 — Link vendor findings to a Jira or ServiceNow ticket"
+                                                          "TP-03 â€” Send a vendor assessment questionnaire",
+                                                          "TP-05 â€” Schedule periodic vendor reviews",
+                                                          "TP-06 â€” Link vendor findings to a Jira or ServiceNow ticket"
                                                       ]
                                         }
                                     ]

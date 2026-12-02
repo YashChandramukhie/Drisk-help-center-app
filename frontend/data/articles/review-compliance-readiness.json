@@ -4,11 +4,11 @@
     "collectionId":  "audit-management",
     "type":  "instructional",
     "title":  "Review Compliance Readiness",
-    "summary":  "Review compliance readiness by checking your framework’s compliance status, supporting documents and outstanding approvals.",
+    "summary":  "Review compliance readiness by checking your frameworkâ€™s compliance status, supporting documents and outstanding approvals.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
                               "upload-and-link-evidence",
                               "understand-framework-requirements"
@@ -22,11 +22,11 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review compliance readiness by checking your framework’s compliance status, supporting documents and outstanding approvals."
+                                            "text":  "Review compliance readiness by checking your frameworkâ€™s compliance status, supporting documents and outstanding approvals."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The Compliance Dashboard provides an overview of available compliance indicators. The framework’s control records provide the details needed to investigate gaps."
+                                            "text":  "The Compliance Dashboard provides an overview of available compliance indicators. The frameworkâ€™s control records provide the details needed to investigate gaps."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -57,7 +57,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Compliance Management → Compliance Dashboard.",
+                                                          "Go to Compliance Management â†’ Compliance Dashboard.",
                                                           "Review the indicators available on your dashboard.",
                                                           "Check the framework or other selection displayed on each tile before interpreting its results."
                                                       ]
@@ -72,15 +72,15 @@
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "Review the framework’s controls",
+                                            "text":  "Review the frameworkâ€™s controls",
                                             "level":  3
                                         },
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Compliance Management → Frameworks.",
+                                                          "Go to Compliance Management â†’ Frameworks.",
                                                           "Open the framework being reviewed.",
-                                                          "Check the controls’ compliance statuses.",
+                                                          "Check the controlsâ€™ compliance statuses.",
                                                           "Review the Ev / Pol document counts.",
                                                           "Expand a control row to inspect its details, including:",
                                                           "Approval status",
@@ -135,7 +135,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Record the action required and who will follow it up through your organisation’s agreed process."
+                                            "text":  "Record the action required and who will follow it up through your organisationâ€™s agreed process."
                                         },
                                         {
                                             "type":  "heading",
@@ -157,7 +157,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "If a dashboard result appears inconsistent, compare the tile’s selected context with the underlying records before reporting the issue."
+                                            "text":  "If a dashboard result appears inconsistent, compare the tileâ€™s selected context with the underlying records before reporting the issue."
                                         },
                                         {
                                             "type":  "heading",
@@ -172,11 +172,11 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "FW-01 — View and select a compliance framework",
-                                                          "FW-05 — Understand framework requirements",
-                                                          "FW-11 — Submit, approve or request changes to a control",
-                                                          "EV-01 — Upload evidence in Folderize and link it to controls",
-                                                          "EV-03 — Find controls with missing evidence"
+                                                          "FW-01 â€” View and select a compliance framework",
+                                                          "FW-05 â€” Understand framework requirements",
+                                                          "FW-11 â€” Submit, approve or request changes to a control",
+                                                          "EV-01 â€” Upload evidence in Folderize and link it to controls",
+                                                          "EV-03 â€” Find controls with missing evidence"
                                                       ]
                                         }
                                     ]

@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -64,7 +64,7 @@
                                                           "The requirements from each framework have been reviewed.",
                                                           "The control adequately supports each requirement.",
                                                           "You have permission to manage control mappings.",
-                                                          "Cross-framework reuse is available under your organisation’s plan."
+                                                          "Cross-framework reuse is available under your organisationâ€™s plan."
                                                       ]
                                         },
                                         {
@@ -181,7 +181,7 @@
                                             "items":  [
                                                           "It relates to the same control activity.",
                                                           "It covers the required period.",
-                                                          "It is relevant to each framework’s scope.",
+                                                          "It is relevant to each frameworkâ€™s scope.",
                                                           "It contains sufficient information.",
                                                           "Access is appropriately restricted.",
                                                           "Framework-specific evidence is added where necessary."
@@ -203,7 +203,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Confirm that the framework is active and available under the organisation’s plan."
+                                            "text":  "Confirm that the framework is active and available under the organisationâ€™s plan."
                                         },
                                         {
                                             "type":  "heading",

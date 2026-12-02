@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -25,7 +25,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "This article covers downloading a report from Compliance Reports and sharing the downloaded file through your organisation’s approved channel."
+                                            "text":  "This article covers downloading a report from Compliance Reports and sharing the downloaded file through your organisationâ€™s approved channel."
                                         },
                                         {
                                             "type":  "heading",
@@ -47,7 +47,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "For instructions on preparing the report, see RP-01 — Run a compliance report."
+                                            "text":  "For instructions on preparing the report, see RP-01 â€” Run a compliance report."
                                         },
                                         {
                                             "type":  "heading",
@@ -57,7 +57,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Open Compliance Management → Compliance Reports.",
+                                                          "Open Compliance Management â†’ Compliance Reports.",
                                                           "Open the report you want to export.",
                                                           "Check the report name and selected framework.",
                                                           "Review Contents to confirm which sections are included.",
@@ -107,9 +107,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Use your organisation’s approved email or file-sharing channel.",
+                                                          "Use your organisationâ€™s approved email or file-sharing channel.",
                                                           "Check the recipients before sending or granting access.",
-                                                          "Include the report’s purpose, framework and generation date in the accompanying message.",
+                                                          "Include the reportâ€™s purpose, framework and generation date in the accompanying message.",
                                                           "Apply any access restrictions required by your organisation.",
                                                           "Share the reviewed PDF."
                                                       ]
@@ -148,8 +148,8 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "RP-01 — Run a compliance report",
-                                                          "AU-01 — Review compliance readiness"
+                                                          "RP-01 â€” Run a compliance report",
+                                                          "AU-01 â€” Review compliance readiness"
                                                       ]
                                         }
                                     ]

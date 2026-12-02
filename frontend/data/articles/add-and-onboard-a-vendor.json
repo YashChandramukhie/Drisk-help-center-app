@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "hold",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -40,7 +40,7 @@
                                             "type":  "bullet-list",
                                             "items":  [
                                                           "You have permission to create vendor records.",
-                                                          "You know the vendor’s name and the service it provides.",
+                                                          "You know the vendorâ€™s name and the service it provides.",
                                                           "You have checked whether the vendor already exists.",
                                                           "You know who should coordinate the relationship.",
                                                           "Any contact information is appropriate to record and use."
@@ -60,7 +60,7 @@
                                             "items":  [
                                                           "Open [VERIFY: TPRM navigation location].",
                                                           "Select [VERIFY: add-vendor action].",
-                                                          "Enter the vendor’s identifying information.",
+                                                          "Enter the vendorâ€™s identifying information.",
                                                           "Describe the service and relationship using the supported fields.",
                                                           "Assign the responsible person, if supported.",
                                                           "Complete any required classification fields.",
@@ -139,9 +139,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "TP-03 — Send a vendor assessment questionnaire",
-                                                          "TP-04 — Understand vendor risk scores",
-                                                          "TP-05 — Schedule periodic vendor reviews"
+                                                          "TP-03 â€” Send a vendor assessment questionnaire",
+                                                          "TP-04 â€” Understand vendor risk scores",
+                                                          "TP-05 â€” Schedule periodic vendor reviews"
                                                       ]
                                         }
                                     ]

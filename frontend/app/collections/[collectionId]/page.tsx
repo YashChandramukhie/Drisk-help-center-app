@@ -4,6 +4,7 @@ import { Breadcrumbs } from "../../../components/breadcrumbs";
 import { DraftPreviewNotice } from "../../../components/draft-preview-notice";
 import { SiteFooter } from "../../../components/site-footer";
 import { SiteHeader } from "../../../components/site-header";
+import { ArticleTitle } from "../../../components/article-title";
 import {
   getCollection,
   getVisibleArticlesForCollection,
@@ -46,7 +47,7 @@ export default async function CollectionPage({
                 {articles.map((article) => (
                   <li key={article.id} className="p-6">
                     <Link href={`/articles/${article.slug}`} className="text-xl font-semibold text-P-600 hover:text-P-800 hover:underline">
-                      {article.title}
+                      <ArticleTitle>{article.title}</ArticleTitle>
                     </Link>
                     <p className="mt-2 leading-7 text-N-600">{article.summary}</p>
                   </li>

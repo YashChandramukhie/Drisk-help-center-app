@@ -4,11 +4,11 @@
     "collectionId":  "evidence",
     "type":  "concept",
     "title":  "Find controls with missing evidence",
-    "summary":  "Review a control’s document counts and readiness information to identify missing supporting documents.",
+    "summary":  "Review a controlâ€™s document counts and readiness information to identify missing supporting documents.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -21,7 +21,7 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review a control’s document counts and readiness information to identify missing supporting documents."
+                                            "text":  "Review a controlâ€™s document counts and readiness information to identify missing supporting documents."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -48,7 +48,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Compliance Management → Frameworks.",
+                                                          "Go to Compliance Management â†’ Frameworks.",
                                                           "Open the framework you want to review.",
                                                           "Find the control.",
                                                           "Check the Ev / Pol column.",
@@ -74,12 +74,12 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "To review a control’s document links:"
+                                            "text":  "To review a controlâ€™s document links:"
                                         },
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Open the control’s actions menu.",
+                                                          "Open the controlâ€™s actions menu.",
                                                           "Select Edit.",
                                                           "Open Document Reference.",
                                                           "Review Attached Evidence Documents and the attached policy documents.",
@@ -88,7 +88,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "A document stored elsewhere in DRisk should not be assumed to support the control unless it appears in the control’s attached document list."
+                                            "text":  "A document stored elsewhere in DRisk should not be assumed to support the control unless it appears in the controlâ€™s attached document list."
                                         },
                                         {
                                             "type":  "heading",
@@ -103,7 +103,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Compliance Management → Compliance Dashboard.",
+                                                          "Go to Compliance Management â†’ Compliance Dashboard.",
                                                           "Locate the Controls Missing Evidence tile.",
                                                           "Review the framework, control code, control name and compliance status shown.",
                                                           "Go to Frameworks and open the relevant framework.",
@@ -135,7 +135,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "EV-01 — Upload evidence in Folderize and link it to controls"
+                                                          "EV-01 â€” Upload evidence in Folderize and link it to controls"
                                                       ]
                                         }
                                     ]

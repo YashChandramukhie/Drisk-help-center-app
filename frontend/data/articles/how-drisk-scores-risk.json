@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -29,7 +29,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Use the results alongside the risk description, existing controls, treatment progress and your organisation’s assessment criteria."
+                                            "text":  "Use the results alongside the risk description, existing controls, treatment progress and your organisationâ€™s assessment criteria."
                                         },
                                         {
                                             "type":  "heading",
@@ -42,7 +42,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Use your organisation’s configured criteria consistently. Check the descriptions associated with each level before selecting a value."
+                                            "text":  "Use your organisationâ€™s configured criteria consistently. Check the descriptions associated with each level before selecting a value."
                                         },
                                         {
                                             "type":  "heading",
@@ -55,7 +55,7 @@
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "Gross Risk Rating = Impact Score × Likelihood Score",
+                                            "text":  "Gross Risk Rating = Impact Score Ã— Likelihood Score",
                                             "level":  3
                                         },
                                         {
@@ -68,7 +68,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "To review the assessment criteria, go to Risk Management → Risk Assessment Procedure. The procedure includes steps for Impact, Likelihood and Rating."
+                                            "text":  "To review the assessment criteria, go to Risk Management â†’ Risk Assessment Procedure. The procedure includes steps for Impact, Likelihood and Rating."
                                         },
                                         {
                                             "type":  "heading",
@@ -81,7 +81,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "DRisk’s assessment includes Effectiveness of Current Controls, which contributes to its residual risk calculation. Review the controls and their actual operation before recording their effectiveness."
+                                            "text":  "DRiskâ€™s assessment includes Effectiveness of Current Controls, which contributes to its residual risk calculation. Review the controls and their actual operation before recording their effectiveness."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -103,7 +103,7 @@
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "CRS = (RRS × W1) + (CGS × W2) + (TSF × W3)",
+                                            "text":  "CRS = (RRS Ã— W1) + (CGS Ã— W2) + (TSF Ã— W3)",
                                             "level":  3
                                         },
                                         {
@@ -112,12 +112,12 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "To review the organisation’s configuration:"
+                                            "text":  "To review the organisationâ€™s configuration:"
                                         },
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Risk Management → CRS Settings.",
+                                                          "Go to Risk Management â†’ CRS Settings.",
                                                           "Open Overview to review the displayed formula and component explanations.",
                                                           "Open Weights \u0026 bands to review component weights and CRS band thresholds.",
                                                           "Open Treatment status scores to review treatment-option scores."
@@ -162,7 +162,7 @@
                                                           "The displayed score and rating.",
                                                           "Outstanding assessment or approval actions.",
                                                           "Treatment progress.",
-                                                          "Your organisation’s acceptance and escalation criteria."
+                                                          "Your organisationâ€™s acceptance and escalation criteria."
                                                       ]
                                         },
                                         {
@@ -177,9 +177,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "RM-03 — Add risks from the AI Risk Bank",
-                                                          "RM-04 — Choose a treatment and record residual risk",
-                                                          "RM-05 — Review the risk register and heatmap"
+                                                          "RM-03 â€” Add risks from the AI Risk Bank",
+                                                          "RM-04 â€” Choose a treatment and record residual risk",
+                                                          "RM-05 â€” Review the risk register and heatmap"
                                                       ]
                                         }
                                     ]

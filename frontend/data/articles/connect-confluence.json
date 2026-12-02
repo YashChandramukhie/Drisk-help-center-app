@@ -4,11 +4,11 @@
     "collectionId":  "integrations",
     "type":  "instructional",
     "title":  "Connect Confluence",
-    "summary":  "Configure a Confluence connection through Integration Hub for the content workflows enabled in your organisation’s DRisk environment.",
+    "summary":  "Configure a Confluence connection through Integration Hub for the content workflows enabled in your organisationâ€™s DRisk environment.",
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -21,7 +21,7 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Configure a Confluence connection through Integration Hub for the content workflows enabled in your organisation’s DRisk environment."
+                                            "text":  "Configure a Confluence connection through Integration Hub for the content workflows enabled in your organisationâ€™s DRisk environment."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -58,7 +58,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Go to Integration Hub → Integration Connections.",
+                                                          "Go to Integration Hub â†’ Integration Connections.",
                                                           "Select New Connection.",
                                                           "Under Provider, select Confluence.",
                                                           "Check that Provider Summary identifies Confluence."
@@ -141,7 +141,7 @@
                                                           "The connection uses the intended Confluence site.",
                                                           "It accesses the agreed content.",
                                                           "The result appears in the expected location.",
-                                                          "Restricted content is handled according to your organisation’s requirements."
+                                                          "Restricted content is handled according to your organisationâ€™s requirements."
                                                       ]
                                         },
                                         {

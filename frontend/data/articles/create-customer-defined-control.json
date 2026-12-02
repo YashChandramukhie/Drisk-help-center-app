@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
                               "understand-framework-requirements",
                               "map-controls-to-requirements",
@@ -27,7 +27,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Where the selected framework supports organisation-defined controls, use a section’s Add control action. In a custom framework, a top-level Add Control action is also available."
+                                            "text":  "Where the selected framework supports organisation-defined controls, use a sectionâ€™s Add control action. In a custom framework, a top-level Add Control action is also available."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -64,7 +64,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Open Compliance Management → Frameworks.",
+                                                          "Open Compliance Management â†’ Frameworks.",
                                                           "Open the required framework.",
                                                           "Locate the relevant section.",
                                                           "Select Add control."
@@ -169,7 +169,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Both save actions require the form’s mandatory information. Save Draft becomes available after a change or document selection."
+                                            "text":  "Both save actions require the formâ€™s mandatory information. Save Draft becomes available after a change or document selection."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -223,7 +223,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "For a custom framework, use a reference unique across the organisation’s controls, including those in other frameworks."
+                                            "text":  "For a custom framework, use a reference unique across the organisationâ€™s controls, including those in other frameworks."
                                         },
                                         {
                                             "type":  "heading",
@@ -260,10 +260,10 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "FW-04 — Mark a control Not Applicable and record the justification",
-                                                          "FW-05 — Understand framework requirements",
-                                                          "FW-11 — Submit, approve or request changes to a control",
-                                                          "DP-04 — Link a policy to controls"
+                                                          "FW-04 â€” Mark a control Not Applicable and record the justification",
+                                                          "FW-05 â€” Understand framework requirements",
+                                                          "FW-11 â€” Submit, approve or request changes to a control",
+                                                          "DP-04 â€” Link a policy to controls"
                                                       ]
                                         }
                                     ]

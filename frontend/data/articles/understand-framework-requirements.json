@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
                               "view-and-select-compliance-framework",
                               "create-customer-defined-control",
@@ -47,7 +47,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Read each requirement in the context of the selected framework and the organisation’s activities."
+                                            "text":  "Read each requirement in the context of the selected framework and the organisationâ€™s activities."
                                         },
                                         {
                                             "type":  "heading",
@@ -105,7 +105,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "A control’s description should reflect the activity the organisation actually performs."
+                                            "text":  "A controlâ€™s description should reflect the activity the organisation actually performs."
                                         },
                                         {
                                             "type":  "heading",
@@ -122,7 +122,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "View SOA, Evaluate SOA and ISMS Scope appeared on several framework screens. Check the selected framework’s content and available actions before following a procedure demonstrated for another framework."
+                                            "text":  "View SOA, Evaluate SOA and ISMS Scope appeared on several framework screens. Check the selected frameworkâ€™s content and available actions before following a procedure demonstrated for another framework."
                                         },
                                         {
                                             "type":  "heading",
@@ -166,7 +166,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "A document’s presence alone does not demonstrate adequate or effective implementation."
+                                            "text":  "A documentâ€™s presence alone does not demonstrate adequate or effective implementation."
                                         },
                                         {
                                             "type":  "heading",
@@ -179,11 +179,11 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Consider the organisation’s activities, risks, dependencies and obligations. Do not assume that every requirement or control can be excluded."
+                                            "text":  "Consider the organisationâ€™s activities, risks, dependencies and obligations. Do not assume that every requirement or control can be excluded."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Where a Not Applicable decision is permitted, record a clear justification and follow the organisation’s review process."
+                                            "text":  "Where a Not Applicable decision is permitted, record a clear justification and follow the organisationâ€™s review process."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -217,7 +217,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Open Compliance Management → CGS Scoring Settings → How CGS Works to review the explanation available in the platform."
+                                            "text":  "Open Compliance Management â†’ CGS Scoring Settings â†’ How CGS Works to review the explanation available in the platform."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -237,7 +237,7 @@
                                             "items":  [
                                                           "The framework name and edition.",
                                                           "The content represented in the DRisk record.",
-                                                          "The version agreed for the organisation’s compliance activity.",
+                                                          "The version agreed for the organisationâ€™s compliance activity.",
                                                           "Any relevant amendments or transition arrangements."
                                                       ]
                                         },
@@ -286,12 +286,12 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "FW-01 — View and select a compliance framework",
-                                                          "FW-02 — Define your compliance scope",
-                                                          "FW-03 — Generate and download your Statement of Applicability",
-                                                          "FW-04 — Mark a control Not Applicable and record the justification",
-                                                          "GS-02 — DRisk platform terminology",
-                                                          "AD-01 — Understand users, roles and permissions"
+                                                          "FW-01 â€” View and select a compliance framework",
+                                                          "FW-02 â€” Define your compliance scope",
+                                                          "FW-03 â€” Generate and download your Statement of Applicability",
+                                                          "FW-04 â€” Mark a control Not Applicable and record the justification",
+                                                          "GS-02 â€” DRisk platform terminology",
+                                                          "AD-01 â€” Understand users, roles and permissions"
                                                       ]
                                         }
                                     ]

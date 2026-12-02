@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "hold",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -25,7 +25,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Choose review timing using your organisation’s approved criteria. Consider the service’s importance, risk exposure, previous findings, and changes to the relationship."
+                                            "text":  "Choose review timing using your organisationâ€™s approved criteria. Consider the serviceâ€™s importance, risk exposure, previous findings, and changes to the relationship."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -97,7 +97,7 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Check whether the vendor’s service, access, or organisational context has changed.",
+                                                          "Check whether the vendorâ€™s service, access, or organisational context has changed.",
                                                           "Review previous assessments and outstanding findings.",
                                                           "Identify information that needs updating.",
                                                           "Initiate the appropriate reassessment using the supported workflow."
@@ -158,9 +158,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "TP-03 — Send a vendor assessment questionnaire",
-                                                          "TP-04 — Understand vendor risk scores",
-                                                          "TW-01 — Create and assign a compliance task"
+                                                          "TP-03 â€” Send a vendor assessment questionnaire",
+                                                          "TP-04 â€” Understand vendor risk scores",
+                                                          "TW-01 â€” Create and assign a compliance task"
                                                       ]
                                         }
                                     ]

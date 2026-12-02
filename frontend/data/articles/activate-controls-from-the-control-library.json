@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -25,7 +25,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Activating a control makes it available for implementation, ownership, evidence collection, requirement mapping and monitoring. Controls should be selected according to the organisation’s scope, risks and applicable framework requirements."
+                                            "text":  "Activating a control makes it available for implementation, ownership, evidence collection, requirement mapping and monitoring. Controls should be selected according to the organisationâ€™s scope, risks and applicable framework requirements."
                                         },
                                         {
                                             "type":  "heading",
@@ -99,7 +99,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Suggested caption: Use the Control Library to locate controls relevant to the organisation’s compliance requirements."
+                                            "text":  "Suggested caption: Use the Control Library to locate controls relevant to the organisationâ€™s compliance requirements."
                                         },
                                         {
                                             "type":  "heading",
@@ -139,7 +139,7 @@
                                                           "Confirm the frameworks or requirements to which it should apply.",
                                                           "Review any default control information.",
                                                           "Confirm the activation.",
-                                                          "Verify that the control appears in the organisation’s active control list."
+                                                          "Verify that the control appears in the organisationâ€™s active control list."
                                                       ]
                                         },
                                         {
@@ -180,7 +180,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Suggested caption: Complete the control’s ownership and implementation details after activation."
+                                            "text":  "Suggested caption: Complete the controlâ€™s ownership and implementation details after activation."
                                         },
                                         {
                                             "type":  "heading",
@@ -279,7 +279,7 @@
                                                           "Add implementation guidance.",
                                                           "Upload and link evidence.",
                                                           "Submit the control for approval.",
-                                                          "Monitor the control’s ongoing effectiveness."
+                                                          "Monitor the controlâ€™s ongoing effectiveness."
                                                       ]
                                         },
                                         {

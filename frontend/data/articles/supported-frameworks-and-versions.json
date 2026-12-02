@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -99,7 +99,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Access to a framework may depend on the organisation’s subscription plan."
+                                            "text":  "Access to a framework may depend on the organisationâ€™s subscription plan."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -111,7 +111,7 @@
                                                           "Open the DRisk framework catalogue.",
                                                           "Locate the required framework.",
                                                           "Review its version and availability.",
-                                                          "Confirm whether it is included in the organisation’s plan.",
+                                                          "Confirm whether it is included in the organisationâ€™s plan.",
                                                           "Contact the DRisk account representative if access is unavailable."
                                                       ]
                                         },
@@ -214,11 +214,11 @@
                                             "type":  "bullet-list",
                                             "items":  [
                                                           "Obtain the official framework catalogue from the product owner.",
-                                                          "Confirm every version before replacing “To be confirmed.”",
+                                                          "Confirm every version before replacing â€œTo be confirmed.â€",
                                                           "Remove any framework not currently supported.",
                                                           "Add the applicable plan or availability status.",
                                                           "Confirm framework names and capitalisation.",
-                                                          "Add a “Last reviewed” date after formal verification.",
+                                                          "Add a â€œLast reviewedâ€ date after formal verification.",
                                                           "Test the framework catalogue against what appears in DRisk.",
                                                           "Report missing, duplicated, outdated or incorrectly labelled frameworks as QA defects."
                                                       ]

@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
                               "drisk-platform-terminology",
                               "navigate-drisk-dashboard"
@@ -30,7 +30,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Depending on your organisation’s subscription and your assigned permissions, DRisk may provide access to:"
+                                            "text":  "Depending on your organisationâ€™s subscription and your assigned permissions, DRisk may provide access to:"
                                         },
                                         {
                                             "type":  "bullet-list",
@@ -49,7 +49,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The modules and information available to you depend on your organisation’s configuration, subscription and your assigned permissions. For an explanation of each area, see GS-06 — Overview of DRisk modules."
+                                            "text":  "The modules and information available to you depend on your organisationâ€™s configuration, subscription and your assigned permissions. For an explanation of each area, see GS-06 â€” Overview of DRisk modules."
                                         },
                                         {
                                             "type":  "heading",
@@ -58,11 +58,11 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Your organisation’s DRisk administrator sends an invitation to register your account. Complete the registration instructions in that invitation before signing in. If you have not received an invitation or cannot complete registration, contact your administrator. For sign-in and password-recovery instructions, see GS-03 — Sign in and reset your password."
+                                            "text":  "Your organisationâ€™s DRisk administrator sends an invitation to register your account. Complete the registration instructions in that invitation before signing in. If you have not received an invitation or cannot complete registration, contact your administrator. For sign-in and password-recovery instructions, see GS-03 â€” Sign in and reset your password."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Find your way around DRiskAfter signing in, familiarise yourself with the navigation and the areas available to your account. For guidance on the dashboard and navigation, see GS-04 — Navigate the DRisk dashboard."
+                                            "text":  "Find your way around DRiskAfter signing in, familiarise yourself with the navigation and the areas available to your account. For guidance on the dashboard and navigation, see GS-04 â€” Navigate the DRisk dashboard."
                                         },
                                         {
                                             "type":  "heading",
@@ -85,7 +85,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Getting helpUse the Help Centre articles for guidance on specific activities. Contact your organisation’s DRisk administrator for account access, permissions or missing modules. When reporting a problem, explain what you attempted and include the error message, if any. Do not share passwords, verification codes or reset links."
+                                            "text":  "Getting helpUse the Help Centre articles for guidance on specific activities. Contact your organisationâ€™s DRisk administrator for account access, permissions or missing modules. When reporting a problem, explain what you attempted and include the error message, if any. Do not share passwords, verification codes or reset links."
                                         },
                                         {
                                             "type":  "heading",
@@ -95,12 +95,12 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "GS-02 — DRisk platform terminology",
-                                                          "GS-03 — Sign in and reset your password",
-                                                          "GS-04 — Navigate the DRisk dashboard",
-                                                          "GS-05 — Your first 30 days: quick-start checklist",
-                                                          "GS-06 — Overview of DRisk modules",
-                                                          "AD-01 — Understand users, roles and permissions"
+                                                          "GS-02 â€” DRisk platform terminology",
+                                                          "GS-03 â€” Sign in and reset your password",
+                                                          "GS-04 â€” Navigate the DRisk dashboard",
+                                                          "GS-05 â€” Your first 30 days: quick-start checklist",
+                                                          "GS-06 â€” Overview of DRisk modules",
+                                                          "AD-01 â€” Understand users, roles and permissions"
                                                       ]
                                         }
                                     ]

@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "hold",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -25,7 +25,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Keep the finding’s description, required action, and completion criteria clear enough for the receiving team to act."
+                                            "text":  "Keep the findingâ€™s description, required action, and completion criteria clear enough for the receiving team to act."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -45,9 +45,9 @@
                                             "items":  [
                                                           "The vendor finding has been recorded.",
                                                           "The relevant integration is connected.",
-                                                          "You can manage the finding’s external relationships.",
+                                                          "You can manage the findingâ€™s external relationships.",
                                                           "The connected account can access the intended destination.",
-                                                          "Information being shared is appropriate for the destination’s users.",
+                                                          "Information being shared is appropriate for the destinationâ€™s users.",
                                                           "You have checked for an existing linked work item."
                                                       ]
                                         },
@@ -184,10 +184,10 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "IN-01 — Connect Jira",
-                                                          "IN-02 — Connect ServiceNow",
-                                                          "TP-03 — Send a vendor assessment questionnaire",
-                                                          "TP-04 — Understand vendor risk scores"
+                                                          "IN-01 â€” Connect Jira",
+                                                          "IN-02 â€” Connect ServiceNow",
+                                                          "TP-03 â€” Send a vendor assessment questionnaire",
+                                                          "TP-04 â€” Understand vendor risk scores"
                                                       ]
                                         }
                                     ]

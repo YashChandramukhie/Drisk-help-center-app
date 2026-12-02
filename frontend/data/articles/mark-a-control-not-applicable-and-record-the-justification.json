@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -25,7 +25,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "A control should not be marked Not Applicable merely because it is difficult to implement or remains incomplete. Review its relevance to the organisation’s agreed scope, risks and obligations."
+                                            "text":  "A control should not be marked Not Applicable merely because it is difficult to implement or remains incomplete. Review its relevance to the organisationâ€™s agreed scope, risks and obligations."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -44,7 +44,7 @@
                                             "type":  "bullet-list",
                                             "items":  [
                                                           "You have selected the correct framework and version.",
-                                                          "You understand the agreed scope and the control’s purpose.",
+                                                          "You understand the agreed scope and the controlâ€™s purpose.",
                                                           "Relevant owners have reviewed the proposed decision.",
                                                           "You have obtained any organisational approval required.",
                                                           "You have permission to edit the control."
@@ -97,11 +97,11 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Check Base Details if you need to confirm the control’s reference and name."
+                                            "text":  "Check Base Details if you need to confirm the controlâ€™s reference and name."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Open the control’s editing form"
+                                            "text":  "Open the controlâ€™s editing form"
                                         },
                                         {
                                             "type":  "heading",
@@ -221,7 +221,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review the selected mode before running an evaluation. An overwrite can replace existing applicability information and justifications. Review the results through your organisation’s normal process."
+                                            "text":  "Review the selected mode before running an evaluation. An overwrite can replace existing applicability information and justifications. Review the results through your organisationâ€™s normal process."
                                         },
                                         {
                                             "type":  "heading",
@@ -235,7 +235,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Check that you opened Edit → SoA Details. Review any displayed message and confirm your permissions."
+                                            "text":  "Check that you opened Edit â†’ SoA Details. Review any displayed message and confirm your permissions."
                                         },
                                         {
                                             "type":  "heading",
@@ -290,10 +290,10 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "FW-02 — Define your compliance scope",
-                                                          "FW-03 — Generate and download your Statement of Applicability",
-                                                          "FW-05 — Understand framework requirements",
-                                                          "AD-01 — Understand users, roles and permissions"
+                                                          "FW-02 â€” Define your compliance scope",
+                                                          "FW-03 â€” Generate and download your Statement of Applicability",
+                                                          "FW-05 â€” Understand framework requirements",
+                                                          "AD-01 â€” Understand users, roles and permissions"
                                                       ]
                                         }
                                     ]

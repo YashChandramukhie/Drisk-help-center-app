@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -25,7 +25,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "First decide whether the file updates the same evidence item or represents a separate activity or reporting period. For example, correcting an existing access-review record may be an update, while the next quarter’s review may need its own evidence item."
+                                            "text":  "First decide whether the file updates the same evidence item or represents a separate activity or reporting period. For example, correcting an existing access-review record may be an update, while the next quarterâ€™s review may need its own evidence item."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -98,7 +98,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "[VERIFY: Which details are recorded—for example, version identifier, uploader, timestamp, and change description. Confirm whether previous versions can be viewed, downloaded, or restored before documenting those actions.]"
+                                            "text":  "[VERIFY: Which details are recordedâ€”for example, version identifier, uploader, timestamp, and change description. Confirm whether previous versions can be viewed, downloaded, or restored before documenting those actions.]"
                                         },
                                         {
                                             "type":  "heading",
@@ -152,8 +152,8 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "EV-01 — Upload evidence in Folderize and link it to controls",
-                                                          "EV-03 — Find controls with missing evidence"
+                                                          "EV-01 â€” Upload evidence in Folderize and link it to controls",
+                                                          "EV-03 â€” Find controls with missing evidence"
                                                       ]
                                         }
                                     ]

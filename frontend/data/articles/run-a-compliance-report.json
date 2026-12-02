@@ -8,7 +8,7 @@
     "keywords":  [
 
                  ],
-    "status":  "draft",
+    "status":  "published",
     "relatedArticleIds":  [
 
                           ],
@@ -118,7 +118,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The preview identifies itself as a Print-ready A4 layout · live data view. Review the displayed information before exporting or distributing the report."
+                                            "text":  "The preview identifies itself as a Print-ready A4 layout Â· live data view. Review the displayed information before exporting or distributing the report."
                                         },
                                         {
                                             "type":  "paragraph",
@@ -140,7 +140,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The available sections and starting layout may differ between templates. Include sections relevant to the report’s purpose."
+                                            "text":  "The available sections and starting layout may differ between templates. Include sections relevant to the reportâ€™s purpose."
                                         },
                                         {
                                             "type":  "heading",
@@ -162,7 +162,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "A generated report does not itself confirm compliance, certification or audit success. Its results must be interpreted alongside the organisation’s records and review process."
+                                            "text":  "A generated report does not itself confirm compliance, certification or audit success. Its results must be interpreted alongside the organisationâ€™s records and review process."
                                         },
                                         {
                                             "type":  "heading",
@@ -189,7 +189,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "After reviewing the report, follow RP-03 — Export and share a report for the verified export and sharing procedure."
+                                            "text":  "After reviewing the report, follow RP-03 â€” Export and share a report for the verified export and sharing procedure."
                                         },
                                         {
                                             "type":  "heading",
@@ -199,9 +199,9 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "RP-03 — Export and share a report",
-                                                          "AU-01 — Review compliance readiness",
-                                                          "EV-03 — Find controls with missing evidence"
+                                                          "RP-03 â€” Export and share a report",
+                                                          "AU-01 â€” Review compliance readiness",
+                                                          "EV-03 â€” Find controls with missing evidence"
                                                       ]
                                         }
                                     ]
