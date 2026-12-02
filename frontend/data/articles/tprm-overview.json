@@ -1,0 +1,187 @@
+{
+    "id":  "tprm-overview",
+    "slug":  "tprm-overview",
+    "collectionId":  "third-party-risk-management",
+    "type":  "concept",
+    "title":  "TPRM overview",
+    "summary":  "Third-Party Risk Management (TPRM) helps your organisation assess and monitor risks associated with external suppliers and service providers.",
+    "keywords":  [
+
+                 ],
+    "status":  "hold",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Third-Party Risk Management (TPRM) helps your organisation assess and monitor risks associated with external suppliers and service providers."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "In DRisk, these organisations are managed as vendors. The TPRM module brings together vendor records, assessment information, risk scores, findings, evidence and remediation tasks."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use this collection to understand the vendor review process and find guidance for each activity."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Start with the Vendor Registry",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Open TPRM → Vendor Registry to view the recorded vendors."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The registry provides a summary of each vendor, including:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use Search by vendor name or code to find a vendor. Select its Vendor ID to open the details."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use the Vendor Registry to review vendor ownership, risk information and review dates"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Understand the vendor details page",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The Overview tab brings together the vendor’s recorded information."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Depending on the available data, it displays:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Data access level and system criticality.",
+                                                          "Inherent risk tier and component risk scores.",
+                                                          "Vendor Risk Score.",
+                                                          "Linked risk register reference.",
+                                                          "Contract period and DPA information.",
+                                                          "Last assessment and next review dates.",
+                                                          "Vendor status.",
+                                                          "Critical actions and pending remediation tasks.",
+                                                          "Sub-processor information."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The page also provides Assess Vendor and View activity history actions."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review a vendor’s recorded details, risk information and outstanding actions"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Find related vendor information",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use the tabs within a vendor’s details page to access the relevant area."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The information and actions available may depend on the vendor record and your access."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Follow the vendor review process",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use the following activities to organise your work. They describe a review approach rather than a fixed sequence of DRisk status changes."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Understand risk scores and statuses",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The vendor overview displays several score components:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "These scores describe different aspects of the vendor’s risk position. The VRS Calculation Breakdown shows the displayed components and their contribution to the total."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "For calculation details and interpretation, see TP-04 — Understand vendor risk scores."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review scores alongside the vendor’s service, data access, assessments, evidence and unresolved findings. A vendor’s Status, risk Tier and VRS Band are separate indicators and should be read together."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A completed assessment or an Active status should not, by itself, be treated as proof that all risks have been resolved or that every required approval has been obtained."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Keep vendor information current",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "During a vendor review:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Check that the internal owner and relationship details remain accurate.",
+                                                          "Review previous assessments and supporting information.",
+                                                          "Investigate outstanding findings, alerts and remediation tasks.",
+                                                          "Check the next review date and any overdue indicators.",
+                                                          "Follow your organisation’s approval and risk acceptance process."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A message such as No Critical Actions applies to that panel. Check the other areas of the record for outstanding work."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Next steps",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "To record a new vendor, continue to TP-02 — Add and onboard a vendor."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "TP-02 — Add and onboard a vendor",
+                                                          "TP-03 — Send a vendor assessment questionnaire",
+                                                          "TP-04 — Understand vendor risk scores",
+                                                          "TP-05 — Schedule periodic vendor reviews",
+                                                          "TP-06 — Link vendor findings to a Jira or ServiceNow ticket"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

@@ -1,0 +1,183 @@
+{
+    "id":  "jira-tickets-not-syncing",
+    "slug":  "jira-tickets-not-syncing",
+    "collectionId":  "troubleshooting-and-known-issues",
+    "type":  "troubleshooting",
+    "title":  "Jira tickets not syncing",
+    "summary":  "Information shown in DRisk does not match the linked Jira work item, or an expected update is missing.",
+    "keywords":  [
+
+                 ],
+    "status":  "draft",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Information shown in DRisk does not match the linked Jira work item, or an expected update is missing."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "First confirm what the integration is designed to synchronise. A connector may support creation or linking without providing continuous updates in both directions."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY BEFORE PUBLICATION: Supported fields, synchronisation direction, update timing, and failure indicators.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Identify the missing update",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Record:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The DRisk record identifier.",
+                                                          "The Jira work-item key.",
+                                                          "The field or status expected to change.",
+                                                          "Where the change was made.",
+                                                          "The approximate time of the change."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check that both systems reference the same work item."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Check the supported behaviour",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Review the confirmed connector capabilities.",
+                                                          "Check whether the affected field is included in synchronisation.",
+                                                          "Confirm the supported direction of the update.",
+                                                          "Compare any configured status or field mappings.",
+                                                          "Check whether the confirmed update interval has elapsed."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: How Jira statuses map to DRisk and how unsupported or custom statuses are handled.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Check the connection",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open [VERIFY: Jira integration-settings location].",
+                                                          "Check the displayed connection status.",
+                                                          "Review any available error or last-successful-update information.",
+                                                          "Confirm that the connection account still has access to the project and work item.",
+                                                          "Check whether the work item was moved, deleted, or restricted."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Available diagnostic information and the effect of these Jira changes.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT KI-04-A: Connector status or verified diagnostic view without secrets.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT KI-04-B: Demonstration record showing the status discrepancy.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Refresh or retry",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use [VERIFY: supported refresh or retry action] only after checking the existing relationship and latest result."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Do not resend a creation action to resolve an unclear synchronisation result without first checking whether the Jira work item already exists."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If reconnection is required, follow the approved connector procedure."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Whether reconnection preserves existing links and whether missed updates are recovered.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Escalate an unresolved issue",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Provide the approved support team with:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Both record identifiers.",
+                                                          "Expected and actual values.",
+                                                          "Change time and timezone.",
+                                                          "Connection status and any displayed error.",
+                                                          "Sanitised screenshots.",
+                                                          "Checks already completed."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Exclude credentials, tokens, and unnecessary record contents."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Expected result",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The discrepancy is resolved through the supported update process, or sufficient information is available for investigation."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A completed Jira work item should not be assumed to close a DRisk risk or finding unless that behaviour is explicitly supported and approved."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "IN-01 — Connect Jira",
+                                                          "IN-04 — Send a risk treatment action to Jira and track its status",
+                                                          "TP-06 — Link vendor findings to a Jira or ServiceNow ticket"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Include the TP-06 link only when the TPRM workflow is available and the article is published.]"
+                                        }
+                                    ]
+                     }
+                 ]
+}

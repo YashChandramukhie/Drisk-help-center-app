@@ -1,0 +1,186 @@
+{
+    "id":  "set-up-an-approval-or-escalation-rule",
+    "slug":  "set-up-an-approval-or-escalation-rule",
+    "collectionId":  "tasks-and-workflows",
+    "type":  "instructional",
+    "title":  "Set up an approval or escalation rule",
+    "summary":  "Approval and escalation rules help direct work to the appropriate people when defined conditions are met.",
+    "keywords":  [
+
+                 ],
+    "status":  "draft",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Approval and escalation rules help direct work to the appropriate people when defined conditions are met."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "An approval rule routes an item for an authorised decision. An escalation rule brings an item to another person’s attention or changes its handling when a defined condition occurs."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY BEFORE PUBLICATION: Whether DRisk supports configurable approval rules, escalation rules, or both. Confirm which modules and record types are supported.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "You have permission to configure the relevant workflow.",
+                                                          "You know which records the rule should apply to.",
+                                                          "You have agreed the trigger, conditions, and intended action.",
+                                                          "The appropriate reviewers or escalation recipients are available."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Prepare a clear rule description covering:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "These are planning elements. [VERIFY: Which corresponding settings DRisk provides.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Configure an approval rule",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open [VERIFY: workflow or approval-configuration location].",
+                                                          "Select [VERIFY: create-rule action].",
+                                                          "Enter a meaningful rule name.",
+                                                          "Choose the supported record type and trigger.",
+                                                          "Configure any available conditions.",
+                                                          "Select the authorised reviewer or approval route.",
+                                                          "Configure additional supported settings.",
+                                                          "Save the rule using [VERIFY: action]."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Whether approval is sequential or parallel, whether multiple stages are supported, and how changes affect existing submissions.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TW-02-A: Verified approval-rule configuration.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Configure an escalation rule",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open [VERIFY: escalation-configuration location].",
+                                                          "Select [VERIFY: create-rule action].",
+                                                          "Choose the supported trigger and conditions.",
+                                                          "Select the escalation recipient.",
+                                                          "Configure the supported escalation action.",
+                                                          "Save the rule."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Whether escalation sends a notification, reassigns work, changes a status, or performs another action. Confirm timing, recurrence, timezone, and stop conditions where relevant.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TW-02-B: Verified escalation conditions and action.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Check the rule before enabling it",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Using an authorised test environment and demonstration records:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Check that a matching record produces the intended result.",
+                                                          "Check that a non-matching record does not trigger the rule.",
+                                                          "Confirm the reviewer or recipient.",
+                                                          "Check the recorded outcome using the available workflow information.",
+                                                          "Enable the rule through [VERIFY: activation method] once its configuration is confirmed."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Whether rules can be saved inactive, whether a test function exists, and when configuration changes take effect.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TW-02-C: Rule status and a demonstration outcome.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Expected result",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The rule is configured for the intended scope and produces the verified approval or escalation behaviour."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Routing an item for approval does not itself approve it."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The configuration screen is unavailable.Check permissions and feature availability."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The rule does not trigger.Check its enabled state, scope, trigger, conditions, and confirmed timing behaviour."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Unexpected or repeated escalations occur.Review overlapping rules, recurrence, and stop conditions. Follow the approved process for disabling or correcting the configuration."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "TW-01 — Create and assign a compliance task",
+                                                          "TW-03 — Track open and overdue tasks",
+                                                          "DP-03 — Send a policy for review and approval"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

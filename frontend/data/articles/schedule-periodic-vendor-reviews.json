@@ -1,0 +1,169 @@
+{
+    "id":  "schedule-periodic-vendor-reviews",
+    "slug":  "schedule-periodic-vendor-reviews",
+    "collectionId":  "third-party-risk-management",
+    "type":  "instructional",
+    "title":  "Schedule periodic vendor reviews",
+    "summary":  "Plan vendor reviews so that assessment information remains relevant throughout the relationship.",
+    "keywords":  [
+
+                 ],
+    "status":  "hold",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Plan vendor reviews so that assessment information remains relevant throughout the relationship."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Choose review timing using your organisation’s approved criteria. Consider the service’s importance, risk exposure, previous findings, and changes to the relationship."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY BEFORE PUBLICATION: Whether DRisk supports a next-review date, recurring reviews, reminders, or automatic assessment creation.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The vendor record exists.",
+                                                          "You have permission to manage review information.",
+                                                          "A responsible person has been identified.",
+                                                          "The review timing follows organisational requirements."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A significant change or incident may require an earlier review, even when a periodic date has already been set."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Set the review schedule",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open the vendor record.",
+                                                          "Select [VERIFY: review-planning section].",
+                                                          "Enter the next review date or choose the supported recurrence.",
+                                                          "Assign responsibility where supported.",
+                                                          "Complete any required review details.",
+                                                          "Configure available reminders, if supported.",
+                                                          "Save the settings.",
+                                                          "Reopen the record and confirm the schedule."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Date fields, recurrence options, reminder recipients, timezone behaviour, and how dates are calculated.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TP-05-A: Vendor review settings.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT TP-05-B: Saved next-review information.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Prepare for the review",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Before the review:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Check whether the vendor’s service, access, or organisational context has changed.",
+                                                          "Review previous assessments and outstanding findings.",
+                                                          "Identify information that needs updating.",
+                                                          "Initiate the appropriate reassessment using the supported workflow."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Whether a scheduled review creates a task or assessment automatically. If it only records a date, state that clearly.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Complete the review",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Record the review outcome through [VERIFY: supported location]. Arrange follow-up work and set or confirm the next review date."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Who can mark a review complete, what information is required, and whether completion advances the schedule automatically.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Expected result",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The intended review date or recurrence is recorded, with responsibility clear."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A saved schedule does not mean the review has taken place."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "No review reminder arrives.Check whether reminders are supported, enabled, and addressed to the intended person."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The next date appears incorrect.Check the confirmed recurrence rules and reference date."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A review becomes overdue.Assess the outstanding work and arrange follow-up through the approved process."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "TP-03 — Send a vendor assessment questionnaire",
+                                                          "TP-04 — Understand vendor risk scores",
+                                                          "TW-01 — Create and assign a compliance task"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

@@ -1,0 +1,306 @@
+{
+    "id":  "define-your-compliance-scope",
+    "slug":  "define-your-compliance-scope",
+    "collectionId":  "frameworks-scoping-and-controls",
+    "type":  "instructional",
+    "title":  "Define your compliance scope",
+    "summary":  "A compliance scope identifies the activities and organisational boundaries covered by a compliance programme.",
+    "keywords":  [
+
+                 ],
+    "status":  "draft",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A compliance scope identifies the activities and organisational boundaries covered by a compliance programme."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "DRisk provides an ISMS Scope page containing an organisational diagram, scope-detail fields and a downloadable Excel workbook."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The interface and export use the term ISMS Scope for the supplied examples, including GDPR. Follow the displayed navigation label, but prepare scope information appropriate to the selected framework."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A diagram, saved statement or downloaded workbook does not, by itself, establish that the scope has been reviewed or approved."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Before you start"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "You can access the required framework.",
+                                                          "You have confirmed its name and version.",
+                                                          "You understand the activities the organisation intends to cover.",
+                                                          "Relevant business and compliance owners can review the boundaries.",
+                                                          "You know your organisation’s scope-review and approval process."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "1. Identify the proposed boundaries",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Discuss the activities and supporting resources relevant to the compliance programme."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Consider:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Products and services.",
+                                                          "Departments and business processes.",
+                                                          "Locations.",
+                                                          "People and responsibilities.",
+                                                          "Information, systems and infrastructure.",
+                                                          "External providers and dependencies."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Prepare a scope statement explaining what is covered and where the boundaries apply."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "2. Open the scope page",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open Compliance Management.",
+                                                          "Select Frameworks.",
+                                                          "Open the required framework.",
+                                                          "Select ISMS Scope.",
+                                                          "Confirm the framework name and version shown on the page."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Open the scope view for the selected framework."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "3. Review the organisational diagram",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the departments, core processes and connecting relationships."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use the + and − controls to adjust the zoom and the fit-view control to bring the diagram into view. The miniature overview helps you navigate larger diagrams."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Compare the structure with the organisation’s current activities. Ask the responsible administrator to investigate missing or incorrect records."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A process appearing in the diagram does not establish that it is included in scope. Review the recorded inclusion information separately."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "4. Record and review the scope details",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The ISMS Scope Details panel provides the following fields:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "When editing the panel:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Check that it relates to the intended framework.",
+                                                          "Enter or update the relevant information.",
+                                                          "Review the proposed boundaries and exclusions.",
+                                                          "Select Save.",
+                                                          "Reopen the details to verify that the information was retained."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Select Cancel to close without saving your edits."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Record the boundaries and supporting information for the scope."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "5. Download the scope workbook",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "On the ISMS Scope page, select the download icon.",
+                                                          "Follow any browser download prompts.",
+                                                          "Open the downloaded .xlsx file in a compatible spreadsheet application.",
+                                                          "Confirm that the workbook identifies the intended framework."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The supplied scope exports contain two worksheets: Cover and ISMS Scope."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "6. Review the Cover worksheet",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The Cover worksheet is headed ISMS Scope Declaration and contains:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check the scope text as well as the totals. Blank fields should be reviewed before the workbook is used as completed scope documentation."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "7. Review the ISMS Scope worksheet",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The ISMS Scope worksheet contains:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review each process against the organisation’s agreed boundaries."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A value of No is not, by itself, evidence that an exclusion has been assessed and approved. Likewise, a blank AI Justification does not establish why the inclusion value was recorded."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If the values are incomplete, unexpected or inconsistent with the agreed scope, ask the responsible owner or administrator to investigate before relying on the workbook."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[Screenshot: Sanitised scope workbook showing the worksheet columns.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Caption: Check each process’s inclusion value and any recorded justification."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "8. Complete the organisational review",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Ask the responsible owners to confirm that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The scope statement accurately describes the intended activities.",
+                                                          "Relevant processes and dependencies have been considered.",
+                                                          "Inclusion values agree with the intended boundaries.",
+                                                          "Exclusions have appropriate explanations.",
+                                                          "The recorded information is consistent with the organisation’s scope documentation."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Follow the required organisational approval process before treating the scope as approved."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Scope boundaries and individual control-applicability decisions are separate. Use FW-04 when recording a control as Not Applicable."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Keep the scope current"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the scope when changes affect products, services, locations, processes, systems, providers or organisational structure."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Update the relevant information, verify the saved result and download a fresh workbook when needed. Retain reviewed copies according to the organisation’s document-control procedures."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Common problems"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A department or process is missing"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Ask the responsible administrator to check the organisational records and relationships."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The workbook contains processes but shows none in scope"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the inclusion values with the responsible owner. Do not assume that listing the processes completes their scope assessment."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Scope text or justifications are blank"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Arrange for the responsible owner to review the missing information before relying on the export."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Finalize Scope is disabled"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review any message displayed and contact your DRisk administrator. The disabled button alone does not explain the missing prerequisite."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Related articles"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "FW-01 — View and select a compliance framework",
+                                                          "FW-03 — Generate and download your Statement of Applicability",
+                                                          "FW-04 — Mark a control Not Applicable and record the justification",
+                                                          "FW-05 — Understand framework requirements"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

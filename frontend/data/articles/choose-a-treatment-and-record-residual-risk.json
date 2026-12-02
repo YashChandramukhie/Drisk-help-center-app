@@ -1,0 +1,226 @@
+{
+    "id":  "choose-a-treatment-and-record-residual-risk",
+    "slug":  "choose-a-treatment-and-record-residual-risk",
+    "collectionId":  "risk-management",
+    "type":  "instructional",
+    "title":  "Choose a treatment and record residual risk",
+    "summary":  "Record how your organisation will respond to a risk, plan the required actions and track their completion.",
+    "keywords":  [
+
+                 ],
+    "status":  "draft",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Record how your organisation will respond to a risk, plan the required actions and track their completion."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "DRisk calculates residual risk through the assessment and action-plan information. The treatment form does not contain separate residual likelihood and impact fields."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Saving a treatment plan, completing its actions and obtaining approval are separate steps."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The risk’s identification and assessment have been approved.",
+                                                          "The risk is available in the Risk Treatment step.",
+                                                          "You have permission to treat the risk.",
+                                                          "You know the treatment approach, responsible people and implementation date."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A risk awaiting approval may be locked against editing."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Review the assessment and residual risk",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Go to Risk Management → Risk Assessment \u0026 Treatment.",
+                                                          "Open the relevant department, sub-department if applicable, and core process.",
+                                                          "Go to Risk Assessment.",
+                                                          "Review the risk’s assessment information."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The assessment includes:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Residual risk is calculated rather than entered directly. Check that the assessment reflects the controls actually operating."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Editing an already approved assessment can send it back for approval. Read the form’s warning before saving changes."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Choose the treatment",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Go to the Risk Treatment step.",
+                                                          "Find the risk.",
+                                                          "Open its actions menu and select Edit risk treatment.",
+                                                          "Select a Risk Treatment Option."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The available seeded options are:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Choose the option appropriate to your organisation’s decision. Transferring a risk does not necessarily remove all responsibility or consequences."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Complete the treatment details",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review any existing control mappings before changing them."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Add action-plan items",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select Manage Action Plan Items.",
+                                                          "Select Add New Action Item.",
+                                                          "Complete the required fields:",
+                                                          "Select Add.",
+                                                          "Repeat for the other actions.",
+                                                          "Make sure the action-item weightages total 100%.",
+                                                          "Select Back to return to the treatment form.",
+                                                          "Select Save and review any confirmation message."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Saving the treatment records the plan. It does not submit the treatment for approval."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Update progress and review residual risk",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "As actions are implemented:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open Edit risk treatment.",
+                                                          "Select Manage Action Plan Items.",
+                                                          "Update each item’s status to reflect its actual progress.",
+                                                          "Return to the treatment form and save.",
+                                                          "Review the updated assessment and residual risk information."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "DRisk uses action-item progress when adjusting control effectiveness and residual risk. Mark an item Done only when the work has actually been completed."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A calculated reduction should still be reviewed against the controls implemented and the available supporting information."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Mark the treatment complete",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "When the work is complete:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Confirm that every saved action item is Done.",
+                                                          "Confirm that the Implementation Date is today or earlier.",
+                                                          "Save the updated information.",
+                                                          "Select Mark as Done when it becomes available.",
+                                                          "Select Save again."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Mark as Done becomes locked after it is saved. Check the completion information carefully before saving it."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Submit for approval",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Confirm that the treatment has been marked done and saved.",
+                                                          "Select Submit for Approval.",
+                                                          "Check the confirmation message and resulting status."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If an approval workflow is configured, the treatment enters Treatment Approval Pending. If no workflow is configured, it can be approved automatically."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Treatment approval is separate from the later risk-review process. An approved treatment does not necessarily mean that the risk record has reached its final completed status."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "RM-01 — How DRisk scores risk",
+                                                          "RM-05 — Review the risk register and heatmap"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

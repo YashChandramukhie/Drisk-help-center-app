@@ -1,0 +1,336 @@
+{
+    "id":  "view-and-export-the-audit-trail",
+    "slug":  "view-and-export-the-audit-trail",
+    "collectionId":  "audit-management",
+    "type":  "instructional",
+    "title":  "View and Export the Audit Trail",
+    "summary":  "Article type: How-toCollection: Audit ManagementStatus: DraftVersion: 1.0",
+    "keywords":  [
+
+                 ],
+    "status":  "draft",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Article type: How-toCollection: Audit ManagementStatus: DraftVersion: 1.0"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Overview",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The audit trail records activities performed within DRisk. It can help organisations identify who performed an action, what changed and when it occurred."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Audit-trail information may support investigations, internal reviews, external audits and accountability requirements. Access should be limited because the records may contain sensitive operational information."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Applies to",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Organisation administrators",
+                                                          "Audit administrators",
+                                                          "Compliance administrators",
+                                                          "Internal auditors",
+                                                          "Security personnel",
+                                                          "Users authorised to review activity records"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you start",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "You have permission to view the audit trail.",
+                                                          "The relevant organisation and date range are known.",
+                                                          "You understand the activity or record being investigated.",
+                                                          "Any export has been authorised.",
+                                                          "Exported files will be stored securely."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Open the audit trail",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Sign in to DRisk.",
+                                                          "Open Audit Management, Administration or the relevant settings area.",
+                                                          "Select Audit Trail, Activity Log or the equivalent option.",
+                                                          "Confirm that the correct organisation is displayed.",
+                                                          "Review the most recent activity."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[Screenshot: Audit-trail page]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Search and filter activity",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use the available filters to narrow the results."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Filters may include:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Date range",
+                                                          "User",
+                                                          "Module",
+                                                          "Action type",
+                                                          "Record type",
+                                                          "Record identifier",
+                                                          "Status",
+                                                          "Framework",
+                                                          "Apply the required filters.",
+                                                          "Review the displayed results.",
+                                                          "Open an activity entry for additional details, where supported.",
+                                                          "Confirm the user, timestamp, action and affected record."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[Screenshot: Audit-trail filters and results]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Interpret an audit-trail entry",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "An activity record may contain:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "User or system actor",
+                                                          "Date and time",
+                                                          "Action performed",
+                                                          "Module or record type",
+                                                          "Affected record",
+                                                          "Previous value",
+                                                          "New value",
+                                                          "Source or integration",
+                                                          "Result or status"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "System-generated and integration-generated activities may be labelled differently from user actions."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Export the audit trail",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Apply the required filters.",
+                                                          "Review the results.",
+                                                          "Select Export or Download.",
+                                                          "Choose the available file format.",
+                                                          "Confirm the export.",
+                                                          "Open the downloaded file and verify its contents.",
+                                                          "Store it in an authorised location."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[Screenshot: Audit-trail export option]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Only export the minimum information necessary for the intended purpose."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Protect exported information",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Exported audit records should be:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Stored in an approved location",
+                                                          "Accessible only to authorised users",
+                                                          "Protected from unauthorised modification",
+                                                          "Shared through approved channels",
+                                                          "Retained according to organisational requirements",
+                                                          "Securely deleted when no longer required"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Expected activity is missing",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check the date range, filters, organisation and time zone. Confirm whether the activity type is logged by DRisk."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The export contains no records",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Clear unnecessary filters and confirm that matching activity exists."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Timestamps appear incorrect",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm the time zone used by DRisk and the time zone displayed in the export."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "You cannot export the trail",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Your role may permit viewing but not exporting."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The exported file is difficult to read",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Open it using the appropriate application and confirm that the selected format is supported."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Next steps",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Retain the export securely.",
+                                                          "Provide it only to authorised reviewers.",
+                                                          "Investigate unexpected activities.",
+                                                          "Report suspected unauthorised access.",
+                                                          "Link relevant records to an audit or incident where appropriate.",
+                                                          "Remove temporary exports after their approved use."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Prepare for an external audit using Audit View",
+                                                          "Give an external auditor access",
+                                                          "Submit, approve or request changes to a control",
+                                                          "Invite, edit and deactivate users"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Visuals required",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Audit-trail page",
+                                                          "Filters and activity results",
+                                                          "Export option or downloaded-file preview"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Information to confirm",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Exact audit-trail location",
+                                                          "Activities recorded by DRisk",
+                                                          "Available filters",
+                                                          "Available export formats",
+                                                          "Audit-log retention period",
+                                                          "Time zone used for timestamps",
+                                                          "Roles permitted to view and export",
+                                                          "Whether previous and new values are displayed",
+                                                          "Whether system and integration actions are recorded",
+                                                          "Whether audit records are tamper-resistant"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "What you should add or change",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Replace generic labels with the actual DRisk interface wording.",
+                                                          "Confirm the audit-log retention period with the product and legal teams.",
+                                                          "Use fictional activity records in screenshots.",
+                                                          "Test filters individually and in combination.",
+                                                          "Compare exported records against the displayed results.",
+                                                          "Verify timestamps, user identities and changed values.",
+                                                          "Test access using users with and without export permission.",
+                                                          "Record missing entries, incorrect timestamps, broken exports or permission failures as QA defects."
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

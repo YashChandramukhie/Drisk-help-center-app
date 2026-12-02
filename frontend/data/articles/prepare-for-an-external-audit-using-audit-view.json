@@ -1,0 +1,305 @@
+{
+    "id":  "prepare-for-an-external-audit-using-audit-view",
+    "slug":  "prepare-for-an-external-audit-using-audit-view",
+    "collectionId":  "audit-management",
+    "type":  "instructional",
+    "title":  "Prepare for an External Audit Using Audit View",
+    "summary":  "Article type: How-toCollection: Audit ManagementStatus: DraftVersion: 1.0",
+    "keywords":  [
+
+                 ],
+    "status":  "draft",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Article type: How-toCollection: Audit ManagementStatus: DraftVersion: 1.0"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Overview",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Audit View provides a controlled workspace for presenting relevant compliance information to an external auditor."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Before opening an audit to an external party, the organisation should confirm the audit scope, review the selected records and ensure that confidential or unrelated information is not exposed."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Applies to",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Audit administrators",
+                                                          "Compliance administrators",
+                                                          "GRC managers",
+                                                          "Internal audit coordinators",
+                                                          "Users authorised to prepare external audits"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you start",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The audit has been formally planned.",
+                                                          "The framework and audit scope are known.",
+                                                          "An internal audit owner has been appointed.",
+                                                          "Compliance readiness has been reviewed.",
+                                                          "Relevant controls and evidence are complete.",
+                                                          "Open findings and limitations have been identified.",
+                                                          "You have permission to configure Audit View."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Create or open the audit",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open Audit Management.",
+                                                          "Select Audits.",
+                                                          "Open the planned audit or select Create audit.",
+                                                          "Enter or review the audit name.",
+                                                          "Select the audit type.",
+                                                          "Select the relevant framework and version.",
+                                                          "Define the audit period and scope.",
+                                                          "Assign the internal audit owner.",
+                                                          "Save the audit."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[Screenshot: Audit creation or audit-details screen]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Configure Audit View",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open the required audit.",
+                                                          "Select Audit View or the equivalent option.",
+                                                          "Review the framework requirements included in the audit.",
+                                                          "Select the relevant controls.",
+                                                          "Add the evidence intended for auditor review.",
+                                                          "Include applicable policies, risks or supporting records.",
+                                                          "Exclude unrelated or unauthorised information.",
+                                                          "Save the configuration."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[Screenshot: Audit View configuration screen]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Suggested caption: Select only the records required for the external audit."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Review the audit material",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Before granting auditor access, confirm that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The framework and scope are correct.",
+                                                          "Control descriptions are current.",
+                                                          "Control owners are accurate.",
+                                                          "Evidence is readable and relevant.",
+                                                          "Files do not contain unnecessary personal or confidential information.",
+                                                          "Expired evidence has been replaced.",
+                                                          "Internal-only comments are not exposed.",
+                                                          "Known gaps have been addressed or documented.",
+                                                          "Links and attachments open correctly."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Conduct an internal preview",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Where supported:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open the auditor preview.",
+                                                          "Review the audit as an external user would see it.",
+                                                          "Test the navigation and filters.",
+                                                          "Open selected evidence.",
+                                                          "Confirm that restricted information is unavailable.",
+                                                          "Correct any content or access issue before invitation."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[Screenshot: External-auditor preview]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "A required control is missing",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm that it is active, mapped to the selected framework and included in the audit scope."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Evidence is unavailable",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check whether the evidence is linked correctly and whether access restrictions prevent it from appearing."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Internal information is visible",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Remove the item from Audit View or review its visibility configuration before granting access."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "The audit scope is incorrect",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Update the audit configuration before inviting the external auditor."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Audit View contains outdated records",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Update the underlying control, evidence or policy record and confirm that Audit View reflects the change."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Next steps",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Complete the internal preview.",
+                                                          "Obtain approval to open the audit.",
+                                                          "Give the external auditor appropriate access.",
+                                                          "Monitor auditor activity and requests.",
+                                                          "Respond to findings through the approved audit process.",
+                                                          "Remove access when the audit ends."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Review compliance readiness",
+                                                          "Give an external auditor access",
+                                                          "Upload evidence in Folderize and link it to controls",
+                                                          "View and export the audit trail",
+                                                          "Prepare a control for approval"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Visuals required",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Audit-details screen",
+                                                          "Audit View configuration screen",
+                                                          "External-auditor preview"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Information to confirm",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Exact Audit View navigation",
+                                                          "Audit types and statuses",
+                                                          "Records supported within Audit View",
+                                                          "Whether the organisation can preview the auditor experience",
+                                                          "Whether evidence can be hidden individually",
+                                                          "Whether confidential information is automatically restricted",
+                                                          "Which roles can configure Audit View",
+                                                          "Whether the audit configuration is recorded in the audit trail"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "What you should add or change",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Replace generic fields with the actual Audit Management fields.",
+                                                          "Use demonstration audit data for screenshots.",
+                                                          "Test visibility using internal and external test accounts.",
+                                                          "Verify every link, attachment and filter.",
+                                                          "Test whether out-of-scope records can be accessed through direct URLs.",
+                                                          "Record access-control or information-exposure issues as high-priority QA defects."
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

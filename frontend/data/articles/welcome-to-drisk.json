@@ -1,52 +1,109 @@
 {
-  "id": "welcome-to-drisk",
-  "slug": "welcome-to-drisk",
-  "collectionId": "getting-started",
-  "type": "concept",
-  "title": "Welcome to DRisk",
-  "summary": "A short introduction to the DRisk compliance platform and the journey covered by this Help Centre.",
-  "keywords": [
-    "welcome",
-    "introduction",
-    "compliance journey",
-    "getting started"
-  ],
-  "status": "draft",
-  "relatedArticleIds": [
-    "drisk-platform-terminology",
-    "navigate-drisk-dashboard"
-  ],
-  "contentOwner": "To be assigned",
-  "lastReviewedDate": null,
-  "sections": [
-    {
-      "id": "overview",
-      "title": "Overview",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "DRisk is a compliance platform intended to help organisations organise compliance work, understand requirements, manage controls and supporting evidence, and review readiness. This article is a draft placeholder for the approved product introduction."
-        },
-        {
-          "type": "paragraph",
-          "text": "The Help Centre follows a typical journey: understand the platform, select a framework, review requirements, define controls, add evidence, and assess readiness. The exact screens and workflow should be confirmed with the product team before publication."
-        }
-      ]
-    },
-    {
-      "id": "before-you-begin",
-      "title": "Before you begin",
-      "blocks": [
-        {
-          "type": "bullet-list",
-          "items": [
-            "Confirm that you have access to the DRisk environment provided by your organisation.",
-            "Ask your organisation which compliance framework and terminology apply to your work.",
-            "Use the approved product guide or a reviewed screenshot to replace this sample wording."
-          ]
-        }
-      ]
-    }
-  ]
-}
+    "id":  "welcome-to-drisk",
+    "slug":  "welcome-to-drisk",
+    "collectionId":  "getting-started",
+    "type":  "concept",
+    "title":  "Welcome to DRisk",
+    "summary":  "DRisk is an integrated Governance, Risk and Compliance platform that helps organisations manage compliance activities, risks, audits, documents, tasks and related workflows from one location.",
+    "keywords":  [
 
+                 ],
+    "status":  "draft",
+    "relatedArticleIds":  [
+                              "drisk-platform-terminology",
+                              "navigate-drisk-dashboard"
+                          ],
+    "contentOwner":  "To be assigned",
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "DRisk is an integrated Governance, Risk and Compliance platform that helps organisations manage compliance activities, risks, audits, documents, tasks and related workflows from one location."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The platform connects information across its modules, allowing authorised users to monitor responsibilities, maintain compliance records and track organisational progress."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Depending on your organisation’s subscription and your assigned permissions, DRisk may provide access to:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Compliance Management",
+                                                          "Risk Management",
+                                                          "Audit Management",
+                                                          "Third-Party Risk Management",
+                                                          "Document Management",
+                                                          "My Tasks and Task Board",
+                                                          "User Management",
+                                                          "Workflow Setup",
+                                                          "Integration Hub",
+                                                          "Reports and dashboards"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The modules and information available to you depend on your organisation’s configuration, subscription and your assigned permissions. For an explanation of each area, see GS-06 — Overview of DRisk modules."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Getting access to DRisk",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Your organisation’s DRisk administrator sends an invitation to register your account. Complete the registration instructions in that invitation before signing in. If you have not received an invitation or cannot complete registration, contact your administrator. For sign-in and password-recovery instructions, see GS-03 — Sign in and reset your password."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Find your way around DRiskAfter signing in, familiarise yourself with the navigation and the areas available to your account. For guidance on the dashboard and navigation, see GS-04 — Navigate the DRisk dashboard."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "What to do next",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "After signing in for the first time:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Review the modules available to you.",
+                                                          "Check My Tasks for assigned work.",
+                                                          "Review your profile and, where permitted, your organisation details.",
+                                                          "Familiarise yourself with the main navigation.",
+                                                          "Contact your administrator if your required modules or permissions are unavailable."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Getting helpUse the Help Centre articles for guidance on specific activities. Contact your organisation’s DRisk administrator for account access, permissions or missing modules. When reporting a problem, explain what you attempted and include the error message, if any. Do not share passwords, verification codes or reset links."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "GS-02 — DRisk platform terminology",
+                                                          "GS-03 — Sign in and reset your password",
+                                                          "GS-04 — Navigate the DRisk dashboard",
+                                                          "GS-05 — Your first 30 days: quick-start checklist",
+                                                          "GS-06 — Overview of DRisk modules",
+                                                          "AD-01 — Understand users, roles and permissions"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

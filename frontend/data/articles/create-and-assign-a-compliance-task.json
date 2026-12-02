@@ -1,0 +1,187 @@
+{
+    "id":  "create-and-assign-a-compliance-task",
+    "slug":  "create-and-assign-a-compliance-task",
+    "collectionId":  "tasks-and-workflows",
+    "type":  "instructional",
+    "title":  "Create and assign a compliance task",
+    "summary":  "Create a task on a Task Board to record compliance work, assign responsibility and set a due date.",
+    "keywords":  [
+
+                 ],
+    "status":  "draft",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Create a task on a Task Board to record compliance work, assign responsibility and set a due date."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use a clear title and description so the assignee understands the work required. Creating a task does not automatically complete or approve the related compliance activity."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure you:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Can access the relevant task board.",
+                                                          "Have permission to create and assign tasks.",
+                                                          "Know who should complete the work.",
+                                                          "Have agreed an appropriate due date."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Choose the board your organisation uses for the work being assigned."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Open the task board",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select Task Board from the main navigation.",
+                                                          "Find the relevant board.",
+                                                          "Open its preview and select Open Board.",
+                                                          "Select New Task."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Open the relevant board and select New Task."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Complete the task details",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The form requires a title, status, priority, due date and assignee. Description and department were optional in the inspected form."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use the field labels and validation messages displayed in your account."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Enter the task details, responsible person and due date."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Write clear task instructions",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Describe a specific action and the expected result."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "For example:"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Title",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review access evidence"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Description",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the latest access review records for the agreed control. Identify missing approvals and record the follow-up work required."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Include the relevant control, document or risk identifier in the description where useful. Do not assume that mentioning an identifier creates a formal link to that record."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Create and check the task",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Review the title, instructions, status, priority, due date and assignee.",
+                                                          "Submit the completed form using its task-creation button.",
+                                                          "Read any confirmation or validation message.",
+                                                          "Locate the task on the board.",
+                                                          "Open it and confirm that the saved information is correct."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check the board before retrying if the creation result is unclear."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Follow up on the work",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use the task board to review progress and keep the task information current."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Agree with the assignee what evidence or outcome demonstrates completion. Marking a task complete should reflect work actually performed."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Task Board and My Tasks are separate areas. Do not assume that every manually assigned board task will appear in My Tasks."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Next steps",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the task’s progress with the assignee and follow up before the due date."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "TW-03 — Track open and overdue tasks",
+                                                          "AD-01 — Understand users, roles and permissions"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

@@ -1,0 +1,151 @@
+{
+    "id":  "error-fail-to-apply-action-request-changes",
+    "slug":  "error-fail-to-apply-action-request-changes",
+    "collectionId":  "troubleshooting-and-known-issues",
+    "type":  "troubleshooting",
+    "title":  "Error: “Fail to apply action ‘Request Changes’”",
+    "summary":  "The message “Fail to apply action ‘Request Changes’” appears when attempting to request changes to a submitted item.",
+    "keywords":  [
+
+                 ],
+    "status":  "draft",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The message “Fail to apply action ‘Request Changes’” appears when attempting to request changes to a submitted item."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Exact message, affected workflow, record types, and conditions under which the error occurs.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The message alone does not establish the cause or confirm whether any part of the action was saved."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Check the result before retrying",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Note the affected record or submission identifier.",
+                                                          "Record the error message and occurrence time.",
+                                                          "Reopen the item through the normal navigation.",
+                                                          "Check its current workflow status.",
+                                                          "Review any available decision history or comments to establish whether the request was recorded.",
+                                                          "If the result remains unclear, contact [VERIFY: approved support channel]."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Available history fields and the expected status after a successful request.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT KI-02-A: Confirmed error message using a demonstration record.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Recommended checks",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Confirm that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "You are viewing the intended submission.",
+                                                          "Your account is authorised to request changes.",
+                                                          "The item is still in a state that permits the action.",
+                                                          "Required feedback fields have been completed."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "These checks help investigate the issue; they are not confirmed explanations for this defect."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Workaround",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[INSERT ONLY A VERIFIED WORKAROUND, INCLUDING ANY REQUIRED CONDITIONS.]"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Do not select a different approval outcome simply to bypass the error. If feedback is communicated separately, confirm how the formal workflow decision should be recorded."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Information to include when reporting",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Record and submission identifiers.",
+                                                          "The steps leading to the error.",
+                                                          "The status before and after the attempt.",
+                                                          "Whether feedback was entered or saved.",
+                                                          "User role, excluding credentials.",
+                                                          "Time, timezone, and a sanitised screenshot."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Resolution status",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Current defect status, affected releases, approved workaround, and fix availability.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Expected result after resolution",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "An authorised request for changes is recorded against the correct submission, with the expected status and feedback."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Exact successful behaviour and any notification generated.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "FW-11 — Submit, approve or request changes to a control",
+                                                          "KI-01 — Approval card shows the wrong description"
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Which approval workflows these references apply to.]"
+                                        }
+                                    ]
+                     }
+                 ]
+}

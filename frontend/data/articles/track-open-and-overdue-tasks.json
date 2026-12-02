@@ -1,0 +1,212 @@
+{
+    "id":  "track-open-and-overdue-tasks",
+    "slug":  "track-open-and-overdue-tasks",
+    "collectionId":  "tasks-and-workflows",
+    "type":  "instructional",
+    "title":  "Track open and overdue tasks",
+    "summary":  "Use Task Board to review outstanding work, check responsibility and identify deadlines requiring follow-up.",
+    "keywords":  [
+
+                 ],
+    "status":  "draft",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use Task Board to review outstanding work, check responsibility and identify deadlines requiring follow-up."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Open a task to review its description, status, priority, due date and comments before deciding what action is needed."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure you:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Can access the relevant task board.",
+                                                          "Know which work you are reviewing.",
+                                                          "Understand how your organisation uses the board’s statuses."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Boards can have different status columns. In this article, “open tasks” means unfinished work; it does not refer to a confirmed status named Open."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Open the relevant board",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Select Task Board from the main navigation.",
+                                                          "Find the relevant board.",
+                                                          "Select the board card.",
+                                                          "Select Open Board."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Check the board name and description to confirm that you are reviewing the intended work."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Review outstanding tasks",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Review the board’s status columns and task counts.",
+                                                          "Look through the columns representing unfinished work.",
+                                                          "Use Search tasks by title, description, or ID to find a particular task.",
+                                                          "Select a task card to open its details."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The board shown in the example has To Do, In Progress and Completed columns. Your board may use different names."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review the board’s status columns and the due dates shown on task cards."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Identify deadlines requiring attention",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Task cards display due-date information. In the supplied example, an unfinished task with a past due date has a red date indicator."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "To investigate a potentially overdue task:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Check its displayed due date.",
+                                                          "Open the task.",
+                                                          "Review its current Status and Due Date.",
+                                                          "Check the description and available comments for progress or context.",
+                                                          "Agree the next action with the assignee."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A red date is a prompt to investigate. Review the task’s actual position before deciding whether it needs escalation."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Review the task details",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The task details panel can show:"
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Some source-generated tasks also provide a link to the originating activity. For example, an objective-related task can display Open milestone review."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use that link when you need to review the underlying activity."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Open a task to review its responsibility, deadline and available follow-up information."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Follow up on outstanding work",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "For each task requiring attention:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Confirm that its instructions and assignee are correct.",
+                                                          "Ask the responsible person about progress and blockers.",
+                                                          "Agree the action required and an appropriate completion date.",
+                                                          "Where available and permitted, use Add Comment to record relevant follow-up information.",
+                                                          "Arrange authorised updates to the task when necessary."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Do not change a due date solely to remove an overdue indicator. A revised deadline should reflect an agreed change."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "If escalation is needed, follow your organisation’s agreed process. An overdue task should not be assumed to trigger an automatic escalation."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Review completed work",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Review tasks in the board’s completion column when checking whether work has finished."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Open the task and confirm that the recorded outcome matches the work requested. Where the task originated from another activity, review that activity as well."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "A task marked complete does not automatically establish that a related control, risk treatment or compliance requirement has been satisfied."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Next steps",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Agree follow-up actions with the responsible people and review progress regularly."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "TW-01 — Create and assign a compliance task",
+                                                          "TW-02 — Set up an approval or escalation rule"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}
