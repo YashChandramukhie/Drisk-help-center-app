@@ -1,273 +1,303 @@
 {
-    "id":  "view-and-select-compliance-framework",
-    "slug":  "view-and-select-compliance-framework",
-    "collectionId":  "frameworks-scoping-and-controls",
-    "type":  "instructional",
-    "title":  "View and Select a Compliance Framework",
-    "summary":  "Use Frameworks to find and open the frameworks available in your organisationâ€™s DRisk workspace.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-                              "understand-framework-requirements",
-                              "welcome-to-drisk"
-                          ],
-    "contentOwner":  "To be assigned",
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Use Frameworks to find and open the frameworks available in your organisationâ€™s DRisk workspace."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Use Framework Catalog to browse catalogue entries and review their availability. The Add Framework action opens a separate form for creating a framework record."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Before beginning work, confirm that the framework and version match your organisationâ€™s agreed compliance requirements."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Before you start",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Make sure that:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "You can access Compliance Management.",
-                                                          "You know which framework and version your organisation intends to use.",
-                                                          "You have permission to perform the required action."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Consult the responsible compliance owner if the framework selection is uncertain."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "1. Find an existing framework",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open Compliance Management.",
-                                                          "Select Frameworks.",
-                                                          "Review the framework cards.",
-                                                          "Use Search by Framework Name to locate the required framework.",
-                                                          "Check its name and version."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Framework cards can display the description, publisher, status, score, and numbers of requirements and controls."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "An Active status or displayed score does not, by itself, demonstrate compliance or certification."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Find the framework and version relevant to your work."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "2. Open and review the framework",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Select the required framework.",
-                                                          "Confirm the name and version in the page heading.",
-                                                          "Review its requirements, sections or controls.",
-                                                          "Use the available search and expansion controls to locate relevant content."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The structure differs between frameworks. Some contain predefined controls; others provide sections under which your organisation adds controls."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "In the demonstrated controls view, the search field supports searches by code, name, description, category or frequency. The page also displays Evaluate SOA, View SOA and ISMS Scope actions."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Follow the relevant articles before updating applicability, evaluating controls or defining scope."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check the frameworkâ€™s content before beginning work"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "3. Browse the framework catalogue",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If you need to review catalogue entries:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open Compliance Management â†’ Framework Catalog.",
-                                                          "Select All families, or choose a relevant family filter.",
-                                                          "Search by framework name, version, publisher or description.",
-                                                          "Review the matching cards and the access information displayed."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The supplied catalogue includes these family filters:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Security.",
-                                                          "Privacy.",
-                                                          "Financial.",
-                                                          "Operational.",
-                                                          "AI.",
-                                                          "Healthcare.",
-                                                          "Government."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Availability depends on the access provided to your organisation. If the required framework is unavailable, contact your DRisk administrator about obtaining access."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Follow FW-12 â€” Add another framework to your account for the verified framework-access process."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Browse catalogue entries and review their availability."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "4. Create a framework record where required",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If your organisation needs to create its own framework record:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open Compliance Management â†’ Frameworks.",
-                                                          "Select Add Framework.",
-                                                          "Complete the New Framework form.",
-                                                          "Review the details.",
-                                                          "Select Add.",
-                                                          "Locate the resulting framework and check its contents."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Select Cancel to close the form without adding the record."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Creating a framework record is separate from obtaining access to a catalogue framework. Check the resulting frameworkâ€™s requirements and controls before beginning further work."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Common problems",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The framework is not displayed",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Clear the search and check the spelling. In Framework Catalog, select All families to remove a family restriction. Contact your DRisk administrator if the framework remains unavailable."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The required version is unavailable",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Ask the compliance owner or administrator how to proceed before substituting another version."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The Add button is unavailable",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Complete the required Name and Status fields. Check character limits and any validation messages."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The framework is already listed",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review the existing record and version before adding another. Ask the compliance owner whether a separate record is necessary."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "A new framework has no controls",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review the frameworkâ€™s structure and any guidance displayed. Some frameworks require your organisation to add controls under the relevant sections."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Next steps",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After opening the intended framework:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Review its requirements and controls.",
-                                                          "Confirm the relevant scope.",
-                                                          "Review applicability and implementation information.",
-                                                          "Identify supporting evidence and the people responsible for the work."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "FW-02 â€” Define your compliance scope",
-                                                          "FW-05 â€” Understand framework requirements",
-                                                          "FW-08 â€” Create a customer-defined control",
-                                                          "FW-12 â€” Add another framework to your account",
-                                                          "FW-13 â€” Supported frameworks and versions"
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "view-and-select-compliance-framework",
+  "slug": "view-and-select-compliance-framework",
+  "collectionId": "frameworks-scoping-and-controls",
+  "type": "instructional",
+  "title": "View and Select a Compliance Framework",
+  "summary": "Use Frameworks to find and open frameworks available in your organisation’s DRisk workspace.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "define-your-compliance-scope",
+    "understand-framework-requirements",
+    "create-customer-defined-control",
+    "add-another-framework-to-your-account",
+    "supported-frameworks-and-versions"
+  ],
+  "contentOwner": "To be assigned",
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use Frameworks to find and open frameworks available in your organisation’s DRisk workspace."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use Framework Catalog to browse catalogue entries and review their availability. The Add Framework action opens a separate form for creating a framework record."
+        },
+        {
+          "type": "paragraph",
+          "text": "Before beginning work, confirm that the framework and version match your organisation’s agreed compliance requirements."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Can access Compliance Management.",
+            "Know which framework and version your organisation intends to use.",
+            "Have permission to perform the required action."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Consult the responsible compliance owner if the selection is uncertain."
+        },
+        {
+          "type": "heading",
+          "text": "1. Find an existing framework"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open Compliance Management → Frameworks.",
+            "Review the framework cards.",
+            "Use Search by Framework Name to locate the required framework.",
+            "Check its name and version."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Framework cards can display a description, publisher, status, score, and numbers of requirements and controls."
+        },
+        {
+          "type": "paragraph",
+          "text": "An Active status or displayed score does not, by itself, demonstrate compliance or certification."
+        },
+        {
+          "type": "caption",
+          "text": "Locate the framework and check its displayed version before opening it"
+        },
+        {
+          "type": "heading",
+          "text": "2. Open and review the framework"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Select the required framework.",
+            "Confirm its name and version in the page heading.",
+            "Review the requirements, sections or controls.",
+            "Use the available search and expansion controls to locate relevant content."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Framework structures differ. Some contain predefined controls; others provide sections under which your organisation adds controls."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the demonstrated controls view, the search field supports searches by code, name, description, category or frequency. The page also displays Evaluate SOA, View SOA and ISMS Scope."
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow the relevant guidance before changing applicability, evaluating controls or defining scope."
+        },
+        {
+          "type": "caption",
+          "text": "Review the framework’s content and available actions before making changes"
+        },
+        {
+          "type": "heading",
+          "text": "3. Browse the framework catalogue"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open Compliance Management → Framework Catalog.",
+            "Select All families, or choose a relevant family filter.",
+            "Search by framework name, version, publisher or description.",
+            "Review matching entries and their displayed availability information."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The supplied catalogue screenshot shows these family filters:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Security",
+            "Privacy",
+            "Financial",
+            "Operational",
+            "AI",
+            "Healthcare",
+            "Government"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Availability depends on the access provided to your organisation. If a required framework is unavailable, contact your DRisk administrator about the applicable access process."
+        },
+        {
+          "type": "paragraph",
+          "text": "Browsing an entry does not, by itself, confirm that it has been added to your organisation’s workspace."
+        },
+        {
+          "type": "caption",
+          "text": "Browse catalogue entries using the family filters and search field"
+        },
+        {
+          "type": "heading",
+          "text": "4. Create a framework record where required"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use this route only when your organisation intends to create a framework record."
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open Compliance Management → Frameworks.",
+            "Select Add Framework.",
+            "Complete the New Framework form."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "Requirement",
+            "Displayed limit"
+          ],
+          "rows": [
+            [
+              "Name",
+              "Required",
+              "200 characters"
+            ],
+            [
+              "Version",
+              "Optional",
+              "50 characters"
+            ],
+            [
+              "Description",
+              "Optional",
+              "1,000 characters"
+            ],
+            [
+              "Status",
+              "Required",
+              "Select an available option"
+            ]
+          ]
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the details.",
+            "Select Add.",
+            "Locate the resulting framework and check its contents."
+          ],
+          "start": 4
+        },
+        {
+          "type": "paragraph",
+          "text": "Select Cancel to close the form without adding the record."
+        },
+        {
+          "type": "paragraph",
+          "text": "Creating a framework record is separate from obtaining access to a catalogue framework. Do not assume that entering a framework name automatically populates its requirements or controls."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "You have opened the intended framework and checked its version and content."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you created a framework record, it appears in the workspace and its contents have been checked before further configuration."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "The framework is not displayed",
+              "Clear the search and check the spelling. In Framework Catalog, select All families. Contact your administrator if it remains unavailable."
+            ],
+            [
+              "The required version is unavailable",
+              "Ask the compliance owner or administrator how to proceed before substituting another version."
+            ],
+            [
+              "Add is unavailable",
+              "Complete Name and Status, and check validation messages and character limits."
+            ],
+            [
+              "The framework is already listed",
+              "Review the existing record and version before creating another."
+            ],
+            [
+              "A framework has no controls",
+              "Review its structure and any guidance displayed. Some frameworks require your organisation to add controls under the relevant sections."
+            ],
+            [
+              "A displayed framework detail appears incorrect",
+              "Ask the compliance owner or administrator to verify the entry before relying on it."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the framework’s requirements, agree the compliance scope and identify the controls, supporting evidence and responsibilities relevant to your work."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "FW-02 — Define your compliance scope",
+              "articleId": "define-your-compliance-scope"
+            },
+            {
+              "text": "FW-05 — Understand framework requirements",
+              "articleId": "understand-framework-requirements"
+            },
+            {
+              "text": "FW-08 — Create a customer-defined control",
+              "articleId": "create-customer-defined-control"
+            },
+            {
+              "text": "FW-12 — Add another framework to your account",
+              "articleId": "add-another-framework-to-your-account"
+            },
+            {
+              "text": "FW-13 — Supported frameworks and versions",
+              "articleId": "supported-frameworks-and-versions"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

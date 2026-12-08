@@ -1,157 +1,482 @@
 {
-    "id":  "understand-vendor-risk-scores",
-    "slug":  "understand-vendor-risk-scores",
-    "collectionId":  "third-party-risk-management",
-    "type":  "concept",
-    "title":  "Understand vendor risk scores",
-    "summary":  "Vendor risk scores help organise assessment results and support decisions about review and follow-up.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-
-                          ],
-    "contentOwner":  null,
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Vendor risk scores help organise assessment results and support decisions about review and follow-up."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Interpret each score using its defined calculation method. A questionnaire score, a vendor criticality rating, and a residual-risk assessment may describe different things."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[VERIFY BEFORE PUBLICATION: Which scores DRisk provides and how each is calculated.]"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Identify what the score represents",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Which assessment or information produced the result.",
-                                                          "Whether it represents an individual assessment or the overall vendor.",
-                                                          "Whether a higher value means greater risk or a more favourable result.",
-                                                          "Whether the result is complete, provisional, or manually adjusted.",
-                                                          "When the assessment was performed."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[VERIFY: Actual score names, direction, units, and displayed metadata.]"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "How DRisk calculates the score",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[INSERT VERIFIED METHOD: Document inputs, weights, calculation rules, rating thresholds, and rounding.]"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Confirm how the method handles:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Unanswered questions.",
-                                                          "Responses marked not applicable.",
-                                                          "Questions requiring manual review.",
-                                                          "Missing supporting evidence.",
-                                                          "Multiple assessments.",
-                                                          "Changes to responses or scoring configuration."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Do not assume an unanswered question has a neutral or zero-risk value."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[SCREENSHOT TP-04-A: Demonstration score and its confirmed explanation.]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Understand the rating",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[INSERT VERIFIED TABLE: Include each rating, its range, meaning, and colour.]"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Document whether thresholds are fixed or configurable and whether users can override a calculated result."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Scores from different questionnaires may not be directly comparable unless their methods support that comparison."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Use the result",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review the score alongside the serviceâ€™s importance, supporting information, unresolved findings, and organisational acceptance criteria."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A favourable score does not guarantee that a vendor is secure or suitable. A completed assessment also does not automatically authorise the relationship."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[VERIFY: Whether DRisk links scores to approval decisions or follow-up requirements.]"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Common questions",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Why did the score change?Check response changes, reassessment, manual decisions, and the verified recalculation rules."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Why is no score displayed?Check assessment completeness, required review steps, and whether that assessment supports scoring."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Can the score be compared with another vendor?Check that both results use comparable criteria, scope, and assessment methods."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "TP-03 â€” Send a vendor assessment questionnaire",
-                                                          "TP-05 â€” Schedule periodic vendor reviews",
-                                                          "TP-06 â€” Link vendor findings to a Jira or ServiceNow ticket"
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "understand-vendor-risk-scores",
+  "slug": "understand-vendor-risk-scores",
+  "collectionId": "third-party-risk-management",
+  "type": "concept",
+  "title": "Understand vendor risk scores",
+  "summary": "DRisk combines information about a vendor’s inherent exposure, assessment gaps and remediation status into a Vendor Risk Score (VRS).",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "tprm-overview",
+    "send-a-vendor-assessment-questionnaire",
+    "schedule-periodic-vendor-reviews",
+    "link-vendor-findings-to-a-jira-or-servicenow-ticket"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "DRisk combines information about a vendor’s inherent exposure, assessment gaps and remediation status into a Vendor Risk Score (VRS)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the score alongside the vendor’s assessment responses, evidence, outstanding actions and business importance. A score supports review and prioritisation; it does not itself approve or reject a vendor."
+        },
+        {
+          "type": "heading",
+          "text": "Where to find vendor scores"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open TPRM → Vendor Registry.",
+            "Review the VRS and VRS Band columns.",
+            "Select a Vendor ID to open its details.",
+            "On Overview, review the component scores.",
+            "Scroll to VRS Calculation Breakdown to see their displayed contribution to the total."
+          ]
+        },
+        {
+          "type": "caption",
+          "text": "Review the components contributing to the vendor’s overall risk score"
+        },
+        {
+          "type": "heading",
+          "text": "Understand the score components"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Component",
+            "What it represents"
+          ],
+          "rows": [
+            [
+              "Inherent Risk Score (IRS)",
+              "Exposure associated with data access, system criticality, integration access and sub-processors."
+            ],
+            [
+              "Assessment Gap Score (AGS)",
+              "Gaps calculated from the questionnaire and evidence components."
+            ],
+            [
+              "Remediation Status Factor (RSF)",
+              "A factor based on remediation task statuses, including overdue settings."
+            ],
+            [
+              "Vendor Risk Score (VRS)",
+              "The weighted combination of IRS, AGS and RSF."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The vendor’s inherent risk Tier, overall VRS Band and workflow Status are separate indicators."
+        },
+        {
+          "type": "heading",
+          "text": "Inherent Risk Score",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "The Inherent Risk Score settings show four weighted inputs:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Data Access Level (DAL)",
+            "System Criticality (SC)",
+            "Integration Access Level (IAL)",
+            "Sub-processor Exposure (SPE)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The displayed calculation is:"
+        },
+        {
+          "type": "paragraph",
+          "text": "IRS = (DAL × its weight) + (SC × its weight) + (IAL × its weight) + (SPE × its weight)"
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, the supplied test configuration shows:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Input",
+            "Example configured weight"
+          ],
+          "rows": [
+            [
+              "Data Access Level",
+              "10%"
+            ],
+            [
+              "System Criticality",
+              "35%"
+            ],
+            [
+              "Integration Access Level",
+              "40%"
+            ],
+            [
+              "Sub-processor Exposure",
+              "15%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The settings also provide sub-processor exposure scores for count bands: None (0), 1 to 2, 3 to 5, and 6+."
+        },
+        {
+          "type": "paragraph",
+          "text": "These weights apply to the component scores, not directly to a raw sub-processor count or a field’s text label."
+        },
+        {
+          "type": "heading",
+          "text": "Assessment Gap Score",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "AGS combines the questionnaire score and evidence score, then subtracts the weighted result from 100:"
+        },
+        {
+          "type": "paragraph",
+          "text": "AGS = 100 − [(questionnaire score × questionnaire weight) + (evidence score × evidence weight)]"
+        },
+        {
+          "type": "paragraph",
+          "text": "A lower AGS represents fewer gaps according to this calculation."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the supplied test configuration:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Component",
+            "Example configured weight"
+          ],
+          "rows": [
+            [
+              "Questionnaire",
+              "60%"
+            ],
+            [
+              "Evidence",
+              "40%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For a questionnaire score of 100% and an evidence score of 50%:"
+        },
+        {
+          "type": "paragraph",
+          "text": "AGS = 100 − [(100 × 0.60) + (50 × 0.40)] = 20"
+        },
+        {
+          "type": "paragraph",
+          "text": "This explains why a completed questionnaire can still have a non-zero gap score. Review the evidence component as well as questionnaire progress."
+        },
+        {
+          "type": "caption",
+          "text": "Questionnaire and evidence scores contribute separately to the Assessment Gap Score"
+        },
+        {
+          "type": "heading",
+          "text": "Remediation Status Factor",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "The Remediation Status Factor settings define scores associated with task statuses and overdue conditions."
+        },
+        {
+          "type": "paragraph",
+          "text": "The supplied test configuration displays:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Setting",
+            "Example configured value"
+          ],
+          "rows": [
+            [
+              "Closed Score",
+              "0"
+            ],
+            [
+              "In Progress Score",
+              "40"
+            ],
+            [
+              "Open Score",
+              "75"
+            ],
+            [
+              "Overdue Base Score",
+              "85"
+            ],
+            [
+              "Overdue Days Threshold",
+              "30"
+            ],
+            [
+              "Overdue Per-Day Increment",
+              "0.5"
+            ],
+            [
+              "Overdue Max Score",
+              "100"
+            ],
+            [
+              "Default When No Tasks",
+              "0"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Review outstanding and overdue remediation tasks when interpreting RSF."
+        },
+        {
+          "type": "paragraph",
+          "text": "The configured Default When No Tasks is a calculation input. A vendor with no recorded tasks should not automatically be treated as having no unresolved risks."
+        },
+        {
+          "type": "heading",
+          "text": "Vendor Risk Score",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "VRS combines the three components:"
+        },
+        {
+          "type": "paragraph",
+          "text": "VRS = (IRS × IRS weight) + (AGS × AGS weight) + (RSF × RSF weight)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The supplied test configuration uses:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Component",
+            "Example configured weight"
+          ],
+          "rows": [
+            [
+              "IRS",
+              "40%"
+            ],
+            [
+              "AGS",
+              "40%"
+            ],
+            [
+              "RSF",
+              "20%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For the demonstration vendor:"
+        },
+        {
+          "type": "paragraph",
+          "text": "VRS = (86 × 0.40) + (20 × 0.40) + (82 × 0.20) = 58.8"
+        },
+        {
+          "type": "paragraph",
+          "text": "The vendor overview displays this result as 59 — High."
+        },
+        {
+          "type": "paragraph",
+          "text": "The example demonstrates the displayed result; it does not establish the rounding rule for every calculation."
+        },
+        {
+          "type": "heading",
+          "text": "Understand VRS bands"
+        },
+        {
+          "type": "paragraph",
+          "text": "Open TPRM → Scoring Settings → Vendor Risk Score to inspect the configured weights and band thresholds, if you have access."
+        },
+        {
+          "type": "paragraph",
+          "text": "The available band labels are:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The supplied test environment displays these threshold values:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Band",
+            "Configured minimum",
+            "Configured maximum"
+          ],
+          "rows": [
+            [
+              "Low",
+              "0",
+              "1"
+            ],
+            [
+              "Medium",
+              "1",
+              "2"
+            ],
+            [
+              "High",
+              "2",
+              "75"
+            ],
+            [
+              "Critical",
+              "75",
+              "100"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These are example settings, not recommended thresholds or fixed DRisk defaults. Adjacent bands share boundary values. Use the classification displayed by DRisk rather than independently assigning a boundary score to a band."
+        },
+        {
+          "type": "caption",
+          "text": "Inspect the configured component weights and Vendor Risk Score band thresholds"
+        },
+        {
+          "type": "heading",
+          "text": "Check the applicable configuration"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Scoring Settings page includes tabs for the individual components and vendor review frequency."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each weight group must total 1.0, equivalent to 100%, before settings can be saved."
+        },
+        {
+          "type": "paragraph",
+          "text": "When comparing vendor scores, check that the results use comparable assessment criteria and scoring settings. Do not assume that values from an earlier assessment use the same configuration as the current settings."
+        },
+        {
+          "type": "heading",
+          "text": "Use scores alongside the underlying records"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before making a decision:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Review the vendor’s service, access and business importance.",
+            "Check the assessment date, responses and supporting information.",
+            "Investigate findings and outstanding remediation tasks.",
+            "Check the configured weights and thresholds.",
+            "Follow the organisation’s authorised risk acceptance and vendor approval process."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A favourable score does not guarantee that a vendor is secure or suitable."
+        },
+        {
+          "type": "heading",
+          "text": "Common questions"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Why is AGS above zero when the questionnaire is complete?",
+              "Review the questionnaire score and evidence score separately. Completion alone does not establish a zero gap score."
+            ],
+            [
+              "Why is the vendor’s Tier different from its VRS Band?",
+              "Tier describes inherent risk classification; VRS combines inherent risk, assessment gaps and remediation status."
+            ],
+            [
+              "Why does a relatively small VRS display as High?",
+              "Check the configured band thresholds. The supplied test configuration has a broad High band."
+            ],
+            [
+              "Why did a score change?",
+              "Compare vendor inputs, assessment information, remediation tasks and configuration changes. Confirm when the affected score was recalculated."
+            ],
+            [
+              "Can I compare two vendors directly?",
+              "First check that their scope, assessment criteria and scoring basis are comparable."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "TP-01 — TPRM overview",
+              "articleId": "tprm-overview"
+            },
+            {
+              "text": "TP-03 — Send a vendor assessment questionnaire",
+              "articleId": "send-a-vendor-assessment-questionnaire"
+            },
+            {
+              "text": "TP-05 — Schedule periodic vendor reviews",
+              "articleId": "schedule-periodic-vendor-reviews"
+            },
+            {
+              "text": "TP-06 — Link vendor findings to a Jira or ServiceNow ticket",
+              "articleId": "link-vendor-findings-to-a-jira-or-servicenow-ticket"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "[VERIFY BEFORE PUBLICATION: Which scores DRisk provides and how each is calculated.]",
+    "[VERIFY: Actual score names, direction, units, and displayed metadata.]",
+    "[VERIFY: Whether DRisk links scores to approval decisions or follow-up requirements.]"
+  ]
 }

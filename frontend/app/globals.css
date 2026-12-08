@@ -174,11 +174,40 @@
     margin-top: 2rem;
   }
 
+  .article-content .article-image-link {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+  }
+
   .article-content figure img {
+    display: block;
     height: auto;
-    width: 100%;
+    width: auto;
+    max-width: 100%;
     border-radius: 0.75rem;
     border: 1px solid var(--color-N-200);
+  }
+
+  .article-content table {
+    width: 100%;
+    margin-top: 1.5rem;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+  }
+
+  .article-content th,
+  .article-content td {
+    border: 1px solid var(--color-N-200);
+    padding: 0.75rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .article-content th {
+    background: var(--color-N-100);
+    color: var(--color-N-900);
+    font-weight: 600;
   }
 
   .article-content figcaption {

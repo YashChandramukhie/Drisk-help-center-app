@@ -21,96 +21,79 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "This checklist helps new users become familiar with DRisk during their first 30 days. It covers account setup, platform navigation, assigned responsibilities and the main compliance activities a user may need to complete."
+                                            "text":  "Your First 30 Days: Quick-Start Checklist"
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The actions relevant to you will depend on your role, permissions and the modules enabled for your organisation."
+                                            "text":  "Overview"
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The suggested timing is flexible. Complete only the activities relevant to your responsibilities and access, following your organisationâ€™s onboarding plan. This checklist does not require every user to configure or use every module."
+                                            "text":  "This checklist helps you become familiar with DRisk during your first 30 days. It covers account access, navigation, assigned responsibilities and your first activities."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The suggested timing is flexible. Follow your organisation’s onboarding plan and complete the activities relevant to your role, permissions and available modules."
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "Applies to",
+                                            "text":  "Before you begin",
                                             "level":  3
                                         },
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "New DRisk users",
-                                                          "Organisation administrators",
-                                                          "Compliance and GRC team members",
-                                                          "Control, risk, audit, task and document owners",
-                                                          "Reviewers and approvers"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Before you start",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Have your administratorâ€™s invitation or an existing DRisk account available.",
+                                                          "Have an existing DRisk account or the account-setup instructions provided by your organisation.",
                                                           "Know who to contact for access and onboarding assistance.",
                                                           "Agree your initial responsibilities with your manager or administrator."
                                                       ]
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "Days 1â€“3: Set up your access",
+                                            "text":  "1. Days 1–3: Set up your access",
                                             "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Complete the following actions:"
                                         },
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Complete registration using your administratorâ€™s invitation, if you have not already done so.",
+                                                          "Complete account registration if your organisation has invited you to register.",
                                                           "Sign in to DRisk.",
-                                                          "Review your profile information.",
-                                                          "Confirm that the correct organisation is displayed.",
-                                                          "Confirm your assigned access and responsibilities with your administrator. Check your department where applicable.",
-                                                          "Review the modules available to you.",
-                                                          "Contact your administrator if required modules are missing.",
-                                                          "Review your organisationâ€™s security and acceptable-use requirements.",
-                                                          "Check the Two-step verification information in your user menu and follow your organisationâ€™s account-security instructions."
+                                                          "Review your profile information and confirm that you are working in the correct organisation.",
+                                                          "Confirm your assigned responsibilities and access with your administrator, including your department where applicable.",
+                                                          "Review the modules available in the navigation menu.",
+                                                          "Contact your administrator if you cannot access a module required for your work.",
+                                                          "Follow your organisation’s account-security and acceptable-use instructions."
                                                       ]
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "Days 4â€“7: Learn the platform",
+                                            "text":  "2. Days 4–7: Learn the platform",
                                             "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Become familiar with the main areas of DRisk:"
                                         },
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Review the DRisk platform terminology article.",
-                                                          "Learn how to navigate the dashboard.",
-                                                          "Open My Tasks and review your assigned work.",
+                                                          "Read the platform terminology article to understand the terms used in DRisk.",
+                                                          "Familiarise yourself with the navigation menu and dashboard.",
+                                                          "Open My Tasks and check the Pending and Completed views.",
                                                           "Review the Task Board, if available to your role.",
-                                                          "Open each module relevant to your responsibilities.",
-                                                          "Learn how to locate records, use filters and review statuses.",
-                                                          "Identify your organisationâ€™s DRisk administrator or support contact."
+                                                          "Open the modules relevant to your responsibilities.",
+                                                          "Practise locating records and using the search and filter options available on each screen.",
+                                                          "Identify the administrator or support contact who can help with questions."
                                                       ]
                                         },
                                         {
+                                            "type":  "paragraph",
+                                            "text":  "An empty My Tasks view does not, by itself, indicate a problem. Confirm with your manager whether you should have work assigned to your account."
+                                        },
+                                        {
                                             "type":  "heading",
-                                            "text":  "Week 2: Review your responsibilities",
+                                            "text":  "3. Week 2: Review your responsibilities",
                                             "level":  3
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Complete the actions relevant to your role."
+                                            "text":  "Use the following checklists for the areas relevant to your role."
                                         },
                                         {
                                             "type":  "heading",
@@ -120,11 +103,11 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Review the selected compliance frameworks.",
-                                                          "Review the agreed compliance scope and raise any questions with the responsible person.",
-                                                          "Review requirements and applicable controls.",
-                                                          "Check whether you have been assigned as a control owner.",
-                                                          "Review control target dates and approval responsibilities."
+                                                          "Review the frameworks your organisation is working with.",
+                                                          "Confirm the agreed compliance scope with the responsible person.",
+                                                          "Review relevant requirements and controls.",
+                                                          "Identify controls you are responsible for maintaining.",
+                                                          "Check recorded target dates and any review or approval responsibilities."
                                                       ]
                                         },
                                         {
@@ -135,10 +118,10 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Review controls requiring evidence.",
-                                                          "Identify the evidence you are responsible for providing.",
-                                                          "Learn how to upload evidence through Folderize.",
-                                                          "Confirm that evidence is linked to the correct control."
+                                                          "Identify the controls requiring evidence and the evidence you are responsible for providing.",
+                                                          "Learn the evidence-upload process in Folderize.",
+                                                          "Check that evidence is linked to the intended control.",
+                                                          "Follow your organisation’s instructions for handling sensitive information."
                                                       ]
                                         },
                                         {
@@ -149,10 +132,10 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Review the organisationâ€™s risk register.",
-                                                          "Check whether you own any risks or treatment actions.",
-                                                          "Review treatment-action deadlines and progress, where recorded.",
-                                                          "Confirm that relevant risks are linked to the appropriate assets."
+                                                          "Review the Risk Registry.",
+                                                          "Identify risks and treatment actions assigned to you.",
+                                                          "Review recorded deadlines, progress and supporting information.",
+                                                          "Raise questions about incomplete risk records with the responsible owner."
                                                       ]
                                         },
                                         {
@@ -163,10 +146,10 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Review upcoming or active audits.",
-                                                          "Check for assigned audit activities.",
-                                                          "Review outstanding findings or evidence requests.",
-                                                          "Confirm any approaching audit deadlines."
+                                                          "Review upcoming or active audits relevant to your work.",
+                                                          "Confirm your assigned audit responsibilities.",
+                                                          "Review outstanding findings and evidence requests.",
+                                                          "Check approaching deadlines with the audit owner."
                                                       ]
                                         },
                                         {
@@ -179,7 +162,7 @@
                                             "items":  [
                                                           "Review documents or policies assigned to you.",
                                                           "Check for pending reviews or approvals.",
-                                                          "Confirm document owners and review dates."
+                                                          "Confirm recorded ownership and review dates where applicable."
                                                       ]
                                         },
                                         {
@@ -191,8 +174,9 @@
                                             "type":  "bullet-list",
                                             "items":  [
                                                           "Review the vendors relevant to your responsibilities.",
-                                                          "Check assigned vendor assessments and outstanding findings.",
-                                                          "Confirm upcoming review dates and agreed follow-up work."
+                                                          "Check vendor assessment records and outstanding findings.",
+                                                          "Review remediation tasks and recorded review dates.",
+                                                          "Confirm the follow-up work you are expected to complete."
                                                       ]
                                         },
                                         {
@@ -203,76 +187,72 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "Review active users.",
-                                                          "Confirm user roles and departments.",
-                                                          "Follow the authorised account-deactivation process for users who should no longer have access.",
-                                                          "Review organisation settings.",
-                                                          "Confirm that required workflows and integrations are configured."
+                                                          "Review active users and their assigned access.",
+                                                          "Confirm roles and departments against organisational requirements.",
+                                                          "Follow the authorised process for removing access when it is no longer required.",
+                                                          "Review organisation settings relevant to onboarding.",
+                                                          "Confirm which workflows and integrations are required and whether their setup has been checked."
                                                       ]
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "Guidance for your first activitiesFollow the articles relevant to your assigned work:",
+                                            "text":  "4. Week 3: Complete your first activities",
                                             "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Choose activities relevant to your assigned work, such as:"
                                         },
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "EV-01 â€” Upload evidence in Folderize and link it to controls",
-                                                          "RM-02 â€” Create a risk and link it to an asset",
-                                                          "DP-03 â€” Send a policy for review and approval",
-                                                          "TP-02 â€” Add and onboard a vendor",
-                                                          "TW-03 â€” Track open and overdue tasks"
+                                                          "Completing or updating an assigned task.",
+                                                          "Reviewing or updating a control.",
+                                                          "Uploading evidence and linking it to the appropriate control.",
+                                                          "Reviewing a risk or treatment action.",
+                                                          "Participating in a document or policy review.",
+                                                          "Reviewing an audit activity or finding.",
+                                                          "Reviewing a vendor assessment or remediation task.",
+                                                          "Submitting an item for approval where required by the relevant workflow."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Record supporting information where appropriate and follow your organisation’s procedures when changing records."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "5. Week 4: Review your progress",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Discuss your progress with your manager or administrator."
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Review completed and outstanding work.",
+                                                          "Identify overdue actions and agree the next steps.",
+                                                          "Check that uploaded evidence is linked correctly.",
+                                                          "Review open risks, treatment actions and pending approvals relevant to your role.",
+                                                          "Confirm any changes needed to your access or responsibilities.",
+                                                          "Identify outstanding training needs.",
+                                                          "Record unresolved questions and agree who will follow them up."
                                                       ]
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "Week 3: Complete your first activities",
+                                            "text":  "Expected result",
                                             "level":  3
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Depending on your responsibilities:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Complete or update an assigned task.",
-                                                          "Review or update a control.",
-                                                          "Upload and link evidence.",
-                                                          "Review a risk or treatment action.",
-                                                          "Participate in a document or policy review.",
-                                                          "Review an audit activity or finding.",
-                                                          "Submit an item for approval, if required.",
-                                                          "Record comments or supporting information where appropriate."
-                                                      ]
+                                            "text":  "By the end of your first 30 days, you should understand how to navigate the areas of DRisk relevant to your role, find your assigned work and obtain help when needed."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Follow your organisationâ€™s approval procedures before changing important compliance records."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Week 4: Review progress",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Before completing your first 30 days:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Review completed and outstanding tasks.",
-                                                          "Check for overdue actions.",
-                                                          "Confirm that uploaded evidence is linked correctly.",
-                                                          "Review compliance readiness.",
-                                                          "Check open risks and treatment actions.",
-                                                          "Review pending approvals.",
-                                                          "Review your profile and confirm any access or department changes with your administrator.",
-                                                          "Identify any training or access still required.",
-                                                          "Discuss unresolved issues with your administrator or manager."
-                                                      ]
+                                            "text":  "Your organisation’s onboarding plan may continue beyond this period."
                                         },
                                         {
                                             "type":  "heading",
@@ -286,16 +266,16 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Your role may not provide access, or the module may not be enabled for your organisation. Contact your DRisk administrator."
+                                            "text":  "Access may depend on your permissions and the modules enabled for your organisation. Ask your administrator to check your access."
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "You have not received any tasks",
+                                            "text":  "My Tasks is empty",
                                             "level":  3
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Check the current task view and any active filters. Ask your manager whether work has been assigned to your account. A role or department assignment does not necessarily create tasks."
+                                            "text":  "Clear any search text and check both Pending and Completed. Confirm whether work has been assigned to your account. A role or department assignment does not necessarily create tasks."
                                         },
                                         {
                                             "type":  "heading",
@@ -304,7 +284,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Review the itemâ€™s description, related record, owner and due date. Contact the person who assigned it if further clarification is required."
+                                            "text":  "Open the item and review the information available, including its description, related record and due date where shown. Ask the person responsible for assigning the work for clarification."
                                         },
                                         {
                                             "type":  "heading",
@@ -313,7 +293,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Some organisational information may still be under configuration. Contact the relevant record owner or administrator before adding unverified information."
+                                            "text":  "Contact the relevant record owner or administrator before adding information you cannot verify."
                                         },
                                         {
                                             "type":  "heading",
@@ -322,7 +302,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Your role may not include the necessary permission, or the item may need to complete an earlier workflow stage."
+                                            "text":  "Check for required fields or validation messages. Ask the responsible owner or administrator to confirm your permissions and the item’s workflow stage."
                                         },
                                         {
                                             "type":  "heading",
@@ -331,37 +311,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Continue to:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Review My Tasks regularly.",
-                                                          "Complete assigned actions before their due dates.",
-                                                          "Maintain accurate controls, risks, evidence and documents.",
-                                                          "Respond to review and approval requests.",
-                                                          "Report access or platform issues promptly.",
-                                                          "Follow your organisationâ€™s compliance procedures.",
-                                                          "Review Help Centre articles when using an unfamiliar feature."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "GS-01 â€” Welcome to DRisk",
-                                                          "GS-02 â€” DRisk platform terminology",
-                                                          "GS-03 â€” Sign in and reset your password",
-                                                          "GS-04 â€” Navigate the DRisk dashboard",
-                                                          "GS-06 â€” Overview of DRisk modules",
-                                                          "AD-01 â€” Understand users, roles and permissions",
-                                                          "AU-01 â€” Review compliance readiness",
-                                                          "TW-03 â€” Track open and overdue tasks"
-                                                      ]
+                                            "text":  "Continue reviewing your assigned work, maintaining accurate records and responding to review requests. Report access or platform issues through your organisation’s support process and consult the Help Centre when using an unfamiliar feature."
                                         }
                                     ]
                      }

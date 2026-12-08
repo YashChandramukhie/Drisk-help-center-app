@@ -1,188 +1,294 @@
 {
-    "id":  "how-drisk-scores-risk",
-    "slug":  "how-drisk-scores-risk",
-    "collectionId":  "risk-management",
-    "type":  "concept",
-    "title":  "How DRisk scores risk",
-    "summary":  "DRisk displays risk assessment results and a Composite Risk Score (CRS) to help your organisation review and prioritise risks.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-
-                          ],
-    "contentOwner":  null,
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "DRisk displays risk assessment results and a Composite Risk Score (CRS) to help your organisation review and prioritise risks."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "These measures describe different aspects of a risk. A likelihood-and-impact matrix score should not be interpreted as a Composite Risk Score."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Use the results alongside the risk description, existing controls, treatment progress and your organisationâ€™s assessment criteria."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Understand the assessment inputs",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Risk assessment uses information about the possible consequences, likelihood and effectiveness of existing controls."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Use your organisationâ€™s configured criteria consistently. Check the descriptions associated with each level before selecting a value."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Gross risk rating",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The risk matrix preview calculates:"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Gross Risk Rating = Impact Score Ã— Likelihood Score",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "For example, in a three-level matrix, an impact score of 3 and a likelihood score of 2 produce a gross risk score of 6."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The rating and colour associated with that result depend on the configured score ranges."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "To review the assessment criteria, go to Risk Management â†’ Risk Assessment Procedure. The procedure includes steps for Impact, Likelihood and Rating."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Residual risk",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Residual risk represents the risk remaining after considering existing controls."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "DRiskâ€™s assessment includes Effectiveness of Current Controls, which contributes to its residual risk calculation. Review the controls and their actual operation before recording their effectiveness."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A planned treatment should not be treated as an implemented control. Selecting a treatment option or creating an action does not, by itself, demonstrate that the remaining risk has reduced."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Composite Risk Score",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The Composite Risk Score (CRS) combines three components:",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The displayed formula is:"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "CRS = (RRS Ã— W1) + (CGS Ã— W2) + (TSF Ã— W3)",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "W1, W2 and W3 are the configured weights for the components."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "To review the organisationâ€™s configuration:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Go to Risk Management â†’ CRS Settings.",
-                                                          "Open Overview to review the displayed formula and component explanations.",
-                                                          "Open Weights \u0026 bands to review component weights and CRS band thresholds.",
-                                                          "Open Treatment status scores to review treatment-option scores."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Use the values configured for your organisation. Example values shown in screenshots should not be treated as universal settings."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Understand ratings and CRS bands",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "DRisk can display both matrix ratings and CRS bands."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A risk can have a displayed score while an assessment or approval action remains outstanding."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If the CRS column displays a dash, do not interpret it as a score of zero."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Use scores when reviewing risks",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "When deciding which risks need attention, consider:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "The risk description and potential consequences.",
-                                                          "The assessment inputs and supporting information.",
-                                                          "Existing controls and their effectiveness.",
-                                                          "The displayed score and rating.",
-                                                          "Outstanding assessment or approval actions.",
-                                                          "Treatment progress.",
-                                                          "Your organisationâ€™s acceptance and escalation criteria."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A lower score does not mean that the risk has disappeared. Review whether the recorded information still reflects current circumstances."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "RM-03 â€” Add risks from the AI Risk Bank",
-                                                          "RM-04 â€” Choose a treatment and record residual risk",
-                                                          "RM-05 â€” Review the risk register and heatmap"
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "how-drisk-scores-risk",
+  "slug": "how-drisk-scores-risk",
+  "collectionId": "risk-management",
+  "type": "concept",
+  "title": "How DRisk scores risk",
+  "summary": "DRisk displays risk assessment results and a Composite Risk Score (CRS) to support risk review and prioritisation.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "choose-a-treatment-and-record-residual-risk",
+    "review-the-risk-register-and-heatmap"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "DRisk displays risk assessment results and a Composite Risk Score (CRS) to support risk review and prioritisation."
+        },
+        {
+          "type": "paragraph",
+          "text": "These measures describe different aspects of a risk. A likelihood-and-impact matrix score should not be interpreted as a CRS."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review scores alongside the risk description, existing controls, treatment progress and your organisation’s assessment criteria."
+        },
+        {
+          "type": "heading",
+          "text": "1. Understand the assessment inputs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Risk assessment considers the potential consequences, likelihood and effectiveness of current controls."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Input",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Impact",
+              "The consequences if the risk occurs."
+            ],
+            [
+              "Likelihood",
+              "How likely the risk is to occur under the assessment criteria."
+            ],
+            [
+              "Effectiveness of Current Controls",
+              "The effectiveness recorded for controls already addressing the risk."
+            ],
+            [
+              "Control Description",
+              "Information about the controls considered during assessment."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use your organisation’s configured criteria consistently. Read the descriptions associated with each level before selecting a value."
+        },
+        {
+          "type": "paragraph",
+          "text": "To review the criteria, go to Risk Management → Risk Assessment Procedure and review the Impact, Likelihood and Rating steps."
+        },
+        {
+          "type": "heading",
+          "text": "2. Understand the gross risk rating"
+        },
+        {
+          "type": "paragraph",
+          "text": "The risk matrix preview uses:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gross Risk Rating = Impact Score × Likelihood Score"
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, an impact score of 3 and likelihood score of 2 produce a gross risk score of 6."
+        },
+        {
+          "type": "paragraph",
+          "text": "The example illustrates the multiplication only. Interpret the resulting rating and colour using your organisation’s configured matrix ranges."
+        },
+        {
+          "type": "heading",
+          "text": "3. Understand residual risk"
+        },
+        {
+          "type": "paragraph",
+          "text": "Residual risk is the risk remaining after considering existing controls."
+        },
+        {
+          "type": "paragraph",
+          "text": "DRisk’s assessment includes Effectiveness of Current Controls. Review the controls and how they operate before recording their effectiveness."
+        },
+        {
+          "type": "paragraph",
+          "text": "A planned treatment is not an implemented control. Selecting a treatment option or creating an action does not, by itself, demonstrate that the remaining risk has reduced."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the assessment when controls or circumstances change."
+        },
+        {
+          "type": "heading",
+          "text": "4. Understand the Composite Risk Score"
+        },
+        {
+          "type": "paragraph",
+          "text": "The CRS Settings interface identifies three components:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Component",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "RRS — Residual Risk Score",
+              "The residual-risk component identified in the CRS interface."
+            ],
+            [
+              "CGS — Control Gap Score",
+              "The component associated with gaps in mapped controls and their compliance information."
+            ],
+            [
+              "TSF — Treatment Status Factor",
+              "The component associated with the configured treatment-option score or applicable default."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The formula displayed in the interface is:"
+        },
+        {
+          "type": "paragraph",
+          "text": "CRS = (RRS × W1) + (CGS × W2) + (TSF × W3)"
+        },
+        {
+          "type": "paragraph",
+          "text": "W1, W2 and W3 represent the configured component weights."
+        },
+        {
+          "type": "paragraph",
+          "text": "To review the configuration:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Risk Management → CRS Settings.",
+            "Open Overview to review the displayed formula and explanations.",
+            "Open Weights & bands to review weights and CRS band thresholds.",
+            "Open Treatment status scores to review the configured treatment-option scores."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use your organisation’s configuration. Values shown in examples or screenshots should not be treated as universal defaults."
+        },
+        {
+          "type": "heading",
+          "text": "5. Distinguish scores, bands and workflow statuses"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Result",
+            "How to interpret it"
+          ],
+          "rows": [
+            [
+              "Matrix score and rating",
+              "Use the impact, likelihood and rating criteria in Risk Assessment Procedure."
+            ],
+            [
+              "CRS and CRS Band",
+              "Use the configuration in CRS Settings."
+            ],
+            [
+              "Workflow status",
+              "Review the outstanding identification, assessment, treatment or approval action separately."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A displayed score does not establish that assessment or approval is complete."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the CRS column displays a dash, do not interpret it as zero."
+        },
+        {
+          "type": "heading",
+          "text": "6. Use scores when prioritising work"
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The risk description and potential consequences.",
+            "The assessment inputs and supporting information.",
+            "Existing controls and their effectiveness.",
+            "The displayed score and rating.",
+            "Outstanding workflow actions.",
+            "Treatment progress.",
+            "Your organisation’s acceptance and escalation criteria."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A lower score does not mean that a risk has disappeared. Check whether the underlying information remains accurate."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question or problem",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "The matrix rating differs from the CRS band",
+              "They are different measures. Review their respective criteria and configuration."
+            ],
+            [
+              "CRS displays a dash",
+              "Check the risk’s assessment information and workflow status. Do not substitute zero."
+            ],
+            [
+              "A score appears while approval is pending",
+              "Review the approval status separately from the score."
+            ],
+            [
+              "Selecting a treatment does not demonstrate reduced risk",
+              "Check whether the treatment has been implemented and the assessment updated appropriately."
+            ],
+            [
+              "A manual calculation differs from DRisk",
+              "Record the inputs, configured weights and displayed result. Ask the responsible administrator or support team to investigate the discrepancy."
+            ],
+            [
+              "A score or colour differs from an example",
+              "Compare your organisation’s configured criteria and thresholds."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review risks in the Risk Registry and investigate the underlying assessment and treatment information before deciding what action is required."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "RM-04 — Choose a treatment and record residual risk",
+              "articleId": "choose-a-treatment-and-record-residual-risk"
+            },
+            {
+              "text": "RM-05 — Review the risk register and heatmap",
+              "articleId": "review-the-risk-register-and-heatmap"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

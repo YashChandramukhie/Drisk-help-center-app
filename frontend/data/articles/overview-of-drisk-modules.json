@@ -10,7 +10,12 @@
                  ],
     "status":  "published",
     "relatedArticleIds":  [
-
+                              "welcome-to-drisk",
+                              "drisk-platform-terminology",
+                              "navigate-drisk-dashboard",
+                              "your-first-30-days",
+                              "understand-users-roles-permissions",
+                              "view-and-select-compliance-framework"
                           ],
     "contentOwner":  null,
     "lastReviewedDate":  null,
@@ -21,15 +26,6 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Learn how DRisk brings compliance, risk, audit, third-party management, documents, tasks and workflows together in one connected platform."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Overview",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
                                             "text":  "DRisk is an integrated governance, risk and compliance platform that helps organisations manage their compliance obligations, risks, audits, documents, third parties and assigned work within one system."
                                         },
                                         {
@@ -38,7 +34,7 @@
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Use My Tasks and Task Board to review assigned work. The following sections explain the purpose of each module. The modules and features available to you may depend on your organisationâ€™s configuration, subscription plan and assigned permissions."
+                                            "text":  "Use My Tasks and Task Board to review assigned work. The following sections explain the purpose of each module. The modules and features available to you may depend on your organisation’s configuration, subscription plan and assigned permissions."
                                         },
                                         {
                                             "type":  "heading",
@@ -124,6 +120,13 @@
                                                           "Review audit trails.",
                                                           "Prepare information for internal or external auditors."
                                                       ]
+                                        },
+                                        {
+                                            "type":  "image",
+                                            "src":  "/images/getting-started/audit-dashboard.png",
+                                            "width":  1429,
+                                            "height":  804,
+                                            "alt":  "Audit Dashboard showing findings by severity and status and an audit status trend"
                                         },
                                         {
                                             "type":  "heading",
@@ -223,6 +226,13 @@
                                                       ]
                                         },
                                         {
+                                            "type":  "image",
+                                            "src":  "/images/getting-started/document-management.png",
+                                            "width":  1429,
+                                            "height":  804,
+                                            "alt":  "Document Management showing policy, evidence and register spaces"
+                                        },
+                                        {
                                             "type":  "heading",
                                             "text":  "User Management",
                                             "level":  3
@@ -246,6 +256,13 @@
                                                           "Control access to DRisk modules and functions.",
                                                           "Review user, role and departmental responsibilities."
                                                       ]
+                                        },
+                                        {
+                                            "type":  "image",
+                                            "src":  "/images/getting-started/user-management-roles.png",
+                                            "width":  1429,
+                                            "height":  804,
+                                            "alt":  "User Management Roles page showing role names, descriptions and statuses"
                                         },
                                         {
                                             "type":  "heading",
@@ -297,12 +314,26 @@
                                             "text":  "The connections available to your organisation depend on its configuration and the capabilities enabled for each provider."
                                         },
                                         {
+                                            "type":  "image",
+                                            "src":  "/images/getting-started/integration-connections.png",
+                                            "width":  1429,
+                                            "height":  804,
+                                            "alt":  "Integration Connections showing demo connections, providers and sync statuses"
+                                        },
+                                        {
+                                            "type":  "image",
+                                            "src":  "/images/getting-started/integration-providers.png",
+                                            "width":  1429,
+                                            "height":  804,
+                                            "alt":  "Integration Providers showing provider names, categories and authentication types"
+                                        },
+                                        {
                                             "type":  "paragraph",
                                             "text":  "Reports and DashboardsReports and dashboards provide views of information recorded in DRisk. Use the available views to review progress and identify records requiring attention."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Next stepsChoose the module relevant to your responsibilities and follow its task-specific Help Centre articles. If you need an introduction to the platform, see GS-01 â€” Welcome to DRisk."
+                                            "text":  "Next stepsChoose the module relevant to your responsibilities and follow its task-specific Help Centre articles. If you need an introduction to the platform, see GS-01 — Welcome to DRisk."
                                         },
                                         {
                                             "type":  "heading",
@@ -312,12 +343,12 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "GS-01 â€” Welcome to DRisk",
-                                                          "GS-02 â€” DRisk platform terminology",
-                                                          "GS-04 â€” Navigate the DRisk dashboard",
-                                                          "GS-05 â€” Your first 30 days: quick-start checklist",
-                                                          "AD-01 â€” Understand users, roles and permissions",
-                                                          "FW-01 â€” View and select a compliance framework"
+                                                          "GS-01 — Welcome to DRisk",
+                                                          "GS-02 — DRisk platform terminology",
+                                                          "GS-04 — Navigate the DRisk dashboard",
+                                                          "GS-05 — Your first 30 days: quick-start checklist",
+                                                          "AD-01 — Understand users, roles and permissions",
+                                                          "FW-01 — View and select a compliance framework"
                                                       ]
                                         }
                                     ]

@@ -11,7 +11,11 @@
     "status":  "published",
     "relatedArticleIds":  [
                               "drisk-platform-terminology",
-                              "navigate-drisk-dashboard"
+                              "sign-in-and-reset-your-password",
+                              "navigate-drisk-dashboard",
+                              "your-first-30-days",
+                              "overview-of-drisk-modules",
+                              "understand-users-roles-permissions"
                           ],
     "contentOwner":  "To be assigned",
     "lastReviewedDate":  null,
@@ -22,70 +26,164 @@
                          "blocks":  [
                                         {
                                             "type":  "paragraph",
-                                            "text":  "DRisk is an integrated Governance, Risk and Compliance platform that helps organisations manage compliance activities, risks, audits, documents, tasks and related workflows from one location."
+                                            "text":  "DRisk is a governance, risk and compliance platform for organising compliance activities, risks, audits, vendor information, documents and assigned work."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "The platform connects information across its modules, allowing authorised users to monitor responsibilities, maintain compliance records and track organisational progress."
+                                            "text":  "Use the areas relevant to your responsibilities to review records, maintain supporting information and coordinate follow-up activities."
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Depending on your organisationâ€™s subscription and your assigned permissions, DRisk may provide access to:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Compliance Management",
-                                                          "Risk Management",
-                                                          "Audit Management",
-                                                          "Third-Party Risk Management",
-                                                          "Document Management",
-                                                          "My Tasks and Task Board",
-                                                          "User Management",
-                                                          "Workflow Setup",
-                                                          "Integration Hub",
-                                                          "Reports and dashboards"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The modules and information available to you depend on your organisationâ€™s configuration, subscription and your assigned permissions. For an explanation of each area, see GS-06 â€” Overview of DRisk modules."
+                                            "text":  "Your available modules, information and actions depend on your organisation’s configuration and your assigned access."
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "Getting access to DRisk",
+                                            "text":  "What you can find in DRisk",
                                             "level":  3
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Your organisationâ€™s DRisk administrator sends an invitation to register your account. Complete the registration instructions in that invitation before signing in. If you have not received an invitation or cannot complete registration, contact your administrator. For sign-in and password-recovery instructions, see GS-03 â€” Sign in and reset your password."
+                                            "text":  "The main navigation includes areas such as:"
+                                        },
+                                        {
+                                            "type":  "table",
+                                            "headers":  [
+                                                            "Area",
+                                                            "Purpose"
+                                                        ],
+                                            "rows":  [
+                                                         [
+                                                             "Compliance Management",
+                                                             "Work with frameworks, requirements, controls, scope and compliance information."
+                                                         ],
+                                                         [
+                                                             "Risk Management",
+                                                             "Identify, assess and treat risks, and review the risk registry."
+                                                         ],
+                                                         [
+                                                             "Audit Management",
+                                                             "Access your organisation’s audit-management activities."
+                                                         ],
+                                                         [
+                                                             "TPRM",
+                                                             "Review vendor records, assessments, findings and remediation tasks."
+                                                         ],
+                                                         [
+                                                             "Document Management",
+                                                             "Organise documents and policies and access their available review and versioning functions."
+                                                         ],
+                                                         [
+                                                             "My Tasks",
+                                                             "Find workflow tasks available to your account."
+                                                         ],
+                                                         [
+                                                             "Task Board",
+                                                             "View and organise tasks on boards."
+                                                         ],
+                                                         [
+                                                             "User Management",
+                                                             "Manage users and access where your permissions allow."
+                                                         ],
+                                                         [
+                                                             "Workflow Setup",
+                                                             "Access workflow templates and workflow history."
+                                                         ],
+                                                         [
+                                                             "Integration Hub",
+                                                             "Review integration providers and configured connections."
+                                                         ]
+                                                     ]
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Find your way around DRiskAfter signing in, familiarise yourself with the navigation and the areas available to your account. For guidance on the dashboard and navigation, see GS-04 â€” Navigate the DRisk dashboard."
+                                            "text":  "Reports and dashboards are available within relevant areas of the platform."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "For a fuller introduction, see GS-06 — Overview of DRisk modules."
                                         },
                                         {
                                             "type":  "heading",
-                                            "text":  "What to do next",
+                                            "text":  "Get access to DRisk",
                                             "level":  3
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "After signing in for the first time:"
+                                            "text":  "Use the sign-in address and account instructions provided by your organisation."
                                         },
                                         {
-                                            "type":  "bullet-list",
+                                            "type":  "paragraph",
+                                            "text":  "If you receive an invitation, follow its registration instructions. If you do not know how to access your account, contact your organisation’s DRisk administrator."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "For sign-in and password-recovery guidance, see GS-03 — Sign in and reset your password."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Find your way around",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "After signing in:"
+                                        },
+                                        {
+                                            "type":  "ordered-list",
                                             "items":  [
-                                                          "Review the modules available to you.",
-                                                          "Check My Tasks for assigned work.",
-                                                          "Review your profile and, where permitted, your organisation details.",
-                                                          "Familiarise yourself with the main navigation.",
-                                                          "Contact your administrator if your required modules or permissions are unavailable."
+                                                          "Review the navigation areas available to your account.",
+                                                          "Open the module relevant to your responsibilities.",
+                                                          "Check My Tasks for assigned workflow work.",
+                                                          "Review any task boards your team uses.",
+                                                          "Ask your administrator about access you need but cannot find."
                                                       ]
                                         },
                                         {
                                             "type":  "paragraph",
-                                            "text":  "Getting helpUse the Help Centre articles for guidance on specific activities. Contact your organisationâ€™s DRisk administrator for account access, permissions or missing modules. When reporting a problem, explain what you attempted and include the error message, if any. Do not share passwords, verification codes or reset links."
+                                            "text":  "An empty task list does not necessarily indicate an error. Confirm with your manager or administrator whether work has been assigned to you."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "See GS-04 — Navigate the DRisk dashboard for navigation guidance."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Plan your first activities",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Agree your initial responsibilities with your manager or administrator. Depending on your role, these may include reviewing controls, providing evidence, assessing risks, maintaining documents or following up on vendor information."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use GS-05 — Your first 30 days: quick-start checklist as a suggested onboarding guide. Complete the activities relevant to your role."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Get help",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use the Help Centre article for the activity you are trying to complete."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "For access problems or missing functions, contact your organisation’s DRisk administrator. When reporting a problem, include:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "The screen or module involved.",
+                                                          "What you attempted.",
+                                                          "The relevant record identifier, where available.",
+                                                          "The exact error message, if one appeared."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Do not share passwords, verification codes, reset links or integration credentials."
                                         },
                                         {
                                             "type":  "heading",
@@ -95,12 +193,12 @@
                                         {
                                             "type":  "bullet-list",
                                             "items":  [
-                                                          "GS-02 â€” DRisk platform terminology",
-                                                          "GS-03 â€” Sign in and reset your password",
-                                                          "GS-04 â€” Navigate the DRisk dashboard",
-                                                          "GS-05 â€” Your first 30 days: quick-start checklist",
-                                                          "GS-06 â€” Overview of DRisk modules",
-                                                          "AD-01 â€” Understand users, roles and permissions"
+                                                          "GS-02 — DRisk platform terminology",
+                                                          "GS-03 — Sign in and reset your password",
+                                                          "GS-04 — Navigate the DRisk dashboard",
+                                                          "GS-05 — Your first 30 days: quick-start checklist",
+                                                          "GS-06 — Overview of DRisk modules",
+                                                          "AD-01 — Understand users, roles and permissions"
                                                       ]
                                         }
                                     ]

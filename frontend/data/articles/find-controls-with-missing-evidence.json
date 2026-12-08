@@ -1,144 +1,226 @@
 {
-    "id":  "find-controls-with-missing-evidence",
-    "slug":  "find-controls-with-missing-evidence",
-    "collectionId":  "evidence",
-    "type":  "concept",
-    "title":  "Find controls with missing evidence",
-    "summary":  "Review a controlâ€™s document counts and readiness information to identify missing supporting documents.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-
-                          ],
-    "contentOwner":  null,
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review a controlâ€™s document counts and readiness information to identify missing supporting documents."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If your compliance dashboard includes the Controls Missing Evidence tile, you can also use it to identify controls that need attention."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Before you begin",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "You need access to the relevant framework and its controls."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "To upload missing evidence, you also need permission to edit the control and upload documents."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Check evidence within a framework",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Go to Compliance Management â†’ Frameworks.",
-                                                          "Open the framework you want to review.",
-                                                          "Find the control.",
-                                                          "Check the Ev / Pol column.",
-                                                          "Expand the control row.",
-                                                          "Review:",
-                                                          "Evidence Documents",
-                                                          "Policy Documents",
-                                                          "Docs Readiness"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The Ev / Pol column shows the evidence and policy document counts. For example, 0 / 0 indicates that neither evidence nor policy documents are attached."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If the control displays Missing evidence or policy, check both document categories to identify what needs attention."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Inspect the attached documents",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "To review a controlâ€™s document links:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open the controlâ€™s actions menu.",
-                                                          "Select Edit.",
-                                                          "Open Document Reference.",
-                                                          "Review Attached Evidence Documents and the attached policy documents.",
-                                                          "Select Cancel if you are only checking the information."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A document stored elsewhere in DRisk should not be assumed to support the control unless it appears in the controlâ€™s attached document list."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Check the dashboard tile",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "If Controls Missing Evidence is available on your dashboard:",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Go to Compliance Management â†’ Compliance Dashboard.",
-                                                          "Locate the Controls Missing Evidence tile.",
-                                                          "Review the framework, control code, control name and compliance status shown.",
-                                                          "Go to Frameworks and open the relevant framework.",
-                                                          "Find the control and review its attached documents."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Dashboard layouts can vary, so this tile may not appear on every dashboard."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Address missing or unsuitable evidence",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After uploading evidence and saving the control, reopen it to confirm that the document appears."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Document counts show that files are attached. They do not confirm that those files are complete, current or sufficient for an audit."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "EV-01 â€” Upload evidence in Folderize and link it to controls"
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "find-controls-with-missing-evidence",
+  "slug": "find-controls-with-missing-evidence",
+  "collectionId": "evidence",
+  "type": "concept",
+  "title": "Find controls with missing evidence",
+  "summary": "Review a control’s document counts and attached documents to identify missing evidence.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "upload-and-link-evidence"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Review a control’s document counts and attached documents to identify missing evidence."
+        },
+        {
+          "type": "paragraph",
+          "text": "If your compliance dashboard includes Controls Missing Evidence, you can also use that tile to identify controls requiring attention."
+        },
+        {
+          "type": "paragraph",
+          "text": "Document counts indicate whether files are attached. They do not establish whether those files are current, relevant or sufficient for an audit."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "You need:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Access to the relevant framework and its controls.",
+            "An understanding of the evidence required for the controls being reviewed."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To upload missing evidence, you also need permission to edit the control and upload documents."
+        },
+        {
+          "type": "heading",
+          "text": "1. Check evidence within a framework"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Open the framework you want to review.",
+            "Locate the control.",
+            "Check the Ev / Pol column.",
+            "Expand the control row.",
+            "Review Evidence Documents, Policy Documents and Docs Readiness."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Ev / Pol column shows evidence and policy document counts. For example, 0 / 0 indicates that neither evidence nor policy documents are attached."
+        },
+        {
+          "type": "paragraph",
+          "text": "If Missing evidence or policy appears, check both document categories to identify what is missing. The message alone does not identify which category requires attention."
+        },
+        {
+          "type": "heading",
+          "text": "2. Inspect the attached documents"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open the control’s actions menu.",
+            "Select Edit.",
+            "Open Document Reference.",
+            "Review Attached Evidence Documents and the attached policy documents.",
+            "Check whether the documents support the control and the period being assessed.",
+            "Select Cancel if you are only reviewing the information."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A document stored elsewhere in DRisk should not be assumed to support the control unless it appears among the control’s attached documents."
+        },
+        {
+          "type": "paragraph",
+          "text": "Policy documents and evidence documents are listed separately. Check the appropriate category rather than relying on the total number of documents."
+        },
+        {
+          "type": "heading",
+          "text": "3. Check the dashboard tile, if available"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Compliance Dashboard.",
+            "Locate Controls Missing Evidence, if it is included in your dashboard.",
+            "Review the framework and control information displayed.",
+            "Go to Frameworks and open the relevant framework.",
+            "Locate the control and inspect its attached documents using the steps above."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dashboard layouts can vary. If this tile is unavailable, review controls directly through Frameworks."
+        },
+        {
+          "type": "heading",
+          "text": "4. Address missing or unsuitable evidence"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Identify which supporting documents are missing or need updating.",
+            "Confirm the required evidence with the person responsible for the control.",
+            "Follow EV-01 — Upload evidence in Folderize and link it to controls to attach missing evidence.",
+            "Save the control.",
+            "Reopen or expand the control and confirm that the document appears."
+          ],
+          "itemLinks": [
+            {
+              "item": 2,
+              "links": [
+                {
+                  "start": 7,
+                  "end": 12,
+                  "href": "/articles/upload-and-link-evidence/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If an existing file needs updating, confirm the supported update method before removing it. Do not assume that uploading another file replaces the earlier attachment or creates a version-history entry."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "You have identified controls with missing supporting documents and checked the relevant evidence and policy lists."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where evidence has been added, the saved document appears among the control’s attachments. Its suitability must still be reviewed according to your organisation’s requirements."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Issue",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "No evidence documents are attached",
+              "Follow EV-01 to upload relevant evidence and save the control."
+            ],
+            [
+              "A document exists elsewhere in DRisk",
+              "Check whether it is attached to the intended control before treating it as supporting evidence."
+            ],
+            [
+              "Evidence is attached, but missing documents are still indicated",
+              "Check both evidence and policy document lists. Read any readiness message displayed."
+            ],
+            [
+              "Evidence covers an earlier period",
+              "Confirm whether it supports the period currently being assessed. Obtain additional evidence where necessary."
+            ],
+            [
+              "The dashboard tile is unavailable",
+              "Review controls directly through Compliance Management → Frameworks."
+            ],
+            [
+              "An attached document cannot be opened",
+              "Ask the document owner or administrator to check availability and access."
+            ],
+            [
+              "A newly added file does not appear",
+              "Confirm that you selected Add, then Save. Check the saved attachments before retrying the upload."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Agree follow-up work with the relevant control owner and review the suitability of newly attached documents."
+        },
+        {
+          "type": "paragraph",
+          "text": "Treat attachment completeness and control approval as separate checks."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "EV-01 — Upload evidence in Folderize and link it to controls",
+              "articleId": "upload-and-link-evidence"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleContent } from "../../../components/article-content";
 import { Breadcrumbs } from "../../../components/breadcrumbs";
@@ -12,7 +11,6 @@ import {
   helpCentre,
   visibleArticles,
 } from "../../../lib/content";
-import type { HelpCentreArticle } from "../../../lib/content";
 
 export function generateStaticParams() {
   const visibleParams = visibleArticles.map((article) => ({ slug: article.slug }));
@@ -34,11 +32,9 @@ export default async function ArticlePage({
   if (!article) notFound();
 
   const collection = getCollection(article.collectionId);
-  const relatedArticles = article.relatedArticleIds
-    .map((relatedId) => helpCentre.articles.find((candidate) => candidate.id === relatedId))
-    .filter((relatedArticle): relatedArticle is HelpCentreArticle =>
-      visibleArticles.some((visibleArticle) => visibleArticle.id === relatedArticle?.id),
-    );
+  const hasInlineRelated = article.sections?.some((section) => section.blocks.some((block) => block.type === "related-list"));
+  const firstBlock = article.sections?.[0]?.blocks[0];
+  const showSummary = !hasInlineRelated || firstBlock?.type !== "paragraph" || firstBlock.text !== article.summary;
 
   return (
     <>
@@ -57,24 +53,9 @@ export default async function ArticlePage({
               )}
             </div>
             <h1 className="mt-3 text-h1-m font-bold md:text-h1"><ArticleTitle>{article.title}</ArticleTitle></h1>
-            <p className="mt-5 text-lg leading-8 text-N-600">{article.summary}</p>
-            <ArticleContent sections={article.sections} />
+            {showSummary && <p className="mt-5 text-lg leading-8 text-N-600">{article.summary}</p>}
+            <ArticleContent article={article} />
           </article>
-
-          {relatedArticles.length > 0 && (
-            <aside aria-labelledby="related-heading" className="mt-14 border-t border-N-200 pt-8">
-              <h2 id="related-heading" className="text-h2-m font-semibold md:text-h2">Related articles</h2>
-              <ul className="mt-4 space-y-3">
-                {relatedArticles.map((relatedArticle) => (
-                  <li key={relatedArticle.id}>
-                    <Link href={`/articles/${relatedArticle.slug}`} className="font-semibold text-P-600 hover:text-P-800 hover:underline">
-                      {relatedArticle.title}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </aside>
-          )}
         </div>
       </main>
       <SiteFooter site={helpCentre.site} />

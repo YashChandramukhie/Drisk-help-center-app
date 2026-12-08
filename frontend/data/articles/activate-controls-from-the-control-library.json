@@ -1,360 +1,269 @@
 {
-    "id":  "activate-controls-from-the-control-library",
-    "slug":  "activate-controls-from-the-control-library",
-    "collectionId":  "frameworks-scoping-and-controls",
-    "type":  "instructional",
-    "title":  "Activate Controls from the Control Library",
-    "summary":  "The control library contains controls that an organisation can review and activate for its compliance programme.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-
-                          ],
-    "contentOwner":  null,
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The control library contains controls that an organisation can review and activate for its compliance programme."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Activating a control makes it available for implementation, ownership, evidence collection, requirement mapping and monitoring. Controls should be selected according to the organisationâ€™s scope, risks and applicable framework requirements."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Applies to",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Compliance administrators",
-                                                          "GRC managers",
-                                                          "Framework owners",
-                                                          "Control managers",
-                                                          "Users authorised to manage controls"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Before you start",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Confirm that:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "The relevant compliance framework is active.",
-                                                          "The compliance scope has been defined.",
-                                                          "Applicable requirements have been reviewed.",
-                                                          "The organisation understands the purpose of the control.",
-                                                          "You have permission to activate controls.",
-                                                          "The control is not already active."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Open the control library",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Sign in to DRisk.",
-                                                          "Open Compliance Management.",
-                                                          "Select Controls or Control Library.",
-                                                          "Review the available controls.",
-                                                          "Use search or filters to locate relevant controls."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Filters may include:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Framework",
-                                                          "Requirement",
-                                                          "Control category",
-                                                          "Status",
-                                                          "Applicability",
-                                                          "Control owner"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[Screenshot: Control Library showing search and filter options]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Suggested caption: Use the Control Library to locate controls relevant to the organisationâ€™s compliance requirements."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Review a control",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Before activating a control:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open the control record.",
-                                                          "Review its title and description.",
-                                                          "Check the mapped frameworks and requirements.",
-                                                          "Confirm that it is relevant to the compliance scope.",
-                                                          "Check whether an equivalent control is already active.",
-                                                          "Identify the expected implementation activities and evidence.",
-                                                          "Consult the relevant business or technical owner where necessary."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Do not activate controls solely to increase a readiness score. The organisation must be able to implement and maintain each selected control."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Activate a control",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Select the required control.",
-                                                          "Choose Activate, Add control or the equivalent option.",
-                                                          "Confirm the frameworks or requirements to which it should apply.",
-                                                          "Review any default control information.",
-                                                          "Confirm the activation.",
-                                                          "Verify that the control appears in the organisationâ€™s active control list."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[Screenshot: Control-details screen showing the activation option]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Suggested caption: Review the control and its mappings before activation."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Review the activated control",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After activation:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open the active control.",
-                                                          "Confirm its status.",
-                                                          "Review the mapped requirements.",
-                                                          "Assign a control owner.",
-                                                          "Set a target or review date where required.",
-                                                          "Add implementation information.",
-                                                          "Identify the required evidence.",
-                                                          "Submit the control for review or approval if applicable."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[Screenshot: Activated control showing ownership, status and requirement mappings]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Suggested caption: Complete the controlâ€™s ownership and implementation details after activation."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Activate multiple controls",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If bulk activation is supported:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Filter the Control Library.",
-                                                          "Select the required controls.",
-                                                          "Review the selected items.",
-                                                          "Choose the bulk activation option.",
-                                                          "Confirm the action.",
-                                                          "Check that each control was activated successfully."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review bulk selections carefully to avoid introducing unnecessary or duplicate controls."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Common problems",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The required control cannot be found",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Clear active filters.",
-                                                          "Search using alternative keywords.",
-                                                          "Check whether the appropriate framework is active.",
-                                                          "Confirm whether a customer-defined control is required."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The control is already active",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Open the existing control instead of creating or activating another copy."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The Activate option is unavailable",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Your role may not include control-management permission, or the control may require another action first."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The control has incorrect mappings",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Do not proceed without checking the selected framework and version. Update the mapping if authorised or report the issue."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Activation does not change readiness",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The control may still require an owner, implementation status, evidence, testing or approval before it contributes to readiness."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Next steps",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After activating a control:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Assign a control owner and target date.",
-                                                          "Review or customise the control information.",
-                                                          "Map it to relevant requirements.",
-                                                          "Add implementation guidance.",
-                                                          "Upload and link evidence.",
-                                                          "Submit the control for approval.",
-                                                          "Monitor the controlâ€™s ongoing effectiveness."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Understand framework requirements",
-                                                          "Assign a control owner and target date",
-                                                          "Create a customer-defined control",
-                                                          "Map controls to requirements",
-                                                          "Submit, approve or request changes to a control",
-                                                          "Upload evidence in Folderize and link it to controls"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Visuals required",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Control Library with filters",
-                                                          "Control-details and activation screen",
-                                                          "Activated-control record"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The final two may be combined if the interface displays activation and control details together."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Information to confirm before publication",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Exact navigation path",
-                                                          "Exact activation button name",
-                                                          "Control Library search and filters",
-                                                          "Whether controls are activated individually or in bulk",
-                                                          "Whether activation creates a copy or changes the existing record",
-                                                          "Whether mappings are inherited automatically",
-                                                          "Which roles may activate controls",
-                                                          "Whether activation requires approval",
-                                                          "Whether controls can be deactivated",
-                                                          "Effect of activation on readiness",
-                                                          "Whether activation is recorded in the audit trail",
-                                                          "Behaviour when the same control is reused across frameworks"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "What you should add or change",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Replace generic interface labels with the actual DRisk wording.",
-                                                          "Capture screenshots using demonstration controls.",
-                                                          "Confirm the activation behaviour with developers.",
-                                                          "Test single and bulk activation, if available.",
-                                                          "Test duplicate-control prevention.",
-                                                          "Verify that mappings, readiness and audit history update correctly.",
-                                                          "Record incorrect controls, mappings, permissions or status changes as QA defects."
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "activate-controls-from-the-control-library",
+  "slug": "activate-controls-from-the-control-library",
+  "collectionId": "frameworks-scoping-and-controls",
+  "type": "instructional",
+  "title": "Review and Select Framework Controls",
+  "summary": "Review the controls available within a framework and identify those relevant to your organisation’s compliance work.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "understand-framework-requirements",
+    "mark-a-control-not-applicable-and-record-the-justification",
+    "assign-a-control-owner-and-target-date",
+    "create-customer-defined-control",
+    "submit-approve-or-request-changes-to-a-control",
+    "upload-and-link-evidence"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Review the controls available within a framework and identify those relevant to your organisation’s compliance work."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some frameworks contain predefined controls. Others provide sections under which your organisation records its own controls."
+        },
+        {
+          "type": "paragraph",
+          "text": "A control appearing in a framework does not, by itself, mean that it has been implemented, assessed or approved."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Can access the relevant framework.",
+            "Have confirmed its name and version.",
+            "Understand your organisation’s agreed compliance scope.",
+            "Know which requirements or risks you are addressing.",
+            "Have permission to make any intended changes."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "1. Open the framework’s controls"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Select the required framework.",
+            "Confirm its name and version.",
+            "Review its sections, categories and available controls.",
+            "Expand the relevant group to inspect its contents."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If the page states that the framework has no predefined controls, review the requirements and identify which organisation-defined controls are needed."
+        },
+        {
+          "type": "heading",
+          "text": "2. Locate relevant controls"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Use the available search field to find controls by reference, name or description.",
+            "Review the matching entries.",
+            "Check whether a suitable control already exists before adding another."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In the demonstrated controls view, the search field also supports category and frequency."
+        },
+        {
+          "type": "paragraph",
+          "text": "Read the control’s description rather than relying on its title alone."
+        },
+        {
+          "type": "heading",
+          "text": "3. Review each control’s suitability"
+        },
+        {
+          "type": "paragraph",
+          "text": "For each relevant control, consider:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Which requirement or risk it addresses.",
+            "Whether it applies to the agreed scope.",
+            "What activity your organisation performs to implement it.",
+            "Who is responsible for maintaining it.",
+            "What supporting policies or evidence are needed.",
+            "Whether an equivalent control is already recorded."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Discuss unclear or overlapping controls with the responsible compliance owner."
+        },
+        {
+          "type": "heading",
+          "text": "4. Decide the next action"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "What you find",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "A suitable control already exists",
+              "Review its recorded information and identify any updates needed."
+            ],
+            [
+              "A relevant control is incomplete",
+              "Arrange for its implementation information and supporting documents to be completed."
+            ],
+            [
+              "No suitable control exists",
+              "Follow FW-08 — Create a customer-defined control."
+            ],
+            [
+              "Applicability is uncertain",
+              "Review the agreed scope and consult the responsible compliance owner."
+            ],
+            [
+              "A control may be Not Applicable",
+              "Follow FW-04 — Mark a control Not Applicable and record the justification."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Selecting a control for review does not automatically change its applicability, status or approval position."
+        },
+        {
+          "type": "heading",
+          "text": "5. Prepare the control for ongoing management"
+        },
+        {
+          "type": "paragraph",
+          "text": "For controls your organisation needs to maintain:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Confirm responsibility for the control.",
+            "Review its description and implementation information.",
+            "Identify any required target dates or review arrangements.",
+            "Link relevant policies and operational evidence.",
+            "Follow the applicable review or approval process.",
+            "Check saved information after making changes."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the relevant Help Centre procedure for each action."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "You have reviewed the framework’s available controls, identified those relevant to your work and agreed the next actions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Any gaps requiring a new control, supporting evidence or further review have been identified."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "A control cannot be found",
+              "Clear search text, expand relevant groups and confirm the selected framework and version."
+            ],
+            [
+              "The framework has no predefined controls",
+              "Review its requirements and consider whether organisation-defined controls are needed."
+            ],
+            [
+              "Two controls appear to cover the same activity",
+              "Compare their descriptions and responsibilities before creating another record."
+            ],
+            [
+              "A control cannot be edited",
+              "Check displayed messages and ask your administrator to review permissions or workflow restrictions."
+            ],
+            [
+              "A control has supporting documents but remains incomplete",
+              "Review implementation, applicability and approval information separately."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Complete the relevant control information, identify responsible owners and provide supporting evidence."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review controls when organisational activities, risks or requirements change."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "FW-05 — Understand framework requirements",
+              "articleId": "understand-framework-requirements"
+            },
+            {
+              "text": "FW-04 — Mark a control Not Applicable and record the justification",
+              "articleId": "mark-a-control-not-applicable-and-record-the-justification"
+            },
+            {
+              "text": "FW-07 — Assign a control owner and target date",
+              "articleId": "assign-a-control-owner-and-target-date"
+            },
+            {
+              "text": "FW-08 — Create a customer-defined control",
+              "articleId": "create-customer-defined-control"
+            },
+            {
+              "text": "FW-11 — Submit, approve or request changes to a control",
+              "articleId": "submit-approve-or-request-changes-to-a-control"
+            },
+            {
+              "text": "EV-01 — Upload evidence in Folderize and link it to controls",
+              "articleId": "upload-and-link-evidence"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
