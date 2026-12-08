@@ -1,335 +1,280 @@
 {
-    "id":  "assign-a-control-owner-and-target-date",
-    "slug":  "assign-a-control-owner-and-target-date",
-    "collectionId":  "frameworks-scoping-and-controls",
-    "type":  "instructional",
-    "title":  "Assign a Control Owner and Target Date",
-    "summary":  "A control owner is responsible for coordinating the implementation, maintenance and review of a control. A target date establishes when the required control activity should be completed.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-
-                          ],
-    "contentOwner":  null,
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A control owner is responsible for coordinating the implementation, maintenance and review of a control. A target date establishes when the required control activity should be completed."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Assigning clear ownership and realistic dates helps the organisation monitor progress and address overdue compliance work."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Applies to",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Compliance administrators",
-                                                          "GRC managers",
-                                                          "Framework owners",
-                                                          "Control managers",
-                                                          "Users authorised to assign responsibilities"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Before you start",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Confirm that:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "The control is active.",
-                                                          "The selected user has an active DRisk account.",
-                                                          "The user has suitable knowledge and authority.",
-                                                          "The user has access to the relevant control.",
-                                                          "The target date is realistic.",
-                                                          "The assignment has been agreed with the relevant manager where required."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Open the control",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open Compliance Management.",
-                                                          "Select Controls.",
-                                                          "Locate the required active control.",
-                                                          "Open the control record.",
-                                                          "Review its title, requirements, status and existing assignments."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[Screenshot: Active control record]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Suggested caption: Open the control record before assigning its owner and target date."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Assign the control owner",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Find the Owner or Control owner field.",
-                                                          "Select Assign owner or Edit.",
-                                                          "Search for the required user.",
-                                                          "Select the user.",
-                                                          "Review the assignment.",
-                                                          "Save the change."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[Screenshot: Control-owner selection field]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The owner should be informed about:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "The purpose of the control",
-                                                          "Expected implementation activities",
-                                                          "Required evidence",
-                                                          "Target date",
-                                                          "Review and approval requirements",
-                                                          "Related tasks or dependencies"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Set the target date",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Find the Target date or Due date field.",
-                                                          "Select the required date.",
-                                                          "Confirm that dependencies and review time have been considered.",
-                                                          "Add a comment or reason if required.",
-                                                          "Save the date."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Avoid selecting an unrealistic date solely to improve the appearance of compliance progress."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Verify the assignment",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After saving:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Confirm that the correct owner is displayed.",
-                                                          "Confirm that the target date is correct.",
-                                                          "Check whether a task or notification was created.",
-                                                          "Verify that the control appears in the ownerâ€™s assigned work.",
-                                                          "Confirm that the change appears in the audit history, if supported."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[Screenshot: Control showing the assigned owner and target date]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Change the owner or date",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Update the assignment when:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "The current owner changes role or department.",
-                                                          "The owner leaves the organisation.",
-                                                          "Responsibility moves to another team.",
-                                                          "The implementation schedule changes.",
-                                                          "A dependency delays completion.",
-                                                          "The control scope changes."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Record the reason for material changes and obtain approval where required."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Common problems",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The required user is unavailable",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Confirm that the user has an active account, belongs to the correct organisation and has the necessary access."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The owner cannot view the control",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review the userâ€™s role and permissions. Assigning ownership may not automatically provide access."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The date cannot be selected",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The date may be restricted by workflow rules or required to fall within a permitted range."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The owner does not receive a notification",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check the userâ€™s notification settings and confirm whether DRisk sends assignment notifications."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The control becomes overdue",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review the cause of the delay, update the implementation plan and escalate the issue where necessary. Do not change the date merely to hide an overdue item."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Next steps",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After assigning the owner and date:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Confirm the assignment with the owner.",
-                                                          "Create supporting tasks if necessary.",
-                                                          "Add implementation information.",
-                                                          "Upload and link evidence.",
-                                                          "Submit the control for review.",
-                                                          "Monitor progress until completion."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Activate controls from the control library",
-                                                          "Create a customer-defined control",
-                                                          "Submit, approve or request changes to a control",
-                                                          "Create and assign a compliance task",
-                                                          "Track open and overdue tasks"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Visuals required",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Active control record",
-                                                          "Owner and target-date fields",
-                                                          "Completed assignment"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "These may be combined into one or two annotated screenshots."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Information to confirm before publication",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Exact field and button names",
-                                                          "Whether a control may have multiple owners",
-                                                          "Whether ownership can be assigned to a department",
-                                                          "Whether a target date is mandatory",
-                                                          "Whether owners receive notifications",
-                                                          "Whether a task is created automatically",
-                                                          "Whether assigning ownership grants access",
-                                                          "Who may change ownership or target dates",
-                                                          "Whether changes require approval",
-                                                          "Whether previous owners and dates are retained",
-                                                          "Whether changes are recorded in the audit trail"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "What you should add or change",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Replace generic labels with the actual DRisk interface wording.",
-                                                          "Capture screenshots using fictional users.",
-                                                          "Confirm notification and task-generation behaviour.",
-                                                          "Test assignments to active, inactive and unauthorised users.",
-                                                          "Test past, current and future target dates.",
-                                                          "Verify that overdue controls appear correctly on dashboards and reports.",
-                                                          "Record permission, notification, validation or audit-history problems as QA defects."
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "assign-a-control-owner-and-target-date",
+  "slug": "assign-a-control-owner-and-target-date",
+  "collectionId": "frameworks-scoping-and-controls",
+  "type": "instructional",
+  "title": "Assign a Control Owner and Target Date",
+  "summary": "A control owner coordinates the implementation, maintenance and review of a control. A target date records when the agreed work should be completed.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "understand-users-roles-permissions",
+    "create-customer-defined-control",
+    "submit-approve-or-request-changes-to-a-control",
+    "upload-and-link-evidence",
+    "track-open-and-overdue-tasks"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A control owner coordinates the implementation, maintenance and review of a control. A target date records when the agreed work should be completed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm responsibility and timing with the relevant people before recording an assignment."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ownership and access permissions are separate. Assigning responsibility should not be assumed to grant access, create a task or send a notification."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Have identified the correct framework and control.",
+            "Have permission to update the relevant information.",
+            "Know who will take responsibility for the control.",
+            "Have agreed a realistic completion date.",
+            "Understand any organisational approval requirements."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm that the intended owner has the access needed to perform the work."
+        },
+        {
+          "type": "heading",
+          "text": "1. Open the control"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Open the relevant framework.",
+            "Locate the control by reference or name.",
+            "Expand the control to review its available details.",
+            "Open its three-dot menu and select Edit where you need to update information."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Check the control reference and description before making changes."
+        },
+        {
+          "type": "heading",
+          "text": "2. Confirm the responsibility"
+        },
+        {
+          "type": "paragraph",
+          "text": "Agree the following with the intended owner:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The purpose of the control.",
+            "Required implementation or maintenance activities.",
+            "Supporting policies and evidence.",
+            "Completion date.",
+            "Review or approval responsibilities.",
+            "Dependencies on other people or teams."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not assume that assigning a person resolves outstanding work or transfers every related task."
+        },
+        {
+          "type": "heading",
+          "text": "3. Record ownership where supported"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the control’s available assignment fields or actions.",
+            "If an owner selector is available, select the agreed person.",
+            "Check that the selected account belongs to the intended person.",
+            "Save using the action provided.",
+            "Reopen the control and confirm that the assignment was retained."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If no ownership field or assignment action is available, ask your administrator how control responsibility is recorded in your deployment. Record the agreed responsibility through your organisation’s established process in the meantime."
+        },
+        {
+          "type": "heading",
+          "text": "4. Record the target date where supported"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the available scheduling fields.",
+            "If a target or due-date field is available, enter the agreed date.",
+            "Read any validation message.",
+            "Save the change.",
+            "Reopen the control and confirm the date."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Allow time for dependencies, evidence preparation and review."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the control has no scheduling field, use your organisation’s agreed action-tracking process. A separate task deadline should not be presented as a saved control target date."
+        },
+        {
+          "type": "heading",
+          "text": "5. Verify the handover"
+        },
+        {
+          "type": "paragraph",
+          "text": "After recording the assignment:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Confirm the responsible person and date.",
+            "Check that the owner can access the relevant control.",
+            "Communicate the agreed responsibilities directly through your organisation’s usual channel.",
+            "Review existing tasks and approval responsibilities separately.",
+            "Arrange any additional task assignments required."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not rely on automatic notifications or task creation unless that behaviour has been confirmed."
+        },
+        {
+          "type": "heading",
+          "text": "6. Review changes to ownership or timing"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the arrangement when:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The owner changes role or leaves.",
+            "Responsibility moves to another team.",
+            "The control’s scope changes.",
+            "Dependencies or implementation plans change.",
+            "Work is delayed."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Record the reason for material changes and obtain any approval required by your organisation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not move a deadline solely to conceal overdue work."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The responsible person and agreed completion date are recorded through the supported control fields or your organisation’s established tracking process."
+        },
+        {
+          "type": "paragraph",
+          "text": "The owner understands the work and has the access needed to perform it."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "No owner or target-date field is visible",
+              "Ask your administrator to confirm the supported assignment method."
+            ],
+            [
+              "The intended user is unavailable",
+              "Check the account’s status, organisation and eligibility with your administrator."
+            ],
+            [
+              "The owner cannot open the control",
+              "Review permissions separately from the ownership assignment."
+            ],
+            [
+              "A date is rejected",
+              "Read the validation message; do not assume a particular date restriction."
+            ],
+            [
+              "No task or notification appears",
+              "Confirm whether automatic creation or delivery is supported. Communicate and assign work separately where needed."
+            ],
+            [
+              "Work is overdue",
+              "Review the cause, agree corrective action and escalate according to your organisation’s process."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Complete the implementation information, provide supporting evidence and follow the applicable review process."
+        },
+        {
+          "type": "paragraph",
+          "text": "Monitor the agreed work until completion."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "AD-01 — Understand users, roles and permissions",
+              "articleId": "understand-users-roles-permissions"
+            },
+            {
+              "text": "FW-08 — Create a customer-defined control",
+              "articleId": "create-customer-defined-control"
+            },
+            {
+              "text": "FW-11 — Submit, approve or request changes to a control",
+              "articleId": "submit-approve-or-request-changes-to-a-control"
+            },
+            {
+              "text": "EV-01 — Upload evidence in Folderize and link it to controls",
+              "articleId": "upload-and-link-evidence"
+            },
+            {
+              "text": "TW-03 — Track open and overdue tasks",
+              "articleId": "track-open-and-overdue-tasks"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

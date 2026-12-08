@@ -1,206 +1,276 @@
 {
-    "id":  "send-a-policy-for-review-and-approval",
-    "slug":  "send-a-policy-for-review-and-approval",
-    "collectionId":  "document-and-policy-management",
-    "type":  "instructional",
-    "title":  "Send a policy for review and approval",
-    "summary":  "Overview",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-
-                          ],
-    "contentOwner":  null,
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Overview"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Submit a prepared policy to the appropriate reviewers through Document Management."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The submission dialog lets you select reviewers and specify the version label intended for publication. Submission is separate from approval and publication."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Before you begin"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Make sure that:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "The intended policy is available in Document Management.",
-                                                          "Any working changes have been saved.",
-                                                          "Sample wording, placeholders and incomplete sections have been addressed.",
-                                                          "You know who should review the policy.",
-                                                          "You have permission to edit and submit the document."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check the documentâ€™s current content and review position before starting."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Open the submission dialog"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Go to Document Management.",
-                                                          "Open the space containing the policy.",
-                                                          "Select the intended document.",
-                                                          "Review its title and content.",
-                                                          "Select Submit for review."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The Submit document dialog opens."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Select reviewers"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Keep Send for review switched on.",
-                                                          "Open the Reviewers selector.",
-                                                          "Search for and select the appropriate reviewers.",
-                                                          "Check the selected names carefully."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "At least one reviewer is required when sending the document for review."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Select reviewers according to your organisationâ€™s policy approval arrangements. Appearing in the selector does not, by itself, establish that a person has authority to approve that policy."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check the publication version"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Review the Version field.",
-                                                          "Retain the suggested label or enter the intended publication label.",
-                                                          "Check that it follows your organisationâ€™s document naming convention."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "DRisk can suggest the next label based on the previous release, such as v2 after v1."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The version label identifies the intended publication. It does not mean the document has already been published."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Submit the policy"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Recheck the document title, selected reviewers and version label.",
-                                                          "Select Submit for review.",
-                                                          "Read the confirmation or any validation message.",
-                                                          "Reopen the document and check its displayed review status."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If you are not ready to send the document, select Cancel."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Do not switch off Send for review to bypass the organisationâ€™s required approval process."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Follow up on the submission"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After submission:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Confirm that the intended document was submitted.",
-                                                          "Check its displayed status before making further changes.",
-                                                          "Respond to reviewer feedback through your organisationâ€™s agreed process.",
-                                                          "Confirm which version any approval decision covers.",
-                                                          "Verify publication separately before treating the revised policy as the current published policy."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A document can be locked while it is under review. If changes are needed, ask the responsible reviewer or document owner to confirm the appropriate next step."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Do not assume that submitting the policy makes it approved or that approval automatically completes publication."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check a policy created from a PDF"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "An editable successor to a PDF can display a message explaining that it replaces the PDF when published."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Before submitting that successor:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Confirm that it belongs to the intended original PDF.",
-                                                          "Review the converted content, including tables, images and formatting.",
-                                                          "Check that the changes are complete.",
-                                                          "Submit the intended editable document for review."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Creating or submitting the editable successor does not itself confirm that the original PDF has been replaced."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Common problems"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Related articles"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "DP-01 â€” Use the policy template library",
-                                                          "DP-02 â€” Upload a policy and manage versions",
-                                                          "DP-04 â€” Link a policy to controls"
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "send-a-policy-for-review-and-approval",
+  "slug": "send-a-policy-for-review-and-approval",
+  "collectionId": "document-and-policy-management",
+  "type": "instructional",
+  "title": "Send a policy for review and approval",
+  "summary": "Submit a prepared policy to the appropriate reviewers through Document Management.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "use-the-policy-template-library",
+    "upload-a-policy-and-manage-versions",
+    "link-a-policy-to-controls"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Submit a prepared policy to the appropriate reviewers through Document Management."
+        },
+        {
+          "type": "paragraph",
+          "text": "The submission dialog lets you select reviewers and specify the version label intended for publication."
+        },
+        {
+          "type": "paragraph",
+          "text": "Submission, approval and publication are separate events. Check the document’s displayed status before treating it as approved or published."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure that:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The intended policy is available in Document Management.",
+            "Working changes have been saved.",
+            "Sample wording, placeholders and incomplete sections have been addressed.",
+            "You know who should review the policy.",
+            "You have permission to submit the document."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Check its current content, version and review status before starting."
+        },
+        {
+          "type": "heading",
+          "text": "1. Open the submission dialog"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Document Management.",
+            "Open the space containing the policy.",
+            "Select the intended document.",
+            "Check its title and content.",
+            "Select Submit for review."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Submit document dialog opens."
+        },
+        {
+          "type": "heading",
+          "text": "2. Select reviewers"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Keep Send for review switched on.",
+            "Open the Reviewers selector.",
+            "Search for and select the appropriate reviewers.",
+            "Check the selected names carefully."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "At least one reviewer is required when sending the document for review."
+        },
+        {
+          "type": "paragraph",
+          "text": "Select reviewers according to your organisation’s approval arrangements. A person appearing in the selector does not, by itself, establish their authority to approve the policy."
+        },
+        {
+          "type": "heading",
+          "text": "3. Check the publication version"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the Version field.",
+            "Retain the suggested label or enter the intended publication label.",
+            "Check that it follows your organisation’s version-label convention."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "DRisk can suggest the next label based on the previous release, such as v2 after v1."
+        },
+        {
+          "type": "paragraph",
+          "text": "The label identifies the intended publication version. It does not mean that publication has occurred."
+        },
+        {
+          "type": "heading",
+          "text": "4. Submit the policy"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Recheck the document, selected reviewers and version label.",
+            "Select Submit for review.",
+            "Read the confirmation or any validation message.",
+            "Reopen the document and check its displayed review status."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Select Cancel if you are not ready to submit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep Send for review enabled when review is required by your organisation’s process."
+        },
+        {
+          "type": "heading",
+          "text": "5. Follow up on the review"
+        },
+        {
+          "type": "paragraph",
+          "text": "After submission:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Confirm that the intended document was submitted.",
+            "Check its status before attempting further changes.",
+            "Respond to reviewer feedback through your organisation’s agreed process.",
+            "Confirm which version any approval decision covers.",
+            "Verify publication separately before treating the revision as the current published policy."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A document can be locked while under review. If changes are needed, ask the responsible reviewer or document owner to confirm the next step."
+        },
+        {
+          "type": "paragraph",
+          "text": "An approval associated with an earlier version should not be treated as approval of the current draft."
+        },
+        {
+          "type": "heading",
+          "text": "6. Check an editable successor to a PDF"
+        },
+        {
+          "type": "paragraph",
+          "text": "An editable successor can display a message explaining that it replaces the original PDF when published."
+        },
+        {
+          "type": "paragraph",
+          "text": "Before submitting it:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Confirm that it relates to the intended original PDF.",
+            "Review the converted content, including tables, images and formatting.",
+            "Complete and save the required changes.",
+            "Submit the intended editable document for review."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Creating or submitting an editable successor does not, by itself, confirm that the original PDF has been replaced."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The document’s displayed status confirms whether submission succeeded."
+        },
+        {
+          "type": "paragraph",
+          "text": "The intended reviewers and version label have been selected, and subsequent approval and publication are checked separately."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Submit for review is unavailable",
+              "Check the document type, permissions, saved changes and current review status."
+            ],
+            [
+              "The submission button is disabled",
+              "Check that at least one reviewer is selected and the version label is valid."
+            ],
+            [
+              "The intended reviewer is unavailable",
+              "Ask your administrator to check the person’s account and eligibility."
+            ],
+            [
+              "The version label is rejected",
+              "Use a unique label containing letters, numbers, dots, underscores or hyphens. It must not begin or end with a dot or hyphen."
+            ],
+            [
+              "The document cannot be edited during review",
+              "Confirm the review position with the document owner or reviewer."
+            ],
+            [
+              "An earlier approval is visible",
+              "Check which version it covers."
+            ],
+            [
+              "Submission reports an error",
+              "Check the document’s status before retrying; the submission may already have succeeded. Report unresolved errors."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow up reviewer feedback and outstanding decisions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm the approved version and its publication status before distributing the policy as current or relying on it for compliance evidence."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "DP-01 — Use the policy template library",
+              "articleId": "use-the-policy-template-library"
+            },
+            {
+              "text": "DP-02 — Upload a policy and manage versions",
+              "articleId": "upload-a-policy-and-manage-versions"
+            },
+            {
+              "text": "DP-04 — Link a policy to controls",
+              "articleId": "link-a-policy-to-controls"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

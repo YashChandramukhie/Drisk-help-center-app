@@ -1,343 +1,301 @@
 {
-    "id":  "map-controls-to-requirements",
-    "slug":  "map-controls-to-requirements",
-    "collectionId":  "frameworks-scoping-and-controls",
-    "type":  "instructional",
-    "title":  "Map Controls to Requirements",
-    "summary":  "Control mapping connects an organisationâ€™s controls to the framework requirements they support.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-                              "understand-framework-requirements",
-                              "create-customer-defined-control",
-                              "upload-and-link-evidence"
-                          ],
-    "contentOwner":  "To be assigned",
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Control mapping connects an organisationâ€™s controls to the framework requirements they support."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Mapping helps users understand how controls contribute to compliance, reuse controls across frameworks and identify requirements that do not yet have adequate coverage."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A mapping does not by itself prove compliance. The mapped control must be implemented, maintained and supported by appropriate evidence."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Applies to",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Compliance administrators",
-                                                          "GRC managers",
-                                                          "Framework owners",
-                                                          "Control managers",
-                                                          "Users authorised to manage control mappings"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Before you start",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Confirm that:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "The relevant framework and version are active.",
-                                                          "The compliance scope has been defined.",
-                                                          "The control exists and is active.",
-                                                          "The applicable framework requirements have been reviewed.",
-                                                          "The relationship between the control and requirement is reasonable.",
-                                                          "You have permission to create or modify mappings."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Open the control",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open Compliance Management.",
-                                                          "Select Controls.",
-                                                          "Locate the required control.",
-                                                          "Open the control record.",
-                                                          "Review its purpose, implementation details and existing mappings."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[Screenshot: Control record showing existing framework mappings]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Suggested caption: Review the control and its existing mappings before adding another requirement."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Add a requirement mapping",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Find the Requirements, Mappings or equivalent section.",
-                                                          "Select Add mapping.",
-                                                          "Choose the relevant framework.",
-                                                          "Locate the required requirement.",
-                                                          "Select the requirement.",
-                                                          "Add further requirements if the control supports more than one.",
-                                                          "Review the selected mappings.",
-                                                          "Save the changes."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[Screenshot: Requirement-selection or mapping screen]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Suggested caption: Select the requirements that are supported by the control."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Review the mapping",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After saving:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Confirm that the correct framework is displayed.",
-                                                          "Confirm the correct requirement identifier and title.",
-                                                          "Verify that the mapping appears on the control record.",
-                                                          "Open the requirement and check whether the control appears there.",
-                                                          "Review any effect on readiness or coverage indicators.",
-                                                          "Check that the change appears in the audit history, if supported."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Map one control across frameworks",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A single control may support requirements from several frameworks."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "For example, an access-review control may support requirements relating to access management under multiple security or privacy frameworks."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "When reusing a control:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Confirm that the control fully addresses each mapped requirement.",
-                                                          "Consider differences in framework scope and terminology.",
-                                                          "Avoid assuming that similar requirements are identical.",
-                                                          "Add supplementary controls where the existing control provides only partial coverage.",
-                                                          "Maintain evidence appropriate to each compliance objective."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Remove an incorrect mapping",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open the control.",
-                                                          "Locate the incorrect mapping.",
-                                                          "Select Remove, Unlink or the equivalent option.",
-                                                          "Review any warning message.",
-                                                          "Confirm the removal.",
-                                                          "Verify that the requirement no longer displays the control."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Before removing a mapping, check whether it will leave the requirement without adequate control coverage."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Common problems",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The required framework is unavailable",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Confirm that it has been selected and activated for the organisation."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The requirement cannot be found",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check the framework version and clear any active search filters."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The mapping already exists",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Do not create a duplicate. Review the existing mapping."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The control only partially addresses the requirement",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Record the limitation and map additional controls where necessary."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Readiness does not change",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Mapping alone may not affect readiness. The control may also require implementation, evidence, testing or approval."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The mapping cannot be removed",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Your role may not have permission, or the mapping may be used by an active approval or reporting process."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Next steps",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After mapping the control:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Review the requirementâ€™s overall control coverage.",
-                                                          "Assign a control owner and target date.",
-                                                          "Add implementation details.",
-                                                          "Upload and link supporting evidence.",
-                                                          "Submit the control for approval.",
-                                                          "Review mappings whenever a framework or control changes."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Understand framework requirements",
-                                                          "Activate controls from the control library",
-                                                          "Create a customer-defined control",
-                                                          "Reuse controls across frameworks",
-                                                          "Assign a control owner and target date",
-                                                          "Upload evidence in Folderize and link it to controls"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Visuals required",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Control record with existing mappings",
-                                                          "Requirement-selection screen",
-                                                          "Completed mapping shown from the control or requirement view"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The first and third visuals may be combined."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Information to confirm before publication",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Exact mapping navigation and button names",
-                                                          "Whether mapping starts from the control or requirement",
-                                                          "Whether bulk mapping is available",
-                                                          "Whether mappings require approval",
-                                                          "Whether mappings have statuses or notes",
-                                                          "Whether one control can map to multiple frameworks",
-                                                          "How mappings affect readiness",
-                                                          "Whether mapping removal requires confirmation",
-                                                          "Who can add or remove mappings",
-                                                          "Whether mapping changes appear in the audit trail",
-                                                          "Behaviour when a framework version changes"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "What you should add or change",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Replace generic labels with the actual DRisk interface wording.",
-                                                          "Capture screenshots using licensed or demonstration framework information.",
-                                                          "Confirm the mapping logic with the GRC supervisor.",
-                                                          "Test one-to-one, one-to-many and cross-framework mappings.",
-                                                          "Test duplicate mapping prevention.",
-                                                          "Verify that mappings appear from both the control and requirement views.",
-                                                          "Check whether removing a mapping updates readiness and reports.",
-                                                          "Record incorrect mappings, calculations or permission behaviour as QA defects."
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "map-controls-to-requirements",
+  "slug": "map-controls-to-requirements",
+  "collectionId": "frameworks-scoping-and-controls",
+  "type": "instructional",
+  "title": "Map Controls to Requirements",
+  "summary": "Control mapping records which controls support particular framework requirements.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "understand-framework-requirements",
+    "create-customer-defined-control",
+    "reuse-controls-across-frameworks",
+    "submit-approve-or-request-changes-to-a-control",
+    "upload-and-link-evidence"
+  ],
+  "contentOwner": "To be assigned",
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Control mapping records which controls support particular framework requirements."
+        },
+        {
+          "type": "paragraph",
+          "text": "Before recording a relationship, review what the requirement expects and how the control addresses it."
+        },
+        {
+          "type": "paragraph",
+          "text": "A mapping does not, by itself, demonstrate compliance. Implementation, supporting evidence and any limitations must also be reviewed."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Can access the relevant framework and control.",
+            "Have confirmed the framework version.",
+            "Understand the agreed compliance scope.",
+            "Have reviewed the requirement and control.",
+            "Have permission to make the intended changes."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "1. Review the framework requirement"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Open the relevant framework.",
+            "Locate the requirement or section being reviewed.",
+            "Check its reference, heading and available description.",
+            "Identify what your organisation needs to demonstrate."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the relevant framework publication if the requirement’s meaning is unclear."
+        },
+        {
+          "type": "heading",
+          "text": "2. Review the supporting control"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Locate the existing control within the framework.",
+            "Expand its details.",
+            "Review its description and available implementation information.",
+            "Check its linked policies and evidence.",
+            "Compare the recorded activity with the requirement."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider whether the control addresses the whole requirement or only part of it."
+        },
+        {
+          "type": "paragraph",
+          "text": "A similar title is not enough to establish a suitable relationship."
+        },
+        {
+          "type": "heading",
+          "text": "3. Check how the relationship is represented"
+        },
+        {
+          "type": "paragraph",
+          "text": "Some frameworks organise customer-defined controls beneath requirement sections. Others present predefined controls within framework categories."
+        },
+        {
+          "type": "paragraph",
+          "text": "Check whether the relationship is represented by:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The section under which the control was created.",
+            "A displayed requirement reference.",
+            "An explicit mapping field or action, where available."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A control’s category should not automatically be treated as proof of a separate requirement mapping."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the relationship is unclear, ask the responsible compliance owner or administrator to confirm how it is recorded."
+        },
+        {
+          "type": "heading",
+          "text": "4. Record the relationship through the supported process"
+        },
+        {
+          "type": "paragraph",
+          "text": "If an explicit mapping action is available:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Check the framework and version.",
+            "Select the intended requirement.",
+            "Verify its reference and title.",
+            "Review the relationship before saving.",
+            "Follow any validation or workflow instructions displayed.",
+            "Reopen the record and confirm that the relationship was retained."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If no mapping action is available, ask your administrator to confirm the supported method."
+        },
+        {
+          "type": "paragraph",
+          "text": "When adding a customer-defined control beneath a requirement section, follow FW-08 — Create a customer-defined control. Creating a control under a section should not be assumed to create reusable mappings across other frameworks.",
+          "links": [
+            {
+              "start": 77,
+              "end": 82,
+              "href": "/articles/create-customer-defined-control/"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "5. Review coverage and limitations"
+        },
+        {
+          "type": "paragraph",
+          "text": "For each relationship, confirm:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Which part of the requirement the control addresses.",
+            "Whether additional controls are needed.",
+            "Whether the implementation information is current.",
+            "Whether evidence supports the relevant scope and period.",
+            "Whether any limitations need follow-up."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "One control may conceptually support several requirements. However, the ability to record a shared control across frameworks must be confirmed separately in DRisk."
+        },
+        {
+          "type": "heading",
+          "text": "6. Review changes carefully"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review relationships when a requirement, framework version, control or compliance scope changes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Before removing or changing a relationship:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Confirm the intended action with the responsible owner.",
+            "Read any warning displayed.",
+            "Check whether other records depend on it.",
+            "Use the supported correction process.",
+            "Verify the result."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not delete a control merely to correct a relationship."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The relationship between the requirement and supporting control is understood and, where supported, recorded and checked."
+        },
+        {
+          "type": "paragraph",
+          "text": "Any partial coverage, missing controls or unsupported mapping needs have been identified for follow-up."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "The requirement cannot be found",
+              "Check the framework version, search text and expanded sections."
+            ],
+            [
+              "No mapping action is visible",
+              "Ask your administrator how relationships are recorded for that framework."
+            ],
+            [
+              "A suitable control does not exist",
+              "Review whether a customer-defined control is needed."
+            ],
+            [
+              "The control addresses only part of the requirement",
+              "Identify supplementary controls or actions and record the limitation through your organisation’s process."
+            ],
+            [
+              "A relationship already exists",
+              "Review it before attempting another entry."
+            ],
+            [
+              "A score does not change",
+              "Do not assume that mapping alone changes readiness or compliance scores."
+            ],
+            [
+              "A relationship appears incorrect",
+              "Ask the responsible owner to confirm a safe correction method."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Complete supporting implementation information and evidence."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the requirement’s overall coverage and follow up gaps through your organisation’s compliance process."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "FW-05 — Understand framework requirements",
+              "articleId": "understand-framework-requirements"
+            },
+            {
+              "text": "FW-08 — Create a customer-defined control",
+              "articleId": "create-customer-defined-control"
+            },
+            {
+              "text": "FW-10 — Reuse controls across frameworks",
+              "articleId": "reuse-controls-across-frameworks"
+            },
+            {
+              "text": "FW-11 — Submit, approve or request changes to a control",
+              "articleId": "submit-approve-or-request-changes-to-a-control"
+            },
+            {
+              "text": "EV-01 — Upload evidence in Folderize and link it to controls",
+              "articleId": "upload-and-link-evidence"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

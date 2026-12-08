@@ -1,333 +1,310 @@
 {
-    "id":  "reuse-controls-across-frameworks",
-    "slug":  "reuse-controls-across-frameworks",
-    "collectionId":  "frameworks-scoping-and-controls",
-    "type":  "instructional",
-    "title":  "Reuse Controls Across Frameworks",
-    "summary":  "A single control may support requirements from more than one compliance framework.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-
-                          ],
-    "contentOwner":  null,
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A single control may support requirements from more than one compliance framework."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Reusing controls helps an organisation reduce duplicate work, maintain consistent implementation and use the same evidence across related requirements. However, a control should be reused only where it genuinely addresses each mapped requirement."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "This feature may be limited to specific DRisk subscription plans."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Applies to",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Compliance administrators",
-                                                          "GRC managers",
-                                                          "Framework owners",
-                                                          "Control managers",
-                                                          "Customers with an eligible DRisk plan"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Before you start",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Confirm that:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "The relevant frameworks are active.",
-                                                          "The compliance scopes have been defined.",
-                                                          "The control exists and is active.",
-                                                          "The requirements from each framework have been reviewed.",
-                                                          "The control adequately supports each requirement.",
-                                                          "You have permission to manage control mappings.",
-                                                          "Cross-framework reuse is available under your organisationâ€™s plan."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Identify a reusable control",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A control may be suitable for reuse when:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "It performs the same activity across frameworks.",
-                                                          "It has the same organisational scope.",
-                                                          "It has a clearly assigned owner.",
-                                                          "Its implementation is consistent.",
-                                                          "Its evidence supports each mapped requirement.",
-                                                          "Reuse will not hide a framework-specific obligation."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Examples may include:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "User access reviews",
-                                                          "Security awareness training",
-                                                          "Risk assessments",
-                                                          "Internal audits",
-                                                          "Supplier reviews",
-                                                          "Incident-response testing",
-                                                          "Policy reviews",
-                                                          "Backup testing"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Reuse a control",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open Compliance Management.",
-                                                          "Select Controls.",
-                                                          "Open the control you want to reuse.",
-                                                          "Locate the Requirements or Mappings section.",
-                                                          "Select Add mapping.",
-                                                          "Choose another active framework.",
-                                                          "Select the relevant requirement.",
-                                                          "Add any additional applicable requirements.",
-                                                          "Review the proposed mappings.",
-                                                          "Save the changes."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[Screenshot: Cross-framework requirement-mapping screen]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Suggested caption: Select requirements from another active framework to reuse the existing control."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Review the reused control",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After saving:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Confirm that all relevant frameworks are displayed.",
-                                                          "Review the requirement identifiers and titles.",
-                                                          "Check whether the control fully supports each requirement.",
-                                                          "Identify any framework-specific activities still required.",
-                                                          "Confirm that the owner understands the expanded responsibility.",
-                                                          "Review the evidence expectations for each framework.",
-                                                          "Check the effect on readiness and reporting."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[Screenshot: Control record showing mappings to multiple frameworks]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Suggested caption: Verify that the control is mapped to the correct requirements across each framework."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Reuse supporting evidence",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Evidence may sometimes support the same control across multiple frameworks."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Before reusing evidence, confirm that:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "It relates to the same control activity.",
-                                                          "It covers the required period.",
-                                                          "It is relevant to each frameworkâ€™s scope.",
-                                                          "It contains sufficient information.",
-                                                          "Access is appropriately restricted.",
-                                                          "Framework-specific evidence is added where necessary."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Do not assume that one item of evidence automatically satisfies every mapped requirement."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Common problems",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Another framework is unavailable",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Confirm that the framework is active and available under the organisationâ€™s plan."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The requirement cannot be selected",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The requirement may already be mapped, may be outside the scope or may require a separate control."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Readiness increases unexpectedly",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review whether DRisk is treating the mapping as complete before implementation and evidence have been verified."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Evidence does not satisfy every framework",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Add framework-specific evidence or create an additional control where required."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The control becomes difficult to manage",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If the implementations differ substantially, separate controls may provide clearer ownership and evidence."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Next steps",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After reusing the control:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Review all cross-framework mappings.",
-                                                          "Confirm ownership and target dates.",
-                                                          "Add or link suitable evidence.",
-                                                          "Submit mapping changes for approval if required.",
-                                                          "Review readiness for each framework.",
-                                                          "Reassess mappings when framework versions or organisational scope change."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Map controls to requirements",
-                                                          "Activate controls from the control library",
-                                                          "Understand framework requirements",
-                                                          "Upload evidence in Folderize and link it to controls",
-                                                          "Add another framework to your account",
-                                                          "Review compliance readiness"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Visuals required",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Cross-framework mapping screen",
-                                                          "Control record displaying multiple frameworks"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Information to confirm before publication",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Plans that support cross-framework reuse",
-                                                          "Whether reuse is automatic or manually configured",
-                                                          "Whether DRisk suggests equivalent requirements",
-                                                          "Whether one control can have different owners or evidence by framework",
-                                                          "How reuse affects readiness calculations",
-                                                          "Whether mapping changes require approval",
-                                                          "Behaviour when one framework is removed",
-                                                          "Behaviour when a framework version changes",
-                                                          "Whether reused evidence is linked automatically",
-                                                          "Whether cross-framework changes appear in the audit trail"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "What you should add or change",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Confirm the eligible DRisk plans with the product owner.",
-                                                          "Replace generic labels with the actual interface wording.",
-                                                          "Capture screenshots using two supported frameworks.",
-                                                          "Test reuse across frameworks with similar and different requirements.",
-                                                          "Verify that readiness is calculated independently for each framework.",
-                                                          "Check whether removing one mapping affects the others.",
-                                                          "Test evidence visibility and access across mappings.",
-                                                          "Record incorrect mapping, calculation or subscription behaviour as QA defects."
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "reuse-controls-across-frameworks",
+  "slug": "reuse-controls-across-frameworks",
+  "collectionId": "frameworks-scoping-and-controls",
+  "type": "instructional",
+  "title": "Reuse Controls Across Frameworks",
+  "summary": "An organisational control activity may support requirements from more than one framework.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "understand-framework-requirements",
+    "create-customer-defined-control",
+    "map-controls-to-requirements",
+    "link-a-policy-to-controls",
+    "upload-and-link-evidence",
+    "review-compliance-readiness"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An organisational control activity may support requirements from more than one framework."
+        },
+        {
+          "type": "paragraph",
+          "text": "Before reusing its description or supporting information, check that the activity addresses each requirement and covers the relevant scope."
+        },
+        {
+          "type": "paragraph",
+          "text": "Using the same activity across frameworks does not necessarily mean that DRisk maintains one shared control record. Confirm the supported recording method before relying on automatic updates or shared attachments."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Can access the relevant frameworks.",
+            "Have confirmed their versions and agreed scopes.",
+            "Understand the requirements being addressed.",
+            "Know how the existing control operates.",
+            "Have permission to make any intended changes."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "1. Review the existing control"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Open the framework containing the control.",
+            "Locate and expand the control.",
+            "Review its description, implementation information and supporting documents.",
+            "Identify the organisational activity it represents."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Potential examples include access reviews, staff training, supplier reviews and backup testing. Suitability depends on the actual requirement and implementation."
+        },
+        {
+          "type": "heading",
+          "text": "2. Compare the requirements"
+        },
+        {
+          "type": "paragraph",
+          "text": "Open the other framework and review the relevant requirement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Compare:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The activity expected.",
+            "The people, systems, locations and processes covered.",
+            "Any required frequency or review period.",
+            "Responsibilities and oversight.",
+            "Supporting evidence.",
+            "Framework-specific conditions."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not treat similar wording as proof that the requirements are equivalent."
+        },
+        {
+          "type": "heading",
+          "text": "3. Decide whether reuse is appropriate"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Situation",
+            "Recommended approach"
+          ],
+          "rows": [
+            [
+              "The same activity addresses both requirements within the same scope",
+              "Consider reusing the implementation description and relevant supporting information."
+            ],
+            [
+              "The existing activity addresses only part of another requirement",
+              "Identify supplementary activities or controls."
+            ],
+            [
+              "Different teams operate substantially different processes",
+              "Separate control records may provide clearer responsibility and evidence."
+            ],
+            [
+              "The relationship is uncertain",
+              "Ask the responsible compliance owner to review it before recording coverage."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Check that the description reflects the work actually performed rather than simply copying wording between frameworks."
+        },
+        {
+          "type": "heading",
+          "text": "4. Confirm how to record the relationship"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Check whether the available interface provides an explicit cross-framework mapping action.",
+            "Ask your administrator to confirm whether it maintains a shared record or creates separate records.",
+            "Use the supported process for the intended relationship.",
+            "Review the saved result in each relevant framework."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If no shared-control feature is available, agree how the activity will be represented through your organisation’s compliance process."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where a separate customer-defined control is required and the framework supports it, follow FW-08 — Create a customer-defined control.",
+          "links": [
+            {
+              "start": 92,
+              "end": 97,
+              "href": "/articles/create-customer-defined-control/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not assume that separate controls with matching descriptions are synchronised."
+        },
+        {
+          "type": "heading",
+          "text": "5. Review supporting evidence"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before using the same evidence for another framework, check that it:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Relates to the activity being assessed.",
+            "Covers the required scope and period.",
+            "Contains sufficient supporting information.",
+            "Is suitable for the intended reviewers.",
+            "Meets your organisation’s information-handling requirements."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Check the attachments associated with each relevant control. Do not assume that a document attached in one framework automatically appears in another."
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow the policy-linking and evidence-upload procedures where additional attachments are needed."
+        },
+        {
+          "type": "heading",
+          "text": "6. Verify and maintain the records"
+        },
+        {
+          "type": "paragraph",
+          "text": "After recording the agreed relationships:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the relevant records in each framework.",
+            "Check descriptions, implementation information and attachments.",
+            "Confirm responsibilities for keeping the information current.",
+            "Review applicability and approval status separately.",
+            "Identify any framework-specific gaps."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Repeat the review when requirements, framework versions, scope or implementation change."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "You have established whether the control activity supports each requirement and recorded that relationship through the supported process."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shared activities have not been mistaken for automatically synchronised records, evidence or approvals."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Another framework is unavailable",
+              "Check workspace access and availability with your administrator."
+            ],
+            [
+              "No cross-framework mapping action is visible",
+              "Ask whether shared-control mapping is supported. Do not assume it exists elsewhere."
+            ],
+            [
+              "Evidence does not cover both frameworks",
+              "Obtain additional evidence or record the limitation."
+            ],
+            [
+              "Changes appear in only one framework",
+              "Confirm whether the controls are separate records requiring separate maintenance."
+            ],
+            [
+              "Ownership becomes unclear",
+              "Agree responsibility for each record and any framework-specific work."
+            ],
+            [
+              "Scores change unexpectedly",
+              "Compare the underlying records and scoring configuration. Report unexplained differences."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review coverage and readiness for each framework separately."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maintain relevant evidence and reassess reuse whenever the underlying activity or requirement changes."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "FW-05 — Understand framework requirements",
+              "articleId": "understand-framework-requirements"
+            },
+            {
+              "text": "FW-08 — Create a customer-defined control",
+              "articleId": "create-customer-defined-control"
+            },
+            {
+              "text": "FW-09 — Map controls to requirements",
+              "articleId": "map-controls-to-requirements"
+            },
+            {
+              "text": "DP-04 — Link a policy to controls",
+              "articleId": "link-a-policy-to-controls"
+            },
+            {
+              "text": "EV-01 — Upload evidence in Folderize and link it to controls",
+              "articleId": "upload-and-link-evidence"
+            },
+            {
+              "text": "AU-01 — Review Compliance Readiness",
+              "articleId": "review-compliance-readiness"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

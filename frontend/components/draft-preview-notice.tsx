@@ -1,5 +1,7 @@
+const showDevelopmentPreviewBanner = false;
+
 export function DraftPreviewNotice() {
-  if (process.env.NODE_ENV !== "development") return null;
+  if (!showDevelopmentPreviewBanner || process.env.NODE_ENV !== "development") return null;
 
   return (
     <aside

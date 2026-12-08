@@ -4,12 +4,24 @@ import path from "node:path";
 export type ArticleStatus = "draft" | "review" | "published" | "hold";
 export type ArticleType = "instructional" | "concept" | "troubleshooting";
 
+export type TextLink = { start: number; end: number; href: string };
+
+export type ListBlock = {
+  type: "ordered-list" | "bullet-list";
+  items: string[];
+  start?: number;
+  sublists?: { after: number; list: ListBlock }[];
+  itemLinks?: { item: number; links: TextLink[] }[];
+};
+
 export type ContentBlock =
-  | { type: "paragraph"; text: string }
+  | { type: "paragraph"; text: string; links?: TextLink[] }
+  | { type: "caption"; text: string }
   | { type: "heading"; text: string; level?: 2 | 3 }
-  | { type: "ordered-list"; items: string[] }
-  | { type: "bullet-list"; items: string[] }
-  | { type: "image"; src: string; alt: string; caption?: string };
+  | ListBlock
+  | { type: "related-list"; items: { text: string; articleId?: string }[] }
+  | { type: "table"; headers: string[]; rows: string[][] }
+  | { type: "image"; src: string; alt: string; caption?: string; width?: number; height?: number };
 
 export interface ArticleSection {
   id: string;
@@ -79,24 +91,98 @@ function readJsonFile(filePath: string, label: string): unknown {
   }
 }
 
+function requireIndex(value: unknown, limit: number, label: string): number {
+  if (typeof value !== "number" || !Number.isInteger(value) || value < 0 || value >= limit) {
+    throw new Error("Help Centre content: " + label + " is out of range.");
+  }
+  return value;
+}
+
+function validateTextLinks(value: unknown, text: string, label: string): TextLink[] {
+  if (!Array.isArray(value)) throw new Error("Help Centre content: " + label + " must be an array.");
+  let previousEnd = 0;
+  return value.map((entry) => {
+    if (!isObject(entry)) throw new Error("Help Centre content: " + label + " contains an invalid link.");
+    const start = requireIndex(entry.start, text.length, label + ".start");
+    const end = requireIndex(entry.end, text.length + 1, label + ".end");
+    const href = requireString(entry.href, label + ".href");
+    const supportedUrl = /^https?:\/\//i.test(href) || /^\/articles\/[a-z0-9-]+\/$/.test(href);
+    if (start < previousEnd || end <= start || !supportedUrl) {
+      throw new Error("Help Centre content: " + label + " contains an invalid link range or URL.");
+    }
+    previousEnd = end;
+    return { start, end, href };
+  });
+}
+
 function validateContentBlock(value: unknown, label: string): ContentBlock {
   if (!isObject(value)) {
     throw new Error("Help Centre content: " + label + " must be an object.");
   }
 
   const type = requireString(value.type, label + ".type");
-  if (type === "paragraph" || type === "heading") {
+  if (type === "paragraph" || type === "heading" || type === "caption") {
     const text = requireString(value.text, label + ".text");
     if (type === "heading" && value.level !== undefined && value.level !== 2 && value.level !== 3) {
       throw new Error("Help Centre content: " + label + ".level must be 2 or 3.");
     }
-    return type === "heading"
-      ? { type, text, level: value.level as 2 | 3 | undefined }
-      : { type, text };
+    if (type === "heading") return { type, text, level: value.level as 2 | 3 | undefined };
+    if (type === "paragraph" && value.links !== undefined) {
+      return { type, text, links: validateTextLinks(value.links, text, label + ".links") };
+    }
+    return { type, text };
   }
 
   if (type === "ordered-list" || type === "bullet-list") {
-    return { type, items: requireStringArray(value.items, label + ".items") };
+    const items = requireStringArray(value.items, label + ".items");
+    const list: ListBlock = { type, items };
+    if (value.start !== undefined) {
+      list.start = requireIndex(value.start, Number.MAX_SAFE_INTEGER, label + ".start");
+    }
+    if (value.sublists !== undefined) {
+      if (!Array.isArray(value.sublists)) throw new Error("Help Centre content: " + label + ".sublists must be an array.");
+      list.sublists = value.sublists.map((entry) => {
+        if (!isObject(entry)) throw new Error("Help Centre content: " + label + " contains an invalid sublist.");
+        const after = requireIndex(entry.after, items.length, label + ".sublists.after");
+        const child = validateContentBlock(entry.list, label + ".sublists.list");
+        if (child.type !== "ordered-list" && child.type !== "bullet-list") {
+          throw new Error("Help Centre content: " + label + " contains a non-list sublist.");
+        }
+        return { after, list: child };
+      });
+    }
+    if (value.itemLinks !== undefined) {
+      if (!Array.isArray(value.itemLinks)) throw new Error("Help Centre content: " + label + ".itemLinks must be an array.");
+      list.itemLinks = value.itemLinks.map((entry) => {
+        if (!isObject(entry)) throw new Error("Help Centre content: " + label + " contains an invalid linked item.");
+        const item = requireIndex(entry.item, items.length, label + ".itemLinks.item");
+        return { item, links: validateTextLinks(entry.links, items[item], label + ".itemLinks.links") };
+      });
+    }
+    return list;
+  }
+
+  if (type === "related-list") {
+    if (!Array.isArray(value.items)) throw new Error("Help Centre content: " + label + ".items must be an array.");
+    return { type, items: value.items.map((entry) => {
+      if (!isObject(entry)) throw new Error("Help Centre content: " + label + " contains an invalid reference.");
+      const text = requireString(entry.text, label + ".items.text");
+      return entry.articleId === undefined
+        ? { text }
+        : { text, articleId: requireString(entry.articleId, label + ".items.articleId") };
+    }) };
+  }
+
+  if (type === "table") {
+    const headers = requireStringArray(value.headers, label + ".headers");
+    if (!Array.isArray(value.rows) || value.rows.length === 0) {
+      throw new Error("Help Centre content: " + label + ".rows must be a non-empty array.");
+    }
+    const rows = value.rows.map((row, rowIndex) => requireStringArray(row, label + ".rows[" + rowIndex + "]"));
+    if (rows.some((row) => row.length !== headers.length)) {
+      throw new Error("Help Centre content: " + label + ".rows must match the header width.");
+    }
+    return { type, headers, rows };
   }
 
   if (type === "image") {
@@ -107,6 +193,15 @@ function validateContentBlock(value: unknown, label: string): ContentBlock {
     };
     if (value.caption !== undefined) {
       image.caption = requireString(value.caption, label + ".caption");
+    }
+    if (value.width !== undefined || value.height !== undefined) {
+      const width = requireIndex(value.width, Number.MAX_SAFE_INTEGER, label + ".width");
+      const height = requireIndex(value.height, Number.MAX_SAFE_INTEGER, label + ".height");
+      if (width === 0 || height === 0) {
+        throw new Error("Help Centre content: " + label + " must have positive image dimensions.");
+      }
+      image.width = width;
+      image.height = height;
     }
     return image;
   }
@@ -288,13 +383,36 @@ function readManifest(): HelpCentreData {
 export const helpCentre = readManifest();
 
 /** Only published articles should be passed to public-facing routes and search. */
-export const publishedArticles = helpCentre.articles.filter((article) => article.status === "published");
-
 export const isDevelopmentPreview = process.env.NODE_ENV === "development";
-export function filterVisibleArticles(articles: HelpCentreArticle[], developmentPreview: boolean): HelpCentreArticle[] {
-  return developmentPreview ? articles : articles.filter((article) => article.status === "published");
+const reviewMarker = /\[\s*(?:VERIFY\b|INTERNAL\s+REVIEW\b|TODO\b)/i;
+const screenshotPlaceholder = /^\s*\[\s*SCREENSHOT\b/i;
+
+function prepareVisibleArticle(article: HelpCentreArticle, developmentPreview: boolean): HelpCentreArticle {
+  const sections = article.sections?.map((section) => {
+    const blocks = section.blocks.flatMap((block): ContentBlock[] => {
+      // Approved figure captions are attached to image blocks. Standalone captions
+      // and legacy screenshot markers document withheld placements for local review.
+      if (!developmentPreview && (block.type === "caption" ||
+        ("text" in block && screenshotPlaceholder.test(block.text)))) return [];
+      if ("text" in block && reviewMarker.test(block.text)) return [];
+      if ((block.type === "ordered-list" || block.type === "bullet-list") && block.items.some((item) => reviewMarker.test(item))) {
+        const items = block.items.filter((item) => !reviewMarker.test(item));
+        return items.length ? [{ type: block.type, items }] : [];
+      }
+      return [block];
+    });
+    return { ...section, blocks };
+  });
+  return sections ? { ...article, sections } : article;
 }
 
+export function filterVisibleArticles(articles: HelpCentreArticle[], developmentPreview: boolean): HelpCentreArticle[] {
+  return articles
+    .filter((article) => developmentPreview || article.status === "published")
+    .map((article) => prepareVisibleArticle(article, developmentPreview));
+}
+
+export const publishedArticles = filterVisibleArticles(helpCentre.articles, false);
 export const visibleArticles = filterVisibleArticles(helpCentre.articles, isDevelopmentPreview);
 
 export function getCollectionArticleCount(collectionId: string, articles: HelpCentreArticle[] = visibleArticles): number {

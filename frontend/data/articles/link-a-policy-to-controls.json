@@ -1,199 +1,274 @@
 {
-    "id":  "link-a-policy-to-controls",
-    "slug":  "link-a-policy-to-controls",
-    "collectionId":  "document-and-policy-management",
-    "type":  "instructional",
-    "title":  "Link a policy to controls",
-    "summary":  "Overview",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-
-                          ],
-    "contentOwner":  null,
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Overview"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Link an existing policy document to a control through its Document Reference tab."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The relationship helps reviewers locate the policy supporting the control. Linking a policy does not automatically confirm that the control is implemented, effective or compliant."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Before you begin"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Make sure that:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "The policy already exists in Document Management.",
-                                                          "You know the space containing the document.",
-                                                          "You can access the document and edit the relevant control.",
-                                                          "You have checked the policyâ€™s content and approval position."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The document does not have to be stored in a space of type Policy. Choose the space type matching its actual location."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Open the control"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Go to Compliance Management â†’ Frameworks.",
-                                                          "Open the framework containing the control.",
-                                                          "Find the control and open its actions menu.",
-                                                          "Select Edit.",
-                                                          "Open Document Reference."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Select and link the policy"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Under Policies, select Add policy.",
-                                                          "In Select Policy Documents, choose the relevant Space Type.",
-                                                          "Under Select Space, choose the space containing the policy.",
-                                                          "Under Select Documents, expand folders as needed.",
-                                                          "Select the checkbox beside the intended document.",
-                                                          "Select Done (N selected), where N represents the number of selected documents.",
-                                                          "Review Attached policy documents in the control form.",
-                                                          "Complete any other required control fields.",
-                                                          "Select Save."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Selecting Done adds the selection to the form. Save the control to persist the link."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If you want to abandon the changes, cancel the control form without saving. Before saving, always check the attached document list."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Confirm the relationship"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After saving:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Reopen the control.",
-                                                          "Open Document Reference.",
-                                                          "Confirm that the policy appears under Attached policy documents.",
-                                                          "Select the policy name to open it in Document Management.",
-                                                          "Check that it is the intended document."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "You can also expand the control row and review its Policy Documents count."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If the same policy supports another control, repeat the linking process from that control."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check that the policy supports the control"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review whether:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "The policy covers the activity described by the control.",
-                                                          "Its scope includes the relevant people, systems and processes.",
-                                                          "Its responsibilities and requirements are current.",
-                                                          "Its approval position meets your organisationâ€™s requirements.",
-                                                          "Additional operational evidence is needed."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A policy describes what should happen. Evidence such as review records, reports or screenshots may still be needed to demonstrate what actually happens."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review links after policy changes"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The control points to the documentâ€™s current content rather than a fixed approved version."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "When the policy changes:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open the linked document.",
-                                                          "Review its current content and version history.",
-                                                          "Confirm which version has been approved.",
-                                                          "Check that the policy still supports the control."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Do not assume that the link preserves the version originally reviewed."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Removing an attached policy"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Do not use Remove simply to detach a policy from a control. The documented implementation also deletes the underlying document from Document Management, potentially affecting other controls that use it."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If the wrong document is attached, ask your administrator or support contact to confirm a safe correction method before removing it."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Common problems"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Related articles"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "DP-02 â€” Upload a policy and manage versions",
-                                                          "DP-03 â€” Send a policy for review and approval",
-                                                          "EV-01 â€” Upload evidence in Folderize and link it to controls"
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "link-a-policy-to-controls",
+  "slug": "link-a-policy-to-controls",
+  "collectionId": "document-and-policy-management",
+  "type": "instructional",
+  "title": "Link a policy to controls",
+  "summary": "Link an existing policy document to a control through its Document Reference tab.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "upload-a-policy-and-manage-versions",
+    "send-a-policy-for-review-and-approval",
+    "upload-and-link-evidence",
+    "find-controls-with-missing-evidence"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Link an existing policy document to a control through its Document Reference tab."
+        },
+        {
+          "type": "paragraph",
+          "text": "This helps reviewers locate the policy supporting the control. Linking a policy does not automatically establish that the control is implemented, effective or compliant."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure that:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The policy exists in Document Management.",
+            "You know which space contains it.",
+            "You can access the document and edit the relevant control.",
+            "You have checked the policy’s content and approval status."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The document does not have to be stored in a Policy space. Select the space type matching its actual location."
+        },
+        {
+          "type": "heading",
+          "text": "1. Open the control"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Open the framework containing the control.",
+            "Locate the control and open its actions menu.",
+            "Select Edit.",
+            "Open Document Reference."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "2. Select and link the policy"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Under Policies, select Add policy.",
+            "In Select Policy Documents, choose the relevant Space Type.",
+            "Under Select Space, choose the space containing the policy.",
+            "Under Select Documents, expand folders as needed.",
+            "Select the checkbox beside the intended document.",
+            "Select Done (N selected), where N is the number of selected documents.",
+            "Review Attached policy documents in the control form.",
+            "Complete any other required control fields.",
+            "Select Save."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Selecting Done adds the selection to the form. Saving the control persists the link."
+        },
+        {
+          "type": "paragraph",
+          "text": "To abandon unsaved changes, cancel the control form."
+        },
+        {
+          "type": "image",
+          "src": "/images/document-and-policy-management/dp-04-01.png",
+          "width": 1431,
+          "height": 679,
+          "alt": "Select Policy Documents dialog with the Space Type menu expanded",
+          "caption": "Select the space type matching the policy’s location, then choose the space and document"
+        },
+        {
+          "type": "heading",
+          "text": "3. Confirm the relationship"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Reopen the control.",
+            "Open Document Reference.",
+            "Confirm that the policy appears under Attached policy documents.",
+            "Select the policy name to open it in Document Management.",
+            "Check that it is the intended document."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You can also expand the control row and review its Policy Documents count."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the same policy supports another control, repeat the linking process from that control."
+        },
+        {
+          "type": "heading",
+          "text": "4. Check that the policy supports the control"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review whether:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The policy covers the activity described by the control.",
+            "Its scope includes the relevant people, systems and processes.",
+            "Its responsibilities and requirements are current.",
+            "Its approval status meets your organisation’s requirements.",
+            "Additional operational evidence is needed."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A policy describes what should happen. Records, reports or screenshots may still be needed to demonstrate what actually happens."
+        },
+        {
+          "type": "heading",
+          "text": "5. Review the link after policy changes"
+        },
+        {
+          "type": "paragraph",
+          "text": "The control links to the document’s current content rather than a fixed approved version."
+        },
+        {
+          "type": "paragraph",
+          "text": "When the policy changes:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open the linked document.",
+            "Review its current content and version history.",
+            "Confirm which version has been approved.",
+            "Check that it still supports the control."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not assume that the link preserves the version originally reviewed."
+        },
+        {
+          "type": "heading",
+          "text": "6. Handle an incorrect attachment"
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not use Remove simply to detach a policy from a control. Previously reviewed behaviour showed that this action also deletes the underlying document from Document Management, potentially affecting other controls using it."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the wrong policy is attached, ask your administrator or support contact to confirm a safe correction method before removing it."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The intended policy appears among the control’s attached policy documents, and its link opens the correct document."
+        },
+        {
+          "type": "paragraph",
+          "text": "The policy’s relevance and approval status have been checked separately from the attachment itself."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "The policy is not listed",
+              "Check Space Type, Select Space, folder contents and document access."
+            ],
+            [
+              "Done is disabled",
+              "Select at least one document."
+            ],
+            [
+              "An “already linked” message appears",
+              "Review existing attachments. The document may already be attached as a policy or evidence document."
+            ],
+            [
+              "The relationship does not appear",
+              "Confirm that you selected Save after Done."
+            ],
+            [
+              "The document contains unexpected changes",
+              "Review its current content, status and version history in Document Management."
+            ],
+            [
+              "Missing documentation is still indicated",
+              "Check both evidence and policy lists. A policy attachment does not supply operational evidence."
+            ],
+            [
+              "The wrong policy is attached",
+              "Ask for a safe correction method. Do not assume Remove only unlinks it."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Check whether the control requires additional supporting evidence."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review policy links when documents are revised or the control’s scope changes."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "DP-02 — Upload a policy and manage versions",
+              "articleId": "upload-a-policy-and-manage-versions"
+            },
+            {
+              "text": "DP-03 — Send a policy for review and approval",
+              "articleId": "send-a-policy-for-review-and-approval"
+            },
+            {
+              "text": "EV-01 — Upload evidence in Folderize and link it to controls",
+              "articleId": "upload-and-link-evidence"
+            },
+            {
+              "text": "EV-03 — Find controls with missing evidence",
+              "articleId": "find-controls-with-missing-evidence"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

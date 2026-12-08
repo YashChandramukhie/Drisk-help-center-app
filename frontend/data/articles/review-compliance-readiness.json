@@ -1,185 +1,323 @@
 {
-    "id":  "review-compliance-readiness",
-    "slug":  "review-compliance-readiness",
-    "collectionId":  "audit-management",
-    "type":  "instructional",
-    "title":  "Review Compliance Readiness",
-    "summary":  "Review compliance readiness by checking your frameworkâ€™s compliance status, supporting documents and outstanding approvals.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-                              "upload-and-link-evidence",
-                              "understand-framework-requirements"
-                          ],
-    "contentOwner":  "To be assigned",
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review compliance readiness by checking your frameworkâ€™s compliance status, supporting documents and outstanding approvals."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The Compliance Dashboard provides an overview of available compliance indicators. The frameworkâ€™s control records provide the details needed to investigate gaps."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Compliance scores and evidence counts support your review. They do not guarantee certification or a successful audit."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Before you start",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Make sure you:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Have access to the relevant framework and its controls.",
-                                                          "Know which framework and version the audit covers.",
-                                                          "Know the agreed audit scope and review period."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Review the Compliance Dashboard",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Go to Compliance Management â†’ Compliance Dashboard.",
-                                                          "Review the indicators available on your dashboard.",
-                                                          "Check the framework or other selection displayed on each tile before interpreting its results."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Depending on the dashboard layout, available tiles can include:"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Dashboard layouts can vary. If a tile is unavailable, review the relevant framework and control records directly."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Review the frameworkâ€™s controls",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Go to Compliance Management â†’ Frameworks.",
-                                                          "Open the framework being reviewed.",
-                                                          "Check the controlsâ€™ compliance statuses.",
-                                                          "Review the Ev / Pol document counts.",
-                                                          "Expand a control row to inspect its details, including:",
-                                                          "Approval status",
-                                                          "Evidence Documents",
-                                                          "Policy Documents",
-                                                          "Docs Readiness"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review compliance status and approval status separately. A control can have an Approved approval status while its compliance status remains Not Evaluated."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Approval alone should therefore not be treated as confirmation that the control meets its requirements."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Identify gaps requiring attention",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Use the control details to identify what needs further work."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A document count confirms that files are attached. It does not establish whether those files adequately demonstrate compliance."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Prioritise the outstanding work",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Agree the order of corrective work with the people responsible for preparing the audit."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Consider:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "The audit date.",
-                                                          "The importance of the requirement or control.",
-                                                          "Missing supporting documents.",
-                                                          "Outstanding evaluations or approvals.",
-                                                          "Dependencies that could delay other work."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Record the action required and who will follow it up through your organisationâ€™s agreed process."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Confirm the updated position",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After the relevant records have been updated:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Reopen the framework and affected controls.",
-                                                          "Confirm that the changes were saved.",
-                                                          "Check the compliance status, approval status and attached documents.",
-                                                          "Return to the Compliance Dashboard and review the displayed information."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If a dashboard result appears inconsistent, compare the tileâ€™s selected context with the underlying records before reporting the issue."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Common problems",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "FW-01 â€” View and select a compliance framework",
-                                                          "FW-05 â€” Understand framework requirements",
-                                                          "FW-11 â€” Submit, approve or request changes to a control",
-                                                          "EV-01 â€” Upload evidence in Folderize and link it to controls",
-                                                          "EV-03 â€” Find controls with missing evidence"
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "review-compliance-readiness",
+  "slug": "review-compliance-readiness",
+  "collectionId": "audit-management",
+  "type": "instructional",
+  "title": "Review Compliance Readiness",
+  "summary": "Review compliance readiness by checking the relevant framework’s controls, supporting documents and outstanding evaluations or approvals.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "view-and-select-compliance-framework",
+    "understand-framework-requirements",
+    "submit-approve-or-request-changes-to-a-control",
+    "upload-and-link-evidence",
+    "find-controls-with-missing-evidence"
+  ],
+  "contentOwner": "To be assigned",
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Review compliance readiness by checking the relevant framework’s controls, supporting documents and outstanding evaluations or approvals."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Compliance Dashboard provides an overview of available indicators. The framework’s control records provide the detail needed to investigate gaps."
+        },
+        {
+          "type": "paragraph",
+          "text": "Compliance scores, approval statuses and evidence counts support your review. They do not guarantee certification or a successful audit."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Have access to the relevant framework and controls.",
+            "Know which framework and version the audit covers.",
+            "Understand the agreed audit scope and review period.",
+            "Know who is responsible for following up outstanding work."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "1. Review the Compliance Dashboard"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Compliance Dashboard.",
+            "Review the indicators available on your dashboard.",
+            "Check each widget’s selected context and filters before interpreting its results.",
+            "Identify areas that need investigation in the underlying records."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Depending on your dashboard layout, widgets may include:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Dashboard widget",
+            "What to review"
+          ],
+          "rows": [
+            [
+              "Overall Framework Compliance Score",
+              "The displayed score and its selected context."
+            ],
+            [
+              "Controls by Compliance Status",
+              "The distribution of controls across compliance statuses."
+            ],
+            [
+              "Controls Evidence Coverage",
+              "The displayed totals for controls with and without evidence."
+            ],
+            [
+              "Compliance Trend Over Time",
+              "The results for the selected period and filters."
+            ],
+            [
+              "Upcoming Audit Countdown",
+              "The audit timing information displayed."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dashboard layouts can vary. If a widget is unavailable, continue your review through the relevant framework and control records."
+        },
+        {
+          "type": "heading",
+          "text": "2. Review the framework’s controls"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Open the framework being reviewed.",
+            "Review the controls relevant to the audit scope.",
+            "Check their compliance statuses.",
+            "Review the Ev / Pol document counts.",
+            "Expand individual control rows to inspect the available details, including:"
+          ],
+          "sublists": [
+            {
+              "after": 5,
+              "list": {
+                "type": "bullet-list",
+                "items": [
+                  "Approval status.",
+                  "Evidence Documents.",
+                  "Policy Documents.",
+                  "Docs Readiness."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Review compliance status and approval status separately. Approval should not, by itself, be treated as confirmation that a control meets its requirements."
+        },
+        {
+          "type": "heading",
+          "text": "3. Identify gaps requiring attention"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the control details to determine what needs further work."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "What you find",
+            "What to review next"
+          ],
+          "rows": [
+            [
+              "A control is Not Evaluated",
+              "Review its implementation and arrange the applicable evaluation."
+            ],
+            [
+              "Evidence documents are missing",
+              "Identify the supporting records needed and attach them to the control."
+            ],
+            [
+              "Policy documents are missing",
+              "Check which relevant policies should be linked."
+            ],
+            [
+              "Docs Readiness shows Missing evidence or policy",
+              "Inspect both document categories to identify the gap."
+            ],
+            [
+              "An approval or change request is outstanding",
+              "Check the current workflow status and required next action."
+            ],
+            [
+              "Documents are attached",
+              "Check that they are readable, relevant and appropriate for the audit period."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Document counts confirm that files are attached. They do not establish whether those files adequately demonstrate compliance."
+        },
+        {
+          "type": "heading",
+          "text": "4. Prioritise outstanding work"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the gaps with the people responsible for audit preparation.",
+            "Agree priorities based on:",
+            "Record the required action, responsible person and agreed deadline through your organisation’s usual process."
+          ],
+          "sublists": [
+            {
+              "after": 1,
+              "list": {
+                "type": "bullet-list",
+                "items": [
+                  "The audit date.",
+                  "The importance of the requirement or control.",
+                  "Missing or unsuitable supporting documents.",
+                  "Outstanding evaluations or approvals.",
+                  "Dependencies that could delay other work."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "5. Confirm the updated position"
+        },
+        {
+          "type": "paragraph",
+          "text": "After the relevant records have been updated:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Reopen the framework and affected controls.",
+            "Confirm that the changes were saved.",
+            "Check compliance status, approval status and attached documents separately.",
+            "Return to the Compliance Dashboard and review the displayed information.",
+            "If a result appears inconsistent, compare the widget’s filters and selected context with the underlying records."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not assume that a dashboard change alone confirms that all audit preparation is complete."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "You have reviewed the controls and supporting documents relevant to the audit scope, identified outstanding work and agreed follow-up responsibilities."
+        },
+        {
+          "type": "paragraph",
+          "text": "Readiness should be assessed against the agreed audit requirements, alongside the information displayed in DRisk."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "A dashboard widget is missing",
+              "Use the framework’s control records to continue the review. Dashboard layouts can vary."
+            ],
+            [
+              "A control is approved but still shows Not Evaluated",
+              "Review its evaluation separately. Approval and compliance status represent different information."
+            ],
+            [
+              "Documents are attached but missing documentation is still indicated",
+              "Check both evidence and policy document lists."
+            ],
+            [
+              "Dashboard totals differ from expectations",
+              "Check the selected context, filters and reporting period, then compare the underlying records."
+            ],
+            [
+              "A saved update does not appear",
+              "Reopen the affected record and check for validation messages or unsaved changes before repeating the update."
+            ],
+            [
+              "You cannot open a framework or document",
+              "Ask your administrator or document owner to check access."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow up outstanding actions and repeat the readiness review before the audit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prepare the relevant records and supporting documents according to the agreed audit scope and your organisation’s audit process."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "FW-01 — View and select a compliance framework",
+              "articleId": "view-and-select-compliance-framework"
+            },
+            {
+              "text": "FW-05 — Understand framework requirements",
+              "articleId": "understand-framework-requirements"
+            },
+            {
+              "text": "FW-11 — Submit, approve or request changes to a control",
+              "articleId": "submit-approve-or-request-changes-to-a-control"
+            },
+            {
+              "text": "EV-01 — Upload evidence in Folderize and link it to controls",
+              "articleId": "upload-and-link-evidence"
+            },
+            {
+              "text": "EV-03 — Find controls with missing evidence",
+              "articleId": "find-controls-with-missing-evidence"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

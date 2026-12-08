@@ -1,134 +1,186 @@
 {
-    "id":  "approval-card-shows-the-wrong-description",
-    "slug":  "approval-card-shows-the-wrong-description",
-    "collectionId":  "troubleshooting-and-known-issues",
-    "type":  "troubleshooting",
-    "title":  "Approval card shows the wrong description",
-    "summary":  "An approval card displays a description that does not match the item submitted for approval.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-
-                          ],
-    "contentOwner":  null,
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "An approval card displays a description that does not match the item submitted for approval."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[VERIFY: Affected record types, screens, user roles, and the exact mismatch. Confirm whether this is a current defect.]"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Before making a decision",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check the record identifier and open the underlying item using the available navigation. Compare the submitted information with the description shown on the approval card."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If you cannot confidently identify the item or version being reviewed, pause the approval decision and contact the responsible reviewer or support team."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Recommended checks",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Record the affected itemâ€™s identifier.",
-                                                          "Note the description shown on the approval card.",
-                                                          "Open the underlying record, if accessible.",
-                                                          "Compare the relevant description and submission information.",
-                                                          "Check whether you are viewing the intended submission or version.",
-                                                          "Report the mismatch through [VERIFY: approved support channel]."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[SCREENSHOT KI-01-A: Demonstration approval card showing the confirmed mismatch.]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[SCREENSHOT KI-01-B: Corresponding source record for comparison.]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Workaround",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[INSERT ONLY A QA-VERIFIED WORKAROUND.]"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Until a workaround is confirmed, do not assume that refreshing, editing the source record, or resubmitting will correct the card."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[VERIFY: Whether the issue affects only displayed text or also the underlying approval target and recorded decision.]"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Information to include when reporting",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Record or submission identifier.",
-                                                          "Affected screen and action.",
-                                                          "Expected description and displayed description.",
-                                                          "Approximate occurrence time and timezone.",
-                                                          "Browser details.",
-                                                          "Sanitised screenshots, where permitted."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Resolution status",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[VERIFY: Current status, affected releases, fix reference, and confirmed resolution.]"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A fix should be described as available only after its deployment and behaviour have been checked."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "FW-11 â€” Submit, approve or request changes to a control",
-                                                          "KI-02 â€” Error: â€œFail to apply action â€˜Request Changesâ€™â€"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[VERIFY: Retain the FW-11 link only if control approvals are affected.]"
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "approval-card-shows-the-wrong-description",
+  "slug": "approval-card-shows-the-wrong-description",
+  "collectionId": "troubleshooting-and-known-issues",
+  "type": "troubleshooting",
+  "title": "Approval card shows the wrong description",
+  "summary": "An approval card appears to show a description that differs from the item you intended to review.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "error-fail-to-apply-action-request-changes"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Problem",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An approval card appears to show a description that differs from the item you intended to review."
+        },
+        {
+          "type": "paragraph",
+          "text": "Before making an approval decision, confirm the underlying record and submission. A description mismatch alone does not establish whether the approval targets the wrong item or whether only the displayed text is affected."
+        },
+        {
+          "type": "heading",
+          "text": "1. Identify the approval item"
+        },
+        {
+          "type": "paragraph",
+          "text": "Record the information available on the approval:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Task or approval identifier.",
+            "Source record identifier.",
+            "Item title and displayed description.",
+            "Workflow name or type, where shown."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use identifiers to distinguish records with similar names."
+        },
+        {
+          "type": "heading",
+          "text": "2. Compare the source record"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open the underlying item using its available link or the normal module navigation.",
+            "Confirm that its identifier matches the approval.",
+            "Compare the description and other relevant details.",
+            "Check whether the source record has changed since submission, or whether you are viewing a different version."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A difference between current record information and an earlier submission may need investigation. Do not assume either description represents the intended approval version without checking."
+        },
+        {
+          "type": "heading",
+          "text": "3. Pause an uncertain decision"
+        },
+        {
+          "type": "paragraph",
+          "text": "If you cannot establish which item or version is being reviewed, pause the decision and contact your administrator or support contact."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not approve, reject or request changes simply to clear the task. Avoid editing or resubmitting the source record solely to change the approval card’s text."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you already acted on the approval, report the action and its approximate time so the recorded outcome can be checked."
+        },
+        {
+          "type": "heading",
+          "text": "4. Report the mismatch"
+        },
+        {
+          "type": "paragraph",
+          "text": "Provide:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Detail",
+            "What to include"
+          ],
+          "rows": [
+            [
+              "Affected item",
+              "Task, approval and source record identifiers."
+            ],
+            [
+              "Location",
+              "The module and screen where the mismatch appeared."
+            ],
+            [
+              "Expected information",
+              "The description you expected and where it was recorded."
+            ],
+            [
+              "Displayed information",
+              "The description shown on the approval card."
+            ],
+            [
+              "Timing",
+              "When you noticed the issue, including the timezone."
+            ],
+            [
+              "Decision taken",
+              "Whether you acted on the approval or left it pending."
+            ],
+            [
+              "Screenshots",
+              "The approval and matching source record, with unnecessary personal or sensitive information obscured."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not include passwords or access credentials."
+        },
+        {
+          "type": "heading",
+          "text": "If My Tasks is empty"
+        },
+        {
+          "type": "paragraph",
+          "text": "Check both Pending and Completed, and confirm that the search field is clear."
+        },
+        {
+          "type": "paragraph",
+          "text": "If neither tab contains the affected approval, provide any identifier or earlier screenshot you already have. An empty list does not establish that the original mismatch has been resolved."
+        },
+        {
+          "type": "heading",
+          "text": "Workaround and resolution"
+        },
+        {
+          "type": "paragraph",
+          "text": "No specific corrective workaround is confirmed in this article. Comparing the records helps identify the discrepancy but does not repair it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Your administrator or support contact should confirm the affected submission, any recorded decision and the appropriate next action."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The intended approval item and version are identified, and any discrepancy is documented for investigation before an uncertain decision is made."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "KI-02 — Error: “Fail to apply action ‘Request Changes’”",
+              "articleId": "error-fail-to-apply-action-request-changes"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "[VERIFY: Affected record types, screens, user roles, and the exact mismatch. Confirm whether this is a current defect.]",
+    "Report the mismatch through [VERIFY: approved support channel].",
+    "[VERIFY: Whether the issue affects only displayed text or also the underlying approval target and recorded decision.]",
+    "[VERIFY: Current status, affected releases, fix reference, and confirmed resolution.]",
+    "[VERIFY: Retain the FW-11 link only if control approvals are affected.]"
+  ]
 }

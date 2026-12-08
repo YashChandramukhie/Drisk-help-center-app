@@ -11,6 +11,7 @@
     "administration",
     "configuration"
   ],
+  "version": "0.1",
   "status": "draft",
   "relatedArticleIds": [
     "understand-users-roles-permissions",

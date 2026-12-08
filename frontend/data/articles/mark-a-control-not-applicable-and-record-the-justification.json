@@ -1,302 +1,326 @@
 {
-    "id":  "mark-a-control-not-applicable-and-record-the-justification",
-    "slug":  "mark-a-control-not-applicable-and-record-the-justification",
-    "collectionId":  "frameworks-scoping-and-controls",
-    "type":  "instructional",
-    "title":  "Mark a control Not Applicable and record the justification",
-    "summary":  "Use SoA Details to record whether a control applies and explain the decision.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-
-                          ],
-    "contentOwner":  null,
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Use SoA Details to record whether a control applies and explain the decision."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A control should not be marked Not Applicable merely because it is difficult to implement or remains incomplete. Review its relevance to the organisationâ€™s agreed scope, risks and obligations."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "This article follows the demonstrated ISO/IEC 27001:2022 Edit Control interface. Check the available fields and actions when using another framework."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Before you start",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Make sure that:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "You have selected the correct framework and version.",
-                                                          "You understand the agreed scope and the controlâ€™s purpose.",
-                                                          "Relevant owners have reviewed the proposed decision.",
-                                                          "You have obtained any organisational approval required.",
-                                                          "You have permission to edit the control."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Consult the responsible compliance owner if applicability is uncertain."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "1. Review whether the control applies",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Consider the control against:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Organisational activities, products and services.",
-                                                          "Systems, information and assets.",
-                                                          "People, locations and processes.",
-                                                          "External providers and dependencies.",
-                                                          "Relevant obligations and commitments.",
-                                                          "Identified risks."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Consider continuing responsibilities for outsourced activities when reviewing applicability."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "2. Open SoA Details",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open Compliance Management.",
-                                                          "Select Frameworks.",
-                                                          "Open the required framework.",
-                                                          "Locate the control by reference or name.",
-                                                          "Open its three-dot menu.",
-                                                          "Select Edit.",
-                                                          "Open SoA Details."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check Base Details if you need to confirm the controlâ€™s reference and name."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Open the controlâ€™s editing form"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "3. Record the decision",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open Applicable.",
-                                                          "Select No.",
-                                                          "Enter the reason in Justification.",
-                                                          "Review the decision and explanation.",
-                                                          "Select Save.",
-                                                          "Reopen SoA Details and confirm that the values were retained."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Applicable is marked as required. Justification allows up to 500 characters."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Although the form labels justification as optional, provide a clear explanation for a Not Applicable decision."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Record the applicability decision and its supporting reason."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Write a clear justification",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Explain:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Why the control is not relevant to the defined scope.",
-                                                          "Which facts support the conclusion.",
-                                                          "Which dependencies or responsibilities were considered.",
-                                                          "Where supporting information can be found."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Distinguish applicability from implementation",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The SoA Details tab also contains Implementation Status and Remarks."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Applicability records whether the control is relevant. Implementation status describes progress in putting it into operation."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review these separately. Use the implementation information to represent planned or incomplete work."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Reference supporting documents",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The Document Reference tab provides Add policy and Add evidence actions."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Where supporting documents are relevant, follow the appropriate document-linking procedure. The tab explains that document references are computed from linked policies and evidence and used in the SoA export."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "4. Verify the saved result",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Reopen the control and check its applicability and justification.",
-                                                          "Complete any required organisational review.",
-                                                          "Open View SOA, where available.",
-                                                          "Locate the control and check the recorded information.",
-                                                          "Download a fresh export if required."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Saving a record does not establish that organisational approval has been obtained."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A Not Applicable control may remain visible in the SoA so that its decision and justification can be reviewed."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "AI evaluation and existing decisions",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The Evaluate SOA panel includes update modes such as:",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Only controls with empty SoA fields",
-                                                          "Overwrite all controls"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review the selected mode before running an evaluation. An overwrite can replace existing applicability information and justifications. Review the results through your organisationâ€™s normal process."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Common problems",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "You cannot edit applicability",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check that you opened Edit â†’ SoA Details. Review any displayed message and confirm your permissions."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The justification is too long",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Keep it within 500 characters and reference a fuller supporting record where necessary."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The decision cannot be saved",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review required fields and validation messages. Contact your DRisk administrator if the issue continues."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "The control remains visible in the SoA",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check its recorded applicability and justification. Remaining visible does not necessarily mean the decision failed to save."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Previously recorded information has changed",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Check whether the control was edited or an AI evaluation was run. Ask the responsible administrator to investigate unexpected changes."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Next steps",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Retain supporting information and reassess the decision when the scope, risks, activities or obligations change."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "FW-02 â€” Define your compliance scope",
-                                                          "FW-03 â€” Generate and download your Statement of Applicability",
-                                                          "FW-05 â€” Understand framework requirements",
-                                                          "AD-01 â€” Understand users, roles and permissions"
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "mark-a-control-not-applicable-and-record-the-justification",
+  "slug": "mark-a-control-not-applicable-and-record-the-justification",
+  "collectionId": "frameworks-scoping-and-controls",
+  "type": "instructional",
+  "title": "Mark a Control Not Applicable and Record the Justification",
+  "summary": "Use SoA Details to record whether a control applies and explain the decision.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "define-your-compliance-scope",
+    "view-and-download-your-statement-of-applicability",
+    "understand-framework-requirements",
+    "link-a-policy-to-controls",
+    "upload-and-link-evidence"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use SoA Details to record whether a control applies and explain the decision."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not mark a control Not Applicable merely because implementation is difficult or incomplete. Review its relevance to your organisation’s scope, risks and obligations."
+        },
+        {
+          "type": "paragraph",
+          "text": "This guide follows the demonstrated ISO/IEC 27001:2022 editing interface. Fields and actions may differ for other frameworks."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Have selected the correct framework and version.",
+            "Understand the agreed scope and the control’s purpose.",
+            "Have reviewed the proposed decision with the relevant owners.",
+            "Have obtained any approval required by your organisation.",
+            "Have permission to edit the control."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Consult the responsible compliance owner if applicability is uncertain."
+        },
+        {
+          "type": "heading",
+          "text": "1. Review whether the control applies"
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider the control against:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Organisational activities, products and services.",
+            "Systems, information and assets.",
+            "People, locations and processes.",
+            "External providers and dependencies.",
+            "Relevant obligations and commitments.",
+            "Identified risks."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "When activities are outsourced, consider any responsibilities your organisation retains."
+        },
+        {
+          "type": "heading",
+          "text": "2. Open SoA Details"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Open the required framework.",
+            "Locate the control by reference or name.",
+            "Open its three-dot menu.",
+            "Select Edit.",
+            "Check Base Details to confirm the control’s reference and name.",
+            "Open SoA Details."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/frameworks-scoping-and-controls/fw-04-01.png",
+          "width": 1919,
+          "height": 909,
+          "alt": "Edit Control panel showing the control reference, name and Base Details tab",
+          "caption": "Confirm the control’s identity before changing its applicability"
+        },
+        {
+          "type": "heading",
+          "text": "3. Record the applicability decision"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open Applicable.",
+            "Select No.",
+            "Enter the reason in Justification.",
+            "Review the decision and explanation.",
+            "Complete any other required fields.",
+            "Select Save.",
+            "Reopen SoA Details and confirm that the values were retained."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Applicable is marked as required. Justification allows up to 500 characters."
+        },
+        {
+          "type": "paragraph",
+          "text": "Although the interface labels justification as optional, record a clear explanation for a Not Applicable decision so that others can review its basis."
+        },
+        {
+          "type": "caption",
+          "text": "Select No under Applicable and record the reason in Justification"
+        },
+        {
+          "type": "heading",
+          "text": "4. Write a clear justification"
+        },
+        {
+          "type": "paragraph",
+          "text": "Explain:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Why the control is not relevant to the defined scope.",
+            "Which facts support the conclusion.",
+            "Which dependencies or continuing responsibilities were considered.",
+            "Where supporting information can be found."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep the explanation specific. If more detail is needed, reference a fuller supporting record."
+        },
+        {
+          "type": "heading",
+          "text": "5. Review implementation information separately"
+        },
+        {
+          "type": "paragraph",
+          "text": "The SoA Details tab also contains Implementation Status and Remarks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Applicability records whether the control is relevant. Implementation status records progress in putting it into operation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use implementation information to describe incomplete or planned work rather than treating that work as a reason for non-applicability."
+        },
+        {
+          "type": "paragraph",
+          "text": "Selecting Applicable → No records an applicability decision. It should not be treated as an instruction to delete the control or remove it from the SoA."
+        },
+        {
+          "type": "heading",
+          "text": "6. Reference supporting documents"
+        },
+        {
+          "type": "paragraph",
+          "text": "Where supporting documents are relevant:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open Document Reference.",
+            "Use Add policy or Add evidence, following the relevant article.",
+            "Review the selected documents.",
+            "Save the control to retain the changes."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Document references are derived from linked policies and evidence and used in the SoA export."
+        },
+        {
+          "type": "heading",
+          "text": "7. Verify the saved result"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Reopen the control.",
+            "Check its applicability and justification.",
+            "Complete any required organisational review.",
+            "Open View SOA, where available.",
+            "Locate the control and check its recorded information.",
+            "Download a fresh export if required."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Not Applicable control may remain visible in the SoA so its decision and justification can be reviewed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Saving the record does not, by itself, establish organisational approval."
+        },
+        {
+          "type": "heading",
+          "text": "8. Check evaluation settings before updating SoA information"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Evaluate SOA panel includes update modes such as:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Only controls with empty SoA fields",
+            "Overwrite all controls"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the selected mode before running an evaluation. An overwrite can replace existing applicability information and justifications."
+        },
+        {
+          "type": "paragraph",
+          "text": "Check resulting changes through your organisation’s review process."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The control’s applicability is recorded as No, its justification is saved, and the information has been checked in the control and SoA view."
+        },
+        {
+          "type": "paragraph",
+          "text": "Any required organisational review or approval has been handled separately."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Applicability cannot be edited",
+              "Confirm that you opened Edit → SoA Details. Check displayed messages and permissions."
+            ],
+            [
+              "The justification is too long",
+              "Keep it within 500 characters and reference a fuller supporting record if needed."
+            ],
+            [
+              "The decision cannot be saved",
+              "Review required fields and validation messages."
+            ],
+            [
+              "The control remains visible in the SoA",
+              "Check its recorded applicability and justification. Visibility alone does not mean the save failed."
+            ],
+            [
+              "Previously recorded information has changed",
+              "Check whether the control was edited or an evaluation was run. Ask your administrator to investigate unexpected changes."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Retain supporting information and reassess the decision when scope, risks, activities or obligations change."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "FW-02 — Define your compliance scope",
+              "articleId": "define-your-compliance-scope"
+            },
+            {
+              "text": "FW-03 — View and Download Your Statement of Applicability",
+              "articleId": "view-and-download-your-statement-of-applicability"
+            },
+            {
+              "text": "FW-05 — Understand framework requirements",
+              "articleId": "understand-framework-requirements"
+            },
+            {
+              "text": "DP-04 — Link a policy to controls",
+              "articleId": "link-a-policy-to-controls"
+            },
+            {
+              "text": "EV-01 — Upload evidence in Folderize and link it to controls",
+              "articleId": "upload-and-link-evidence"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

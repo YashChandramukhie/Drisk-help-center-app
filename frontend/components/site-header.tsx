@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { toSearchArticle } from "../lib/article-links";
 import { isDevelopmentPreview } from "../lib/content";
 import type { HelpCentreArticle, HelpCentreData } from "../lib/content";
 import { SearchBar } from "./search-bar";
@@ -17,7 +18,7 @@ export function SiteHeader({ site, articles }: {
         </Link>
 
         <div className="flex w-full items-center justify-end md:w-auto">
-          <SearchBar articles={articles} showDrafts={isDevelopmentPreview} />
+          <SearchBar articles={articles.map(toSearchArticle)} showDrafts={isDevelopmentPreview} />
         </div>
       </div>
     </header>

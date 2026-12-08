@@ -1,150 +1,391 @@
 {
-    "id":  "add-and-onboard-a-vendor",
-    "slug":  "add-and-onboard-a-vendor",
-    "collectionId":  "third-party-risk-management",
-    "type":  "instructional",
-    "title":  "Add and onboard a vendor",
-    "summary":  "Create a vendor record to organise information about an external organisation and begin the supported onboarding process.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-
-                          ],
-    "contentOwner":  null,
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Create a vendor record to organise information about an external organisation and begin the supported onboarding process."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Recording a vendor is one part of onboarding. Assessment, approval, and contractual activities may require separate steps."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Before you begin",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Make sure that:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "You have permission to create vendor records.",
-                                                          "You know the vendorâ€™s name and the service it provides.",
-                                                          "You have checked whether the vendor already exists.",
-                                                          "You know who should coordinate the relationship.",
-                                                          "Any contact information is appropriate to record and use."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[VERIFY: Required permissions, mandatory fields, and duplicate-detection behaviour.]"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Add the vendor",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open [VERIFY: TPRM navigation location].",
-                                                          "Select [VERIFY: add-vendor action].",
-                                                          "Enter the vendorâ€™s identifying information.",
-                                                          "Describe the service and relationship using the supported fields.",
-                                                          "Assign the responsible person, if supported.",
-                                                          "Complete any required classification fields.",
-                                                          "Save the record.",
-                                                          "Open the saved vendor and check its details."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[VERIFY: Available fields, categories, criticality options, contact fields, and initial status.]"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[SCREENSHOT TP-02-A: Vendor-creation form with fictional details.]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "[SCREENSHOT TP-02-B: Saved demonstration vendor.]",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Continue onboarding",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open [VERIFY: onboarding section or next-step action].",
-                                                          "Complete the required onboarding information.",
-                                                          "Start an assessment where appropriate.",
-                                                          "Record or attach supporting information through the supported method.",
-                                                          "Follow the confirmed review and approval process."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "[VERIFY: Whether onboarding uses a checklist, workflow, assessment, or another mechanism. Document actual status transitions and who can perform them.]"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Expected result",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The vendor is recorded accurately, and the next onboarding activities are identified or initiated."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A saved record should not be described as an approved vendor unless the required approval has been recorded."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Common problems",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The vendor already exists.Review the existing record before creating another. Follow the approved process for separate entities or relationships."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The record cannot be saved.Check validation messages and mandatory fields."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The next onboarding action is unavailable.Check permissions, record status, and any required preceding steps."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "TP-03 â€” Send a vendor assessment questionnaire",
-                                                          "TP-04 â€” Understand vendor risk scores",
-                                                          "TP-05 â€” Schedule periodic vendor reviews"
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "add-and-onboard-a-vendor",
+  "slug": "add-and-onboard-a-vendor",
+  "collectionId": "third-party-risk-management",
+  "type": "instructional",
+  "title": "Add and onboard a vendor",
+  "summary": "Add a vendor through Vendor Registry to record its service, internal owner, contract information, data access and supporting information.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "tprm-overview",
+    "send-a-vendor-assessment-questionnaire",
+    "understand-vendor-risk-scores",
+    "schedule-periodic-vendor-reviews"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Add a vendor through Vendor Registry to record its service, internal owner, contract information, data access and supporting information."
+        },
+        {
+          "type": "paragraph",
+          "text": "The process starts with Vendor / Supplier Data Screening, followed by four registration steps:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Identification",
+            "Contract",
+            "Data & Criticality",
+            "Evidence & Certificates"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Creating a vendor record does not itself confirm that the vendor has completed assessment or received organisational approval."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "You have permission to add vendors.",
+            "You have checked the registry for an existing record.",
+            "You know the vendor’s service, internal owner and contract details.",
+            "You understand the vendor’s data access, business importance and processing locations.",
+            "You have the appropriate vendor contacts and supporting documents."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Complete the fields marked with an asterisk using accurate information about the relationship."
+        },
+        {
+          "type": "heading",
+          "text": "1. Complete the initial screening"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open TPRM → Vendor Registry.",
+            "Select Add Vendor.",
+            "On Vendor / Supplier Data Screening, enter the Vendor name and select a Category.",
+            "Answer the screening questions about:",
+            "Check that all screening questions have been answered.",
+            "Select Submit Screening."
+          ],
+          "sublists": [
+            {
+              "after": 3,
+              "list": {
+                "type": "bullet-list",
+                "items": [
+                  "Whether the vendor will process or store personally identifiable information (PII).",
+                  "Whether an outage of its service would cause significant business disruption.",
+                  "Whether data will be stored or processed outside your organisation’s primary jurisdiction."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In the demonstrated flow, DRisk opens Add Vendor and carries the vendor name and category into the registration form."
+        },
+        {
+          "type": "caption",
+          "text": "Complete the initial screening using information about the vendor relationship"
+        },
+        {
+          "type": "heading",
+          "text": "2. Complete Identification"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review or complete these fields:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "What to enter"
+          ],
+          "rows": [
+            [
+              "Vendor Name*",
+              "The vendor’s identifying name. The displayed limit is 256 characters."
+            ],
+            [
+              "Category*",
+              "The appropriate service category."
+            ],
+            [
+              "Internal Owner*",
+              "The person responsible for the vendor relationship internally."
+            ],
+            [
+              "Service Description*",
+              "A description of the service provided. The displayed limit is 2,000 characters."
+            ],
+            [
+              "Vendor ID",
+              "This is labelled Auto-generated on save; you do not enter it manually."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Select Next to continue."
+        },
+        {
+          "type": "caption",
+          "text": "Record the vendor’s service and responsible internal owner"
+        },
+        {
+          "type": "heading",
+          "text": "3. Complete Contract"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Enter the Contract Start Date.",
+            "Enter the Contract End Date.",
+            "Select the appropriate DPA on File value.",
+            "Select Next."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A DPA is a Data Processing Agreement. Record its actual position rather than assuming one exists because the vendor handles personal information."
+        },
+        {
+          "type": "heading",
+          "text": "4. Complete Data & Criticality"
+        },
+        {
+          "type": "paragraph",
+          "text": "Complete the required fields:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "What to record"
+          ],
+          "rows": [
+            [
+              "Data Access Level*",
+              "Select Public, Internal, Confidential or Restricted, as appropriate."
+            ],
+            [
+              "System Criticality*",
+              "The impact associated with failure of the vendor’s service."
+            ],
+            [
+              "Integration / Access Level*",
+              "The vendor’s integration or access level."
+            ],
+            [
+              "Primary Domain*",
+              "The vendor’s primary domain. The displayed limit is 256 characters."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the additional fields and complete them where relevant:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Sub-processor count",
+            "Cloud Service Type",
+            "Data Residency Region",
+            "Last Assessment Date",
+            "Next Review Date",
+            "Processes EU Personal Data"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The form explains that a sub-processor count of 0 means no sub-processors. It also recommends recording named parties in the vendor’s Sub-Processors tab."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review Inherent Tier Preview after providing the relevant inputs. If it shows Pending Inputs, check the data access, criticality and integration/access selections."
+        },
+        {
+          "type": "paragraph",
+          "text": "Select Next."
+        },
+        {
+          "type": "caption",
+          "text": "Record the vendor’s data access, system criticality and processing information"
+        },
+        {
+          "type": "heading",
+          "text": "5. Review Evidence & Certificates"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the Recommended Certification Requirements displayed for the vendor.",
+            "Use Add Evidence beside a relevant requirement to provide supporting information through the displayed dialogue.",
+            "Where appropriate, use Add Certification under Additional Certifications.",
+            "Under Contacts, select Add Contact and complete the required contact information.",
+            "Review the Framework Requirements and Completion Checklist panels.",
+            "Use Back to correct earlier information before creating the vendor."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Only provide evidence and certification details that apply to the vendor. A listed framework requirement does not, by itself, establish that the vendor holds a certification."
+        },
+        {
+          "type": "heading",
+          "text": "6. Choose the creation action"
+        },
+        {
+          "type": "paragraph",
+          "text": "The final step displays Create & Assess and a dropdown containing Create vendor."
+        },
+        {
+          "type": "paragraph",
+          "text": "Choose the action appropriate to your intended next step:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Create & Assess when you intend to create the vendor and proceed towards assessment.",
+            "Create vendor when you intend to create the vendor record without choosing the assessment action."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Review and resolve any validation messages. After the action completes, check the resulting page or confirmation and verify the saved vendor’s details in Vendor Registry."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not assume that the vendor has been created merely because you reached the final step."
+        },
+        {
+          "type": "caption",
+          "text": "Review the final registration information and choose a vendor creation action"
+        },
+        {
+          "type": "heading",
+          "text": "Saving a draft"
+        },
+        {
+          "type": "paragraph",
+          "text": "The registration form also provides Save Draft."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use this action when you need to pause registration, and check the resulting confirmation before leaving. Saving a draft should not be treated as completing onboarding or approving the vendor."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The vendor’s registration information is recorded through the selected creation action. Check the saved record and arrange any required assessment, review or approval activities."
+        },
+        {
+          "type": "heading",
+          "text": "Common problems"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Issue",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Screening cannot be submitted.",
+              "Check the vendor name, category and unanswered screening questions."
+            ],
+            [
+              "Registration cannot be completed.",
+              "Review the required fields and validation messages across all four steps."
+            ],
+            [
+              "The tier preview shows Pending Inputs.",
+              "Check the data access level, system criticality and integration/access inputs."
+            ],
+            [
+              "The completion checklist has outstanding items.",
+              "Review the corresponding sections and provide the required information."
+            ],
+            [
+              "The vendor already exists.",
+              "Review the existing record before creating another."
+            ],
+            [
+              "It is unclear whether creation succeeded.",
+              "Check the registry for the vendor before attempting creation again."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Continue with TP-03 — Send a vendor assessment questionnaire for the assessment process, and TP-05 — Schedule periodic vendor reviews for review planning.",
+          "links": [
+            {
+              "start": 14,
+              "end": 19,
+              "href": "/articles/send-a-vendor-assessment-questionnaire/"
+            },
+            {
+              "start": 93,
+              "end": 98,
+              "href": "/articles/schedule-periodic-vendor-reviews/"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "TP-01 — TPRM overview",
+              "articleId": "tprm-overview"
+            },
+            {
+              "text": "TP-03 — Send a vendor assessment questionnaire",
+              "articleId": "send-a-vendor-assessment-questionnaire"
+            },
+            {
+              "text": "TP-04 — Understand vendor risk scores",
+              "articleId": "understand-vendor-risk-scores"
+            },
+            {
+              "text": "TP-05 — Schedule periodic vendor reviews",
+              "articleId": "schedule-periodic-vendor-reviews"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "[VERIFY: Required permissions, mandatory fields, and duplicate-detection behaviour.]",
+    "Open [VERIFY: TPRM navigation location].",
+    "Select [VERIFY: add-vendor action].",
+    "[VERIFY: Available fields, categories, criticality options, contact fields, and initial status.]",
+    "Open [VERIFY: onboarding section or next-step action].",
+    "[VERIFY: Whether onboarding uses a checklist, workflow, assessment, or another mechanism. Document actual status transitions and who can perform them.]"
+  ]
 }
