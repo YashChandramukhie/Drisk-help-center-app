@@ -3,49 +3,341 @@
   "slug": "understand-framework-requirements",
   "collectionId": "frameworks-scoping-and-controls",
   "type": "concept",
-  "title": "Understand framework requirements",
-  "summary": "A draft explanation of how to read and interpret requirements within a selected framework.",
-  "keywords": [
-    "framework",
-    "requirements",
-    "applicability",
-    "compliance"
-  ],
-  "version": "0.1",
-  "status": "draft",
+  "title": "Understand Framework Requirements",
+  "summary": "Compliance frameworks describe requirements, criteria or outcomes against which an organisation can assess its activities.",
+  "keywords": [],
+  "status": "published",
   "relatedArticleIds": [
     "view-and-select-compliance-framework",
-    "create-customer-defined-control",
-    "map-controls-to-requirements"
+    "define-your-compliance-scope",
+    "view-and-download-your-statement-of-applicability",
+    "mark-a-control-not-applicable-and-record-the-justification",
+    "drisk-platform-terminology",
+    "understand-users-roles-permissions"
   ],
   "contentOwner": "To be assigned",
   "lastReviewedDate": null,
   "sections": [
     {
-      "id": "definition",
-      "title": "Definition",
+      "id": "overview",
+      "title": "Overview",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A framework requirement describes an expectation that an organisation may need to address. The exact fields, labels, identifiers, and applicability rules in DRisk must be confirmed from the product and framework source."
-        }
-      ]
-    },
-    {
-      "id": "how-it-works",
-      "title": "How it works in DRisk",
-      "blocks": [
+          "text": "Compliance frameworks describe requirements, criteria or outcomes against which an organisation can assess its activities."
+        },
         {
-          "type": "ordered-list",
+          "type": "paragraph",
+          "text": "Understanding them helps you identify suitable controls, maintain supporting evidence and recognise incomplete work."
+        },
+        {
+          "type": "paragraph",
+          "text": "Records, statuses and scores in DRisk support this assessment. They do not, by themselves, establish compliance or certification."
+        },
+        {
+          "type": "heading",
+          "text": "1. Understand what a requirement describes"
+        },
+        {
+          "type": "paragraph",
+          "text": "A requirement describes something an organisation is expected to establish, perform, maintain or demonstrate."
+        },
+        {
+          "type": "paragraph",
+          "text": "Requirements may concern governance, risk management, information security, privacy, operational processes, monitoring or improvement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Read each item in the context of the selected framework and your organisation’s activities."
+        },
+        {
+          "type": "heading",
+          "text": "2. Recognise different framework structures"
+        },
+        {
+          "type": "paragraph",
+          "text": "Frameworks use different structures and terminology, including:"
+        },
+        {
+          "type": "bullet-list",
           "items": [
-            "Locate the selected framework and open the relevant requirement.",
-            "Read the requirement wording and any available context.",
-            "Identify the controls, activities, or evidence that may address the requirement.",
-            "Record questions when the requirement needs interpretation or product-team confirmation."
+            "Clauses and sections.",
+            "Domains and categories.",
+            "Principles and criteria.",
+            "Outcomes.",
+            "Controls and safeguards.",
+            "Sub-requirements."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the references, headings and descriptions displayed in DRisk to identify the item being reviewed. Consult the relevant framework publication when its meaning is uncertain."
+        },
+        {
+          "type": "heading",
+          "text": "3. Distinguish requirements from controls"
+        },
+        {
+          "type": "paragraph",
+          "text": "A requirement describes an expectation. A control is a measure used to manage risk or support that expectation."
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, an expectation concerning authorised access might be supported by:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Approval before access is granted.",
+            "Appropriate user permissions.",
+            "Periodic access reviews.",
+            "Removal of unnecessary access."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Conceptually, one control can support several requirements, and one requirement can need several controls. This does not establish which mapping or reuse actions are available in DRisk."
+        },
+        {
+          "type": "paragraph",
+          "text": "A control’s description should reflect the activity your organisation performs."
+        },
+        {
+          "type": "heading",
+          "text": "4. Check the framework’s starting content"
+        },
+        {
+          "type": "paragraph",
+          "text": "DRisk framework pages can present content differently."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Framework presentation",
+            "What to review"
+          ],
+          "rows": [
+            [
+              "Predefined controls grouped under headings",
+              "Review the existing controls and their recorded information."
+            ],
+            [
+              "Sections displaying Add control",
+              "Identify the relevant section before adding an organisation-defined control."
+            ],
+            [
+              "A top-level Add Control action",
+              "Review the framework structure and creation form before adding a control."
+            ],
+            [
+              "A message stating there are no predefined controls",
+              "Confirm which organisation-defined controls are needed."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Actions such as View SOA, Evaluate SOA and ISMS Scope may appear on different framework pages. Check the selected framework’s content before applying instructions demonstrated for another framework."
+        },
+        {
+          "type": "heading",
+          "text": "5. Review supporting evidence"
+        },
+        {
+          "type": "paragraph",
+          "text": "Evidence supports an assessment of whether a requirement or control has been addressed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Examples include policies, procedures, system records, screenshots, meeting minutes, training records, risk assessments and audit reports."
+        },
+        {
+          "type": "paragraph",
+          "text": "Check that supporting information:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Relates to the item being assessed.",
+            "Covers the relevant scope and period.",
+            "Reflects the current operating environment.",
+            "Supports the conclusion being recorded.",
+            "Is accessible to authorised reviewers."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A document’s presence alone does not demonstrate adequate or effective implementation. A policy may describe the intended process, while operational records show how it is performed."
+        },
+        {
+          "type": "heading",
+          "text": "6. Distinguish scope from applicability"
+        },
+        {
+          "type": "paragraph",
+          "text": "Scope defines the boundaries of the compliance activity. Applicability concerns whether a particular item is relevant within those boundaries."
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider your organisation’s activities, risks, dependencies and obligations. Do not assume that every requirement or control can be excluded."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where a Not Applicable decision is permitted, record a clear justification and follow your organisation’s review process."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use implementation information to describe incomplete work rather than treating incompleteness as a reason for exclusion."
+        },
+        {
+          "type": "heading",
+          "text": "7. Interpret statuses and scores separately"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Information",
+            "What it tells you"
+          ],
+          "rows": [
+            [
+              "Applicability",
+              "Whether the item is relevant to the recorded circumstances."
+            ],
+            [
+              "Implementation Status",
+              "Progress in putting the measure into operation."
+            ],
+            [
+              "Approval status",
+              "The recorded review or approval stage."
+            ],
+            [
+              "Evidence and policies",
+              "Supporting documents associated with the item."
+            ],
+            [
+              "Scores and summaries",
+              "Calculated or aggregated information requiring interpretation."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A saved record is not necessarily approved. Approval does not automatically demonstrate effective implementation."
+        },
+        {
+          "type": "paragraph",
+          "text": "DRisk uses CGS for Control Gap Score. Its calculation guidance describes a higher CGS as a larger gap; do not interpret it as a percentage of completed implementation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Go to Compliance Management → CGS Scoring Settings → How CGS Works to review the explanation available in the platform."
+        },
+        {
+          "type": "heading",
+          "text": "8. Confirm the framework and version"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before beginning work, check:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The framework name and edition.",
+            "The content represented in the DRisk record.",
+            "The version agreed for your organisation’s compliance activity.",
+            "Any applicable amendments or transition arrangements."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, the supplied ISO/IEC 27001:2022 framework card describes Annex A information security controls. Check what a framework record covers rather than assuming it represents every part of the complete publication."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the authoritative framework publication when exact wording or interpretation is needed."
+        },
+        {
+          "type": "heading",
+          "text": "Common questions"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question",
+            "Guidance"
+          ],
+          "rows": [
+            [
+              "A framework has no predefined controls. Is it empty?",
+              "Review its sections and requirements. Your organisation may need to define supporting controls."
+            ],
+            [
+              "Does an attached policy prove implementation?",
+              "Review operational evidence and the policy’s relevance before reaching a conclusion."
+            ],
+            [
+              "Can incomplete work be marked Not Applicable?",
+              "Incompleteness is an implementation issue; review applicability separately."
+            ],
+            [
+              "Does approval mean the control is effective?",
+              "Check implementation and supporting evidence separately."
+            ],
+            [
+              "A score is unclear. What should I do?",
+              "Review its calculation guidance and ask the responsible compliance owner."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm your assigned responsibilities and permissions, review the agreed scope, and locate the items relevant to your work."
+        },
+        {
+          "type": "paragraph",
+          "text": "Raise unclear requirements or missing information with the responsible owner before changing records."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "FW-01 — View and select a compliance framework",
+              "articleId": "view-and-select-compliance-framework"
+            },
+            {
+              "text": "FW-02 — Define your compliance scope",
+              "articleId": "define-your-compliance-scope"
+            },
+            {
+              "text": "FW-03 — View and Download Your Statement of Applicability",
+              "articleId": "view-and-download-your-statement-of-applicability"
+            },
+            {
+              "text": "FW-04 — Mark a control Not Applicable and record the justification",
+              "articleId": "mark-a-control-not-applicable-and-record-the-justification"
+            },
+            {
+              "text": "GS-02 — DRisk platform terminology",
+              "articleId": "drisk-platform-terminology"
+            },
+            {
+              "text": "AD-01 — Understand users, roles and permissions",
+              "articleId": "understand-users-roles-permissions"
+            }
           ]
         }
       ]
     }
   ]
 }
-

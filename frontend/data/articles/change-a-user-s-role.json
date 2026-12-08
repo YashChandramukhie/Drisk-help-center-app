@@ -1,178 +1,217 @@
 {
-    "id":  "change-a-user-s-role",
-    "slug":  "change-a-user-s-role",
-    "collectionId":  "users-and-administration",
-    "type":  "instructional",
-    "title":  "Change a User’s Role",
-    "summary":  "This article explains how an authorised user can change another user’s role in DRisk.",
-    "keywords":  [
-                     "Change a User’s Role",
-                     "DRisk",
-                     "Users and Administration"
-                 ],
-    "version":  "0.1",
-    "status":  "review",
-    "relatedArticleIds":  [
-                              "understand-users-roles-permissions",
-                              "invite-edit-and-deactivate-users"
-                          ],
-    "relatedLinks":  [
-                         {
-                             "articleId":  "understand-users-roles-permissions",
-                             "label":  "AD-01 — Understand users, roles and permissions",
-                             "resolved":  true
-                         },
-                         {
-                             "articleId":  "invite-edit-and-deactivate-users",
-                             "label":  "AD-02 — Invite, edit and deactivate users",
-                             "resolved":  true
-                         }
-                     ],
-    "contentOwner":  "To be assigned",
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "This article explains how an authorised user can change another user’s role in DRisk."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Changing a role may increase or reduce the user’s access to modules, records and administrative functions. Role changes should therefore be reviewed carefully."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "applies-to",
-                         "title":  "Applies to,",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Users authorised to change role assignments through User Management."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "before-you-start",
-                         "title":  "Before you start",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Confirm that:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "You have permission to manage user roles.",
-                                                          "You have obtained any approval required by your organisation’s access-management process.",
-                                                          "The new role is appropriate for the user’s responsibilities.",
-                                                          "Any required separation of duties has been considered.",
-                                                          "The role already exists in DRisk."
-                                                      ]
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "change-a-user-s-role",
-                         "title":  "Change a user’s role",
-                         "blocks":  [
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Open User Management.",
-                                                          "Select Users.",
-                                                          "Locate and open the required user. Check their name and email address to confirm that you have selected the correct account.",
-                                                          "Find the user’s current role.",
-                                                          "Select Change role or Edit.",
-                                                          "Select the new role.",
-                                                          "Confirm that the selected role provides the access agreed for the user’s responsibilities. Refer to the role’s permission configuration where available.",
-                                                          "Save or confirm the change.",
-                                                          "Verify that the new role appears in the user record."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After saving, confirm that the role assignment has been updated. Follow any instructions displayed by DRisk."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "review-the-access-change",
-                         "title":  "Review the access change",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "After changing the role:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Confirm that the intended role assignment is displayed.",
-                                                          "Ask the user to confirm that they can access the areas needed for their responsibilities.",
-                                                          "Verify that access no longer authorised has been removed, using your organisation’s approved access-review process.",
-                                                          "Check whether existing tasks, ownerships and approval responsibilities remain appropriate.",
-                                                          "Record the reason for the change and its approval reference in the appropriate organisational record, where required."
-                                                      ]
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "the-required-role-is-unavailable",
-                         "title":  "The required role is unavailable",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Confirm that the role exists and that you are authorised to assign it. Contact your organisation’s DRisk administrator if it remains unavailable."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "the-user-still-has-previous-access",
-                         "title":  "The user still has previous access",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Confirm that the change was saved and review the user’s current role assignments. If access differs from what is expected, contact your organisation’s DRisk administrator and explain which access remains available."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "the-user-loses-access-to-required-records",
-                         "title":  "The user loses access to required records",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Review the selected role against the user’s approved responsibilities. Ask an authorised administrator to investigate any missing access before making further permission changes."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "the-role-cannot-be-changed",
-                         "title":  "The role cannot be changed",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Read any message displayed and confirm that you have permission to change the user’s role. If the action remains unavailable or fails, contact your organisation’s DRisk administrator."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "next-steps",
-                         "title":  "Next steps",
-                         "blocks":  [
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Inform the user of the access change.",
-                                                          "Confirm that the user can complete assigned responsibilities.",
-                                                          "Reassign tasks or approvals if necessary.",
-                                                          "Review role assignments periodically."
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "change-a-user-s-role",
+  "slug": "change-a-user-s-role",
+  "collectionId": "users-and-administration",
+  "type": "instructional",
+  "title": "Change a User’s Role",
+  "summary": "Authorised users can update another user’s role assignment through User Management.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "understand-users-roles-permissions",
+    "invite-edit-and-deactivate-users",
+    "track-open-and-overdue-tasks"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Authorised users can update another user’s role assignment through User Management."
+        },
+        {
+          "type": "paragraph",
+          "text": "A role change may increase or reduce access to DRisk functions. Review the selected role against the user’s responsibilities before saving."
+        },
+        {
+          "type": "paragraph",
+          "text": "Changing access and reassigning work are separate activities. After changing a role, check whether existing ownerships, tasks and approval responsibilities remain appropriate."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm that:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "You have permission to manage user role assignments.",
+            "You have identified the correct account.",
+            "The required role already exists.",
+            "You understand the access associated with that role.",
+            "You have obtained any approval required by your organisation.",
+            "Any required separation between submission and approval responsibilities has been considered."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "1. Locate the user"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Expand User Management and open Users.",
+            "Locate the person whose role needs to change.",
+            "Check their name and email address to confirm that you have selected the correct account.",
+            "Open the available editing action for that user."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "2. Update the role assignment"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the user’s current role assignment.",
+            "Select the role required for their agreed responsibilities.",
+            "Check the role’s permission configuration where available. Do not rely on the role name alone to determine its access.",
+            "Review the change carefully, including any access the user should no longer retain.",
+            "Save the change and read any confirmation or validation message displayed.",
+            "Confirm that the updated role assignment appears in the user record."
+          ]
+        },
+        {
+          "type": "caption",
+          "text": "Review the selected role against the user’s responsibilities before saving"
+        },
+        {
+          "type": "heading",
+          "text": "3. Review the resulting access"
+        },
+        {
+          "type": "paragraph",
+          "text": "After saving:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Ask the user to confirm that they can access the areas needed for their work.",
+            "Verify that access no longer authorised has been removed, following your organisation’s access-review process.",
+            "Review existing tasks, record ownerships and approval responsibilities.",
+            "Arrange reassignment where necessary.",
+            "Record the reason for the change and any approval reference in the appropriate organisational record, where required."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not assume that changing a role automatically transfers ownership or reassigns outstanding work."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The user record displays the intended role assignment, and the resulting access has been checked against the user’s agreed responsibilities."
+        },
+        {
+          "type": "paragraph",
+          "text": "Any necessary changes to assigned work are handled separately."
+        },
+        {
+          "type": "heading",
+          "text": "Common problems"
+        },
+        {
+          "type": "heading",
+          "text": "The required role is unavailable",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm that the role exists and that you are authorised to assign it. Contact your organisation’s DRisk administrator if it remains unavailable."
+        },
+        {
+          "type": "heading",
+          "text": "The role change cannot be saved",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Read any validation message and check the required fields. Confirm that you have permission to update the account."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the action fails, reopen the record to check whether the change was saved before trying again."
+        },
+        {
+          "type": "heading",
+          "text": "The user still has access they should no longer have",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm that the intended role assignment was saved. Ask an authorised administrator to review the account’s role assignments and associated permissions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Report the specific module, record or action that remains accessible."
+        },
+        {
+          "type": "heading",
+          "text": "The user cannot access required work",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Check the selected role against the user’s agreed responsibilities."
+        },
+        {
+          "type": "paragraph",
+          "text": "An unavailable action may relate to permissions, the record’s current state or its workflow stage. Ask the responsible administrator or record owner to investigate before making further access changes."
+        },
+        {
+          "type": "heading",
+          "text": "Existing tasks still show the same owner",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Review task ownership separately from role permissions. Reassign work where required by your organisation’s process."
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Inform the user that their role assignment has changed.",
+            "Confirm that they can complete their assigned responsibilities.",
+            "Follow up on any access differences or outstanding reassignment.",
+            "Review access again when their responsibilities change."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "AD-01 — Understand users, roles and permissions",
+              "articleId": "understand-users-roles-permissions"
+            },
+            {
+              "text": "AD-02 — Invite, edit and deactivate users",
+              "articleId": "invite-edit-and-deactivate-users"
+            },
+            {
+              "text": "TW-03 — Track open and overdue tasks",
+              "articleId": "track-open-and-overdue-tasks"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

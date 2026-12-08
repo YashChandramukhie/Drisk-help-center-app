@@ -1,0 +1,292 @@
+{
+  "id": "link-vendor-findings-to-a-jira-or-servicenow-ticket",
+  "slug": "link-vendor-findings-to-a-jira-or-servicenow-ticket",
+  "collectionId": "third-party-risk-management",
+  "type": "instructional",
+  "title": "Review vendor remediation tasks and ticket sync status",
+  "summary": "Use a vendor’s Findings and Remediation Tasks tabs to review issues, follow-up work and available synchronisation information.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "tprm-overview",
+    "understand-vendor-risk-scores",
+    "connect-jira",
+    "connect-servicenow"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use a vendor’s Findings and Remediation Tasks tabs to review issues, follow-up work and available synchronisation information."
+        },
+        {
+          "type": "paragraph",
+          "text": "A remediation task can display its source finding, internal board reference, external task information and sync history."
+        },
+        {
+          "type": "paragraph",
+          "text": "This article explains how to inspect those records. An internal board task does not, by itself, confirm that a Jira or ServiceNow ticket exists."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "You have access to the vendor’s findings and remediation tasks.",
+            "You know which issue or task you want to review.",
+            "You understand the action required and who is responsible for it."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "1. Review the vendor’s findings"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open TPRM → Vendor Registry.",
+            "Select the relevant Vendor ID.",
+            "Open Findings.",
+            "Review the finding’s title, source, severity, status, owner and due date."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A finding may display Remediation Created. Check the corresponding remediation task to understand the follow-up work."
+        },
+        {
+          "type": "caption",
+          "text": "Review vendor findings and identify those with remediation recorded"
+        },
+        {
+          "type": "heading",
+          "text": "2. Open the remediation task"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Select Remediation Tasks.",
+            "Find the relevant task.",
+            "Review its Source, Priority, Status, Owner and Due Date.",
+            "Select the task’s title to open Remediation Task."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The demonstrated list contains tasks with sources Manual and Vendor Finding. Check the source rather than assuming every task originated from a finding."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the task details, review:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Description and evidence requirement.",
+            "Owner and reporter.",
+            "Due date.",
+            "Source and finding reference.",
+            "Current status and any closure date."
+          ]
+        },
+        {
+          "type": "caption",
+          "text": "Open a remediation task to review its details and tracking information"
+        },
+        {
+          "type": "heading",
+          "text": "3. Inspect internal and external tracking"
+        },
+        {
+          "type": "paragraph",
+          "text": "Locate the Sync section in the task details."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Internal Board Status",
+              "The displayed status of the internal board task."
+            ],
+            [
+              "Internal Board Task",
+              "The internal board reference or link."
+            ],
+            [
+              "Last Internal Sync",
+              "The displayed internal sync date."
+            ],
+            [
+              "External Provider",
+              "The recorded external provider, where present."
+            ],
+            [
+              "External Task",
+              "The recorded external task reference, where present."
+            ],
+            [
+              "External Status",
+              "The displayed external task status."
+            ],
+            [
+              "Last External Push",
+              "The recorded date of an outbound sync."
+            ],
+            [
+              "Last External Pull",
+              "The recorded date of an inbound sync."
+            ],
+            [
+              "Last Sync Status",
+              "The latest recorded sync result."
+            ],
+            [
+              "Last Sync Error",
+              "Any displayed sync error."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If External Provider or External Task displays NA, this view does not provide an external ticket reference. Do not treat the internal TPRM Remediation board link as a Jira or ServiceNow ticket."
+        },
+        {
+          "type": "caption",
+          "text": "Distinguish internal board tracking from external ticket information"
+        },
+        {
+          "type": "heading",
+          "text": "4. Review status and sync history"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Scroll down within Remediation Task.",
+            "Review Status History for recorded task events.",
+            "Review Sync History, including the date, direction, provider, status and message.",
+            "Check whether each entry relates to the internal board or an external provider."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In the supplied example, the history records InternalPush with provider DRISK_TPRM, and a message confirming creation on the internal TPRM Remediation board. That entry demonstrates internal task creation; it does not establish external ticket creation."
+        },
+        {
+          "type": "caption",
+          "text": "Review recorded status changes and identify the destination of sync events"
+        },
+        {
+          "type": "heading",
+          "text": "5. Coordinate follow-up"
+        },
+        {
+          "type": "paragraph",
+          "text": "Check that the task has a clear owner, due date, description and evidence requirement."
+        },
+        {
+          "type": "paragraph",
+          "text": "The task details provide a Sync action. Before using it, confirm the intended external destination and integration configuration with the person responsible for the connection. Syncing may exchange changes with another system."
+        },
+        {
+          "type": "paragraph",
+          "text": "After an authorised sync, review the displayed result and history. Do not assume that selecting Sync guarantees successful ticket creation or an update."
+        },
+        {
+          "type": "paragraph",
+          "text": "Completing an external ticket should not be treated as proof that the vendor finding has been resolved. Review the outcome and supporting information through your organisation’s remediation process."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "You can identify the remediation task, distinguish internal tracking from external ticket information, and inspect the recorded status and sync history."
+        },
+        {
+          "type": "heading",
+          "text": "Common problems"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Issue",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "External Provider and External Task show NA.",
+              "Confirm whether an external destination has been configured for the task."
+            ],
+            [
+              "Only an internal board event appears in history.",
+              "Do not interpret it as an external sync. Check the provider and message for each event."
+            ],
+            [
+              "A sync error is displayed.",
+              "Record Last Sync Error and the relevant history entry for investigation."
+            ],
+            [
+              "It is unclear whether a sync succeeded.",
+              "Check the recorded result and destination system before retrying, to avoid duplicate work."
+            ],
+            [
+              "The finding and task have different statuses.",
+              "Review both records. They represent separate stages of issue and remediation tracking."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "TP-01 — TPRM overview",
+              "articleId": "tprm-overview"
+            },
+            {
+              "text": "TP-04 — Understand vendor risk scores",
+              "articleId": "understand-vendor-risk-scores"
+            },
+            {
+              "text": "IN-01 — Connect Jira",
+              "articleId": "connect-jira"
+            },
+            {
+              "text": "IN-02 — Connect ServiceNow",
+              "articleId": "connect-servicenow"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "[VERIFY BEFORE PUBLICATION: Whether DRisk supports creating external work items, linking existing items, or both. Confirm availability separately for Jira and ServiceNow.]",
+    "[VERIFY: Supported finding types, permissions, and destination record types.]",
+    "Navigate to [VERIFY: findings location].",
+    "Select [VERIFY: external-ticket action].",
+    "Select [VERIFY: create-external-item action].",
+    "Select [VERIFY: link-existing-item action].",
+    "[VERIFY: Field mappings, attachment handling, duplicate prevention, and whether one finding can have multiple linked items.]",
+    "[VERIFY: Status mapping, synchronisation direction, refresh timing, and handling of deleted or inaccessible external items.]"
+  ]
+}

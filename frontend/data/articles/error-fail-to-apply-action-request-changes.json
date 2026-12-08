@@ -1,0 +1,209 @@
+{
+  "id": "error-fail-to-apply-action-request-changes",
+  "slug": "error-fail-to-apply-action-request-changes",
+  "collectionId": "troubleshooting-and-known-issues",
+  "type": "troubleshooting",
+  "title": "Error: “Fail to apply action ‘Request Changes’”",
+  "summary": "You select Request Changes, but DRisk displays:",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "approval-card-shows-the-wrong-description"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Problem",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You select Request Changes, but DRisk displays:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fail to apply action ‘Request Changes’"
+        },
+        {
+          "type": "paragraph",
+          "text": "The message alone does not identify the cause or confirm whether the request was recorded. Check the outcome before trying again."
+        },
+        {
+          "type": "heading",
+          "text": "1. Record the error"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before leaving the screen, note:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The task, source record and workflow identifiers, where available.",
+            "The exact error message.",
+            "The approximate time and timezone.",
+            "Whether you entered feedback."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep a screenshot if permitted. Save a separate copy of any feedback you may need again."
+        },
+        {
+          "type": "heading",
+          "text": "2. Check whether the request was recorded"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Reopen the affected item through the normal navigation.",
+            "Check its current workflow status.",
+            "Review any available workflow history, decision details or recorded feedback.",
+            "Check whether another reviewer has already acted on the submission."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If you cannot find the item in My Tasks, check both Pending and Completed, with the search field cleared."
+        },
+        {
+          "type": "paragraph",
+          "text": "An item disappearing from the pending list does not, by itself, confirm that your request succeeded."
+        },
+        {
+          "type": "heading",
+          "text": "3. Review the action’s requirements"
+        },
+        {
+          "type": "paragraph",
+          "text": "Check that:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "You are viewing the intended submission.",
+            "Your account is authorised to request changes.",
+            "The submission is still awaiting an action you can perform.",
+            "Any required feedback or justification has been completed.",
+            "No validation message remains on the form."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These are investigation checks, not confirmed causes of this error."
+        },
+        {
+          "type": "heading",
+          "text": "4. Decide whether to retry"
+        },
+        {
+          "type": "paragraph",
+          "text": "If the history shows that the request was recorded, do not repeat it."
+        },
+        {
+          "type": "paragraph",
+          "text": "If it clearly remains unrecorded and the action is still available, resolve any visible validation requirements before retrying."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the result is unclear, contact your administrator or support contact before another attempt."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not select Approve or Reject merely to bypass the error. Those actions record different decisions."
+        },
+        {
+          "type": "heading",
+          "text": "5. Report an unresolved error"
+        },
+        {
+          "type": "paragraph",
+          "text": "Provide the following information:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Detail",
+            "What to include"
+          ],
+          "rows": [
+            [
+              "Affected record",
+              "Task, source record and workflow identifiers, where available."
+            ],
+            [
+              "Steps taken",
+              "How you opened the submission and selected Request Changes."
+            ],
+            [
+              "Error",
+              "The exact message and a sanitised screenshot, if available."
+            ],
+            [
+              "Status",
+              "The status before the attempt and the status observed afterwards."
+            ],
+            [
+              "Feedback",
+              "Whether feedback was entered and whether it appears in the record."
+            ],
+            [
+              "Account context",
+              "Your role, without credentials."
+            ],
+            [
+              "Timing",
+              "The occurrence time and timezone."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If feedback must be communicated separately, coordinate with the responsible reviewer. A separate message does not replace the formal workflow decision."
+        },
+        {
+          "type": "heading",
+          "text": "Workaround and resolution"
+        },
+        {
+          "type": "paragraph",
+          "text": "No specific workaround or confirmed cause is established in this article."
+        },
+        {
+          "type": "paragraph",
+          "text": "Your administrator or support contact should verify whether the action was recorded and identify the appropriate recovery step. Do not assume that refreshing, resubmitting or changing the workflow will resolve the issue."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The request for changes is either confirmed as recorded against the intended submission, or sufficient information is provided for investigation."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "KI-01 — Approval card shows the wrong description",
+              "articleId": "approval-card-shows-the-wrong-description"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "[VERIFY: Exact message, affected workflow, record types, and conditions under which the error occurs.]",
+    "If the result remains unclear, contact [VERIFY: approved support channel].",
+    "[VERIFY: Available history fields and the expected status after a successful request.]",
+    "[VERIFY: Current defect status, affected releases, approved workaround, and fix availability.]",
+    "[VERIFY: Exact successful behaviour and any notification generated.]",
+    "[VERIFY: Which approval workflows these references apply to.]"
+  ]
+}

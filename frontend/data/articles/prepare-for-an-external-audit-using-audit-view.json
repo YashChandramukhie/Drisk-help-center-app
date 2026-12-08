@@ -1,0 +1,312 @@
+{
+  "id": "prepare-for-an-external-audit-using-audit-view",
+  "slug": "prepare-for-an-external-audit-using-audit-view",
+  "collectionId": "audit-management",
+  "type": "instructional",
+  "title": "Plan an audit",
+  "summary": "An audit plan defines what will be reviewed, the requirements used for assessment, who is responsible and when the work will take place.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "review-compliance-readiness",
+    "view-and-select-compliance-framework",
+    "understand-framework-requirements",
+    "upload-and-link-evidence",
+    "find-controls-with-missing-evidence"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An audit plan defines what will be reviewed, the requirements used for assessment, who is responsible and when the work will take place."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use this guide to organise the audit scope, responsibilities, supporting records and preparation activities before the audit begins."
+        },
+        {
+          "type": "paragraph",
+          "text": "Recording an audit plan does not, by itself, grant external auditor access or confirm compliance readiness."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Understand the purpose of the audit.",
+            "Know the relevant framework, standard or internal requirements.",
+            "Have identified the person responsible for coordinating the audit.",
+            "Know your organisation’s audit-planning and approval requirements.",
+            "Have access to the DRisk records needed for preparation."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "1. Define the audit purpose and scope"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Confirm why the audit is being conducted.",
+            "Identify whether it is an internal or external audit.",
+            "Agree which business units, locations, processes or services will be reviewed.",
+            "Identify the framework, version and other requirements that apply.",
+            "Record any exclusions and their reasons.",
+            "Agree the period covered by the audit."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Distinguish the review period from the audit dates. The review period identifies the records and activities being assessed; the audit dates identify when the assessment will take place."
+        },
+        {
+          "type": "heading",
+          "text": "2. Assign responsibilities"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Identify the person responsible for coordinating the audit.",
+            "Confirm who will perform the audit.",
+            "Identify the people responsible for supplying records and answering questions.",
+            "Agree who will review the plan and receive the audit results.",
+            "Confirm how questions, delays and findings will be communicated."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider any independence or separation-of-duties requirements that apply to your organisation."
+        },
+        {
+          "type": "heading",
+          "text": "3. Agree the schedule"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Set the proposed audit start and end dates.",
+            "Agree preparation deadlines with the relevant teams.",
+            "Schedule interviews, walkthroughs or document reviews as needed.",
+            "Allow time to investigate missing information.",
+            "Agree how changes to the schedule will be communicated."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Check that the required people and supporting records will be available."
+        },
+        {
+          "type": "heading",
+          "text": "4. Review the relevant records in DRisk"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Open the framework relevant to the audit.",
+            "Review the controls within the agreed scope.",
+            "Check their compliance statuses, approval statuses and supporting documents separately.",
+            "Identify missing evidence, incomplete evaluations and outstanding actions.",
+            "Review other relevant records, such as risks, policies or previous findings, where accessible."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow AU-01 — Review Compliance Readiness for the detailed readiness review.",
+          "links": [
+            {
+              "start": 7,
+              "end": 12,
+              "href": "/articles/review-compliance-readiness/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not treat an attached document or an approved control as sufficient evidence of readiness without reviewing its relevance and content."
+        },
+        {
+          "type": "heading",
+          "text": "5. Record the plan and preparation actions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Record the following through your organisation’s agreed audit-planning process:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Planning item",
+            "Information to record"
+          ],
+          "rows": [
+            [
+              "Audit identification",
+              "A clear name and purpose."
+            ],
+            [
+              "Scope and criteria",
+              "Areas included, exclusions, applicable framework and version."
+            ],
+            [
+              "Timing",
+              "Review period, audit dates and preparation deadlines."
+            ],
+            [
+              "Responsibilities",
+              "Coordinator, auditors and supporting contacts."
+            ],
+            [
+              "Required records",
+              "Controls, evidence, policies and other material to review."
+            ],
+            [
+              "Outstanding preparation",
+              "Gaps, responsible people and agreed deadlines."
+            ],
+            [
+              "Communication",
+              "How requests, changes and results will be shared."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Where your organisation records plans in Audit Management, use the available fields and check the saved record."
+        },
+        {
+          "type": "paragraph",
+          "text": "This checklist describes planning information; individual fields and labels may differ in the interface."
+        },
+        {
+          "type": "heading",
+          "text": "6. Confirm the plan before the audit begins"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the scope, criteria and schedule with the relevant people.",
+            "Confirm responsibilities and availability.",
+            "Check that required documents can be accessed by authorised participants.",
+            "Document unresolved gaps and agree how they will be handled.",
+            "Obtain any approval required by your organisation.",
+            "Communicate the agreed plan and track subsequent changes."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For external audits, confirm the authorised access or document-sharing arrangement separately."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The audit has an agreed purpose, scope, criteria, schedule and set of responsibilities."
+        },
+        {
+          "type": "paragraph",
+          "text": "Required records and outstanding preparation actions have been identified, with clear ownership and deadlines."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "The scope is unclear",
+              "Agree the included areas, exclusions and review period before proceeding."
+            ],
+            [
+              "The required framework is unavailable",
+              "Check the framework and version with your compliance administrator."
+            ],
+            [
+              "Evidence is missing",
+              "Identify the required records and follow EV-01 to attach supporting evidence to controls."
+            ],
+            [
+              "Supporting documents cover the wrong period",
+              "Obtain records appropriate to the agreed review period."
+            ],
+            [
+              "Required participants are unavailable",
+              "Agree revised dates or suitable alternative contacts."
+            ],
+            [
+              "Preparation cannot be completed before the audit",
+              "Record the gaps and discuss their effect on the plan with the audit coordinator."
+            ],
+            [
+              "Audit-planning fields or actions are unavailable",
+              "Confirm the recording process and your access with the responsible administrator."
+            ],
+            [
+              "The scope or dates change",
+              "Update the plan and communicate the changes to affected participants."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Complete the agreed preparation actions and review readiness before the audit starts."
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm how audit requests, findings and follow-up work will be recorded and managed."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "AU-01 — Review Compliance Readiness",
+              "articleId": "review-compliance-readiness"
+            },
+            {
+              "text": "FW-01 — View and select a compliance framework",
+              "articleId": "view-and-select-compliance-framework"
+            },
+            {
+              "text": "FW-05 — Understand framework requirements",
+              "articleId": "understand-framework-requirements"
+            },
+            {
+              "text": "EV-01 — Upload evidence in Folderize and link it to controls",
+              "articleId": "upload-and-link-evidence"
+            },
+            {
+              "text": "EV-03 — Find controls with missing evidence",
+              "articleId": "find-controls-with-missing-evidence"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

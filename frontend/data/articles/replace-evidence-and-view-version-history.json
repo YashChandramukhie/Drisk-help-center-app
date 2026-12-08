@@ -1,0 +1,162 @@
+{
+    "id":  "replace-evidence-and-view-version-history",
+    "slug":  "replace-evidence-and-view-version-history",
+    "collectionId":  "evidence",
+    "type":  "instructional",
+    "title":  "Replace evidence and view version history",
+    "summary":  "Use this guide when an existing evidence item needs an updated file, such as a corrected record or a revised document.",
+    "keywords":  [
+
+                 ],
+    "status":  "hold",
+    "relatedArticleIds":  [
+
+                          ],
+    "contentOwner":  null,
+    "lastReviewedDate":  null,
+    "sections":  [
+                     {
+                         "id":  "overview",
+                         "title":  "Overview",
+                         "blocks":  [
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Use this guide when an existing evidence item needs an updated file, such as a corrected record or a revised document."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "First decide whether the file updates the same evidence item or represents a separate activity or reporting period. For example, correcting an existing access-review record may be an update, while the next quarterâ€™s review may need its own evidence item."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY BEFORE PUBLICATION: Availability of evidence replacement and version history, including how earlier files are retained.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Before you begin",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Make sure that:"
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "You can access the existing evidence item.",
+                                                          "You have permission to update it.",
+                                                          "You have checked the replacement file and the reason for the update.",
+                                                          "You understand which controls currently rely on the evidence."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Update permissions and whether the interface displays linked controls.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Replace the evidence file",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open Folderize and locate the existing evidence item.",
+                                                          "Check the file name and identifying information to confirm that you have selected the correct item.",
+                                                          "Open [VERIFY: evidence details or actions menu].",
+                                                          "Select [VERIFY: replace-file or upload-new-version action].",
+                                                          "Choose the updated file.",
+                                                          "Complete any required fields. If the platform provides a change-description field, explain the reason for the update.",
+                                                          "Confirm the update using [VERIFY: save/replace action].",
+                                                          "Open or download the current file to check that the intended update was saved.",
+                                                          "Check the relevant control records to confirm the evidence relationship after the update."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT EV-02-A: Existing evidence item and verified replacement action.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT EV-02-B: Replacement form using a demonstration file.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "View version history",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "Open the evidence item.",
+                                                          "Select [VERIFY: version-history location or action].",
+                                                          "Review the versions and the information displayed for each entry.",
+                                                          "Select a previous entry to [VERIFY: supported action, such as viewing details or downloading that version]."
+                                                      ]
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Which details are recordedâ€”for example, version identifier, uploader, timestamp, and change description. Confirm whether previous versions can be viewed, downloaded, or restored before documenting those actions.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "[SCREENSHOT EV-02-C: Version history showing only the fields available in the live product.]",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Expected result",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The intended file is available as the current evidence, and the supported history view allows you to inspect earlier versions."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "[VERIFY: Whether control links follow the latest version or remain associated with a particular version. State the confirmed behaviour here before publication.]"
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Common problems",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "There is no replacement action.Check your permissions. If the feature is unavailable, ask the administrator or support team for the approved update method."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The history is empty or unavailable.Confirm whether the item has previous versions and whether your account can access them."
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "The update is missing from a linked control.Check the saved evidence item and the relationship shown on the control. Record the issue if they do not match the confirmed version-linking behaviour."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Important note",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "paragraph",
+                                            "text":  "Do not delete an existing evidence item simply to upload an updated file unless this is the approved process. Deletion may affect evidence availability and existing relationships."
+                                        },
+                                        {
+                                            "type":  "heading",
+                                            "text":  "Related articles",
+                                            "level":  3
+                                        },
+                                        {
+                                            "type":  "bullet-list",
+                                            "items":  [
+                                                          "EV-01 â€” Upload evidence in Folderize and link it to controls",
+                                                          "EV-03 â€” Find controls with missing evidence"
+                                                      ]
+                                        }
+                                    ]
+                     }
+                 ]
+}

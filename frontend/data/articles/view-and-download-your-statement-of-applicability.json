@@ -1,0 +1,279 @@
+{
+  "id": "view-and-download-your-statement-of-applicability",
+  "slug": "view-and-download-your-statement-of-applicability",
+  "collectionId": "frameworks-scoping-and-controls",
+  "type": "instructional",
+  "title": "View and Download Your Statement of Applicability",
+  "summary": "Use View SOA to review the applicability and implementation information recorded for a framework. Select Download Excel to export the Statement of Applicability information.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "view-and-select-compliance-framework",
+    "define-your-compliance-scope",
+    "mark-a-control-not-applicable-and-record-the-justification",
+    "understand-framework-requirements"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use View SOA to review the applicability and implementation information recorded for a framework. Select Download Excel to export the Statement of Applicability information."
+        },
+        {
+          "type": "paragraph",
+          "text": "This guide uses the demonstrated ISO/IEC 27001:2022 view. Check the content and available actions for the framework you select."
+        },
+        {
+          "type": "paragraph",
+          "text": "The exported information depends on the records maintained in DRisk. Review those records before using the workbook for audit or external sharing."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Can access the required framework.",
+            "Have confirmed its name and version.",
+            "Understand your organisation’s agreed scope.",
+            "Have permission to view and download the information."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Before treating the export as a reviewed document, confirm that the responsible owners have checked its applicability decisions, justifications and implementation information."
+        },
+        {
+          "type": "heading",
+          "text": "1. Open the Statement of Applicability"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Open the required framework.",
+            "Select View SOA.",
+            "Confirm that the page relates to the intended framework."
+          ]
+        },
+        {
+          "type": "caption",
+          "text": "Open View SOA from the selected framework"
+        },
+        {
+          "type": "heading",
+          "text": "2. Review the overview"
+        },
+        {
+          "type": "paragraph",
+          "text": "The demonstrated view displays these summary cards:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Controls",
+            "Applicable",
+            "Not Applicable",
+            "Implemented",
+            "Partial",
+            "Gaps"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the summaries as an overview, then inspect individual controls."
+        },
+        {
+          "type": "paragraph",
+          "text": "A zero or blank value does not establish that all assessments are complete or that no gaps exist."
+        },
+        {
+          "type": "heading",
+          "text": "3. Review the control entries"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Locate the relevant control group.",
+            "Review the control references and names.",
+            "Check the Applicable, Status and Docs columns.",
+            "Expand an entry to inspect Justification, Document Reference and Remarks.",
+            "Use Expand all where needed."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm that:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Applicability decisions reflect the agreed scope.",
+            "Justifications explain the recorded decisions.",
+            "Implementation information is current.",
+            "Supporting documents are available where required."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A blank applicability value is not a Not Applicable decision."
+        },
+        {
+          "type": "paragraph",
+          "text": "Arrange for incomplete or incorrect underlying records to be corrected before relying on the export."
+        },
+        {
+          "type": "caption",
+          "text": "Review applicability, status, justification and supporting references for each control"
+        },
+        {
+          "type": "heading",
+          "text": "4. Download the workbook"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Select Download Excel.",
+            "Follow any browser download prompts.",
+            "Open the workbook in a compatible spreadsheet application.",
+            "Confirm that it relates to the intended framework.",
+            "Check the exported information against the records reviewed.",
+            "Save it in an approved organisational location."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Downloading does not approve the document. Follow your organisation’s review and document-control procedures before sharing or submitting it."
+        },
+        {
+          "type": "caption",
+          "text": "Select Download Excel to export the recorded SoA information"
+        },
+        {
+          "type": "heading",
+          "text": "5. Distinguish evaluation from viewing and downloading"
+        },
+        {
+          "type": "paragraph",
+          "text": "Evaluate SOA is a separate action. Its evaluation options can update applicability information and justifications."
+        },
+        {
+          "type": "paragraph",
+          "text": "Viewing or downloading the SoA does not require you to run an evaluation first."
+        },
+        {
+          "type": "paragraph",
+          "text": "Before running an evaluation:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the selected update mode and any displayed explanation.",
+            "Follow your organisation’s process for changing applicability information.",
+            "Check the resulting changes before relying on them."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An evaluation does not constitute organisational approval."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "You have reviewed the framework’s recorded applicability information and downloaded an Excel workbook."
+        },
+        {
+          "type": "paragraph",
+          "text": "The export has been checked against the intended framework and underlying records. Any outstanding corrections or organisational approvals remain separate."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "View SOA is unavailable",
+              "Confirm the selected framework and your access. Ask your administrator which applicability view is supported."
+            ],
+            [
+              "Decisions or justifications are missing",
+              "Ask the responsible owner to complete the underlying records, then reopen View SOA."
+            ],
+            [
+              "Summary values are zero or blank",
+              "Inspect individual entries before drawing conclusions about applicability or gaps."
+            ],
+            [
+              "Information appears outdated",
+              "Check the underlying records and download a fresh workbook after corrections are saved."
+            ],
+            [
+              "The download does not start",
+              "Check browser download notifications and any displayed error."
+            ],
+            [
+              "The workbook is incomplete or unreadable",
+              "Confirm the download completed and use a compatible application. Report missing entries or incorrect values."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Complete the required review and approval process, retain the reviewed workbook and share it through authorised channels."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the SoA again when scope, applicability or implementation information changes."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "FW-01 — View and select a compliance framework",
+              "articleId": "view-and-select-compliance-framework"
+            },
+            {
+              "text": "FW-02 — Define your compliance scope",
+              "articleId": "define-your-compliance-scope"
+            },
+            {
+              "text": "FW-04 — Mark a control Not Applicable and record the justification",
+              "articleId": "mark-a-control-not-applicable-and-record-the-justification"
+            },
+            {
+              "text": "FW-05 — Understand framework requirements",
+              "articleId": "understand-framework-requirements"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

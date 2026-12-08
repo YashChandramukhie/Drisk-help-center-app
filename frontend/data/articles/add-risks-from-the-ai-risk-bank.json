@@ -1,0 +1,293 @@
+{
+  "id": "add-risks-from-the-ai-risk-bank",
+  "slug": "add-risks-from-the-ai-risk-bank",
+  "collectionId": "risk-management",
+  "type": "instructional",
+  "title": "Add risks from the Risk Bank",
+  "summary": "Import existing Risk Bank entries into a core process as starting points for risk identification.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "how-drisk-scores-risk",
+    "create-a-risk",
+    "choose-a-treatment-and-record-residual-risk",
+    "review-the-risk-register-and-heatmap"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Import existing Risk Bank entries into a core process as starting points for risk identification."
+        },
+        {
+          "type": "paragraph",
+          "text": "After importing, review each risk, complete its ownership and impact information, and follow the identification workflow."
+        },
+        {
+          "type": "paragraph",
+          "text": "Importing a risk does not complete its assessment or treatment."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Have permission to import risks from the Risk Bank.",
+            "Can access the relevant department and core process.",
+            "Have checked for similar risks already recorded.",
+            "Know who should own each risk and its potential consequences."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "1. Open the Risk Bank import window"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Risk Management → Risk Assessment & Treatment.",
+            "Open the relevant department.",
+            "Open the relevant sub-department, if applicable.",
+            "Open the core process being assessed.",
+            "On Risk Identification, select Import from Risk Bank."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Add Risk from Risk Bank window opens."
+        },
+        {
+          "type": "heading",
+          "text": "2. Find and select relevant entries"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Use Search by keyword to locate relevant entries.",
+            "Review the information displayed."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Column",
+            "What to review"
+          ],
+          "rows": [
+            [
+              "SI No",
+              "The Risk Bank entry’s identifier."
+            ],
+            [
+              "Risk Description",
+              "The event or exposure described."
+            ],
+            [
+              "CIA Impact",
+              "Whether confidentiality, integrity or availability is affected."
+            ],
+            [
+              "Affected Area",
+              "The associated business or operational areas."
+            ]
+          ]
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Select the checkboxes beside the entries you want to import.",
+            "Use pagination to review additional entries where needed. Selections are retained across pages.",
+            "Select Add Risk Identification."
+          ],
+          "start": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Entries already linked to the core process appear selected and cannot be selected again."
+        },
+        {
+          "type": "heading",
+          "text": "3. Check the imported records"
+        },
+        {
+          "type": "paragraph",
+          "text": "Locate the imported risks in the Risk List."
+        },
+        {
+          "type": "paragraph",
+          "text": "For a newly created risk, the import copies:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Risk Description.",
+            "CIA Impact selections."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It does not copy Affected Area, assign a Risk Owner or complete the Impact Description."
+        },
+        {
+          "type": "paragraph",
+          "text": "Newly imported risks begin in Identification Draft. Importing does not start identification approval."
+        },
+        {
+          "type": "paragraph",
+          "text": "If a risk with the same description already exists in the core process, DRisk links that record to the Risk Bank entry rather than creating another risk."
+        },
+        {
+          "type": "heading",
+          "text": "4. Complete each imported risk"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open the risk’s actions menu.",
+            "Select Edit risk identification.",
+            "Review the description and CIA selections.",
+            "Adjust the wording to reflect the core process’s circumstances.",
+            "Select the Risk Owner.",
+            "Complete the Impact Description.",
+            "Review the information before proceeding.",
+            "Select the action displayed:",
+            "Check the confirmation message and resulting status."
+          ],
+          "sublists": [
+            {
+              "after": 7,
+              "list": {
+                "type": "bullet-list",
+                "items": [
+                  "Submit for Approval when an active identification approval workflow is detected.",
+                  "Save otherwise."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The risk description has a maximum of 250 characters. The impact description has a maximum of 500 characters. Emojis are not accepted in either field."
+        },
+        {
+          "type": "heading",
+          "text": "5. Review the identification result"
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm that:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The risk applies to the intended core process.",
+            "Its description identifies a meaningful event or exposure.",
+            "Its impact description explains the potential consequences.",
+            "The CIA selections are appropriate.",
+            "The correct owner is assigned.",
+            "It does not unnecessarily duplicate another record.",
+            "Its status reflects the save or submission result."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Continue with assessment when identification is approved and the workflow allows."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The selected Risk Bank entries are linked to risks in the intended core process."
+        },
+        {
+          "type": "paragraph",
+          "text": "Newly imported records have been reviewed and completed, then saved or submitted through the applicable identification workflow."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Import from Risk Bank is unavailable",
+              "Ask your administrator to check your permissions and access to the core process."
+            ],
+            [
+              "An entry is selected and disabled",
+              "It is already linked to the core process. Review the existing risk."
+            ],
+            [
+              "No additional risk appears after import",
+              "Check whether a risk with the same description already existed and was linked to the entry."
+            ],
+            [
+              "An imported risk remains in Identification Draft",
+              "Complete the owner and impact description, then save or submit it."
+            ],
+            [
+              "The import reports an error",
+              "Check the Risk List before retrying; the import may already have succeeded."
+            ],
+            [
+              "No suitable entry is available",
+              "Follow the manual risk-creation process to describe the actual exposure."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Assess the identified risks using your organisation’s criteria, then record the appropriate treatment and follow-up actions."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "RM-01 — How DRisk scores risk",
+              "articleId": "how-drisk-scores-risk"
+            },
+            {
+              "text": "RM-02 — Create a risk",
+              "articleId": "create-a-risk"
+            },
+            {
+              "text": "RM-04 — Choose a treatment and record residual risk",
+              "articleId": "choose-a-treatment-and-record-residual-risk"
+            },
+            {
+              "text": "RM-05 — Review the risk register and heatmap",
+              "articleId": "review-the-risk-register-and-heatmap"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

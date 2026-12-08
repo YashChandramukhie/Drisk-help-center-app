@@ -2,36 +2,20 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import type { HelpCentreArticle } from "../lib/content";
+import type { toSearchArticle } from "../lib/article-links";
 
-function articleText(article: HelpCentreArticle): string {
-  return (article.sections ?? [])
-    .flatMap((section) => section.blocks)
-    .map((block) => {
-      if (block.type === "ordered-list" || block.type === "bullet-list") {
-        return block.items.join(" ");
-      }
-      if (block.type === "table") {
-        return block.rows.flat().join(" ");
-      }
-      return block.type === "image" ? `${block.alt} ${block.caption ?? ""}` : block.text;
-    })
-    .join(" ");
-}
-
-export function SearchBar({ articles, showDrafts }: { articles: HelpCentreArticle[]; showDrafts: boolean }) {
+export function SearchBar({ articles, showDrafts }: { articles: ReturnType<typeof toSearchArticle>[]; showDrafts: boolean }) {
   const [query, setQuery] = useState("");
   const normalizedQuery = query.trim().toLowerCase();
   const results = useMemo(() => {
     if (!normalizedQuery) return [];
 
-    return articles.filter((article) =>
-      [article.title, article.summary, article.keywords.join(" "), articleText(article)]
-        .join(" ")
-        .toLowerCase()
-        .includes(normalizedQuery),
-    );
-  }, [articles, normalizedQuery]);
+    const searchableArticles = showDrafts
+      ? articles
+      : articles.filter((article) => article.status === "published");
+
+    return searchableArticles.filter(({ searchText }) => searchText.includes(normalizedQuery));
+  }, [articles, normalizedQuery, showDrafts]);
 
   return (
     <div className="relative w-full md:w-80 lg:w-96">
@@ -59,7 +43,7 @@ export function SearchBar({ articles, showDrafts }: { articles: HelpCentreArticl
           {results.length > 0 ? (
             <ul aria-label="Search results" className="max-h-80 overflow-y-auto">
               {results.map((article) => (
-                <li key={article.id}>
+                <li key={article.slug}>
                   <Link
                     href={`/articles/${article.slug}`}
                     onClick={() => setQuery("")}

@@ -3,50 +3,373 @@
   "slug": "create-customer-defined-control",
   "collectionId": "frameworks-scoping-and-controls",
   "type": "instructional",
-  "title": "Create a customer-defined control",
-  "summary": "A draft guide for documenting a control defined by an organisation rather than supplied as part of a confirmed framework.",
-  "keywords": [
-    "control",
-    "customer-defined",
-    "custom control",
-    "controls"
-  ],
-  "version": "0.1",
-  "status": "draft",
+  "title": "Create a Customer-Defined Control",
+  "summary": "Create a customer-defined control to describe an activity your organisation performs to address a requirement, risk or internal process.",
+  "keywords": [],
+  "status": "published",
   "relatedArticleIds": [
+    "mark-a-control-not-applicable-and-record-the-justification",
     "understand-framework-requirements",
-    "map-controls-to-requirements",
+    "submit-approve-or-request-changes-to-a-control",
+    "link-a-policy-to-controls",
     "upload-and-link-evidence"
   ],
   "contentOwner": "To be assigned",
   "lastReviewedDate": null,
   "sections": [
     {
-      "id": "purpose",
-      "title": "Purpose",
+      "id": "overview",
+      "title": "Overview",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A customer-defined control can document an organisation-specific measure that is important to its compliance programme. This sample does not prescribe the fields or workflow used by DRisk."
-        }
-      ]
-    },
-    {
-      "id": "steps",
-      "title": "Steps",
-      "blocks": [
+          "text": "Create a customer-defined control to describe an activity your organisation performs to address a requirement, risk or internal process."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where a framework supports organisation-defined controls, use a section’s Add control action. Custom frameworks can also provide a top-level Add Control action."
+        },
+        {
+          "type": "paragraph",
+          "text": "Save submits the control through the applicable control-approval process. Save Draft records a draft without submitting it for control approval. A separate exclusion workflow may still apply when Applicable is No."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Can access the intended framework and add controls.",
+            "Have identified the appropriate section, where applicable.",
+            "Have checked whether an equivalent control already exists.",
+            "Have prepared the control name, description and applicability decision."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Frameworks containing predefined catalogue controls may not allow additional controls."
+        },
+        {
+          "type": "heading",
+          "text": "1. Open Add Control"
+        },
         {
           "type": "ordered-list",
           "items": [
-            "Confirm that the organisation needs a control that is not already represented by an available control.",
-            "Define the outcome the control is intended to achieve.",
-            "Document the responsible owner, frequency, and evidence expectations according to your internal process.",
-            "Create the control using the approved DRisk workflow.",
-            "Review the saved control with the relevant compliance owner."
+            "Go to Compliance Management → Frameworks.",
+            "Open the required framework.",
+            "Locate the relevant section.",
+            "Select Add control."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For a custom framework, use the top-level Add Control action where available."
+        },
+        {
+          "type": "paragraph",
+          "text": "The form contains Base Details, SoA Details and Document Reference tabs."
+        },
+        {
+          "type": "caption",
+          "text": "Add the control under the section relevant to the activity"
+        },
+        {
+          "type": "heading",
+          "text": "2. Complete Base Details"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "What to enter or check"
+          ],
+          "rows": [
+            [
+              "Control Ref",
+              "Generated from the section code for organisation-defined controls in supported catalogue frameworks. In a custom framework, enter a reference unique across your organisation’s controls."
+            ],
+            [
+              "Control",
+              "Enter the control name. Required."
+            ],
+            [
+              "Description",
+              "Describe the activity in up to 300 characters. Optional."
+            ],
+            [
+              "Control Type",
+              "Select Internal or External according to your organisation’s classification. Required."
+            ],
+            [
+              "Frequency",
+              "Select an appropriate available frequency. Optional."
+            ],
+            [
+              "Category",
+              "Check the section or category. It is preselected and locked when adding under a catalogue framework’s section."
+            ],
+            [
+              "Status",
+              "Select the appropriate compliance status. If blank, the recorded status defaults to Not Evaluated."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Frequency, category and status options depend on the configured lookup data."
+        },
+        {
+          "type": "paragraph",
+          "text": "A useful description explains who performs the activity, what they do, how often it occurs and what evidence is retained."
+        },
+        {
+          "type": "paragraph",
+          "text": "Example:"
+        },
+        {
+          "type": "paragraph",
+          "text": "The IT Manager reviews administrator access quarterly, removes unnecessary access and retains the approved review record."
+        },
+        {
+          "type": "image",
+          "src": "/images/frameworks-scoping-and-controls/fw-08-02.png",
+          "width": 1919,
+          "height": 915,
+          "alt": "Add Control panel showing the Base Details fields for a new control",
+          "caption": "Enter the control information and check its reference and category"
+        },
+        {
+          "type": "heading",
+          "text": "3. Complete SoA Details"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open SoA Details.",
+            "Select Yes or No under Applicable.",
+            "Record the justification.",
+            "Complete the implementation information.",
+            "Add Remarks where useful."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "What to record"
+          ],
+          "rows": [
+            [
+              "Applicable",
+              "Whether the control applies. Required."
+            ],
+            [
+              "Justification",
+              "Explain the decision in up to 500 characters. Provide a reason when selecting No."
+            ],
+            [
+              "Implementation Status",
+              "The implementation stage, where displayed."
+            ],
+            [
+              "Current Tier / Target Tier",
+              "Displayed for NIST-based scoring instead of Implementation Status. Target Tier must be at least Current Tier."
+            ],
+            [
+              "Remarks",
+              "Additional information, up to 500 characters."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Although the screenshot labels justification as optional, the previously inspected creation implementation requires it when Applicable = No."
+        },
+        {
+          "type": "paragraph",
+          "text": "Selecting No can start a separate exclusion-approval process, depending on configuration—even when selecting Save Draft. Check the resulting exclusion status before treating the decision as final."
+        },
+        {
+          "type": "image",
+          "src": "/images/frameworks-scoping-and-controls/fw-08-03.png",
+          "width": 1919,
+          "height": 906,
+          "alt": "Add Control panel showing the Statement of Applicability fields",
+          "caption": "Record applicability and the implementation information appropriate to the framework"
+        },
+        {
+          "type": "heading",
+          "text": "4. Add supporting documents"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open Document Reference.",
+            "Select Add policy to choose existing policy documents from document spaces.",
+            "Select Add evidence to attach supporting files.",
+            "Review the selected documents before saving."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The evidence upload accepts PDF, Word, Excel and supported image formats, with a maximum size of 10 MB per file. Duplicate filenames are refused."
+        },
+        {
+          "type": "paragraph",
+          "text": "During creation, documents are queued and linked or uploaded after the control is saved."
+        },
+        {
+          "type": "paragraph",
+          "text": "Check the attachments afterwards: the control can save successfully even if some document uploads fail."
+        },
+        {
+          "type": "heading",
+          "text": "5. Save a draft or submit the control"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Action",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Save Draft",
+              "Saves with approval status Draft, without submitting for control approval."
+            ],
+            [
+              "Save",
+              "Starts the configured control-approval process. Without an applicable workflow, the control is approved automatically."
+            ],
+            [
+              "Cancel",
+              "Closes the form."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both save actions require the mandatory information. Save Draft becomes available after a change or document selection."
+        },
+        {
+          "type": "paragraph",
+          "text": "The separate exclusion workflow can still apply when Applicable = No."
+        },
+        {
+          "type": "heading",
+          "text": "6. Verify the result"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Locate the saved control.",
+            "Check its reference, name and category.",
+            "Expand the row and inspect Approval status.",
+            "Review its SoA information.",
+            "Confirm that the expected policies and evidence are attached."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The creation message alone does not establish whether approval is pending or automatic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Compliance status, implementation information, control approval and exclusion approval should be checked separately."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The control appears under the intended framework and section, with the saved details and resulting approval status."
+        },
+        {
+          "type": "paragraph",
+          "text": "Supporting documents and any exclusion decision have been checked separately."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Add Control is unavailable",
+              "Check the framework’s guidance and your permissions. It may use predefined controls."
+            ],
+            [
+              "The reference already exists",
+              "For a custom framework, use a reference unique across the organisation’s controls."
+            ],
+            [
+              "The control cannot be saved",
+              "Check required fields across all tabs, including applicability, justification and any tier validation."
+            ],
+            [
+              "An error appears during creation",
+              "Check whether the control was retained as a draft before creating it again."
+            ],
+            [
+              "Some documents failed to upload",
+              "Open the saved control and add only the missing files."
+            ],
+            [
+              "A draft has an exclusion awaiting approval",
+              "Review the separate exclusion workflow; draft control status does not mean no workflow was started."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow up outstanding approvals, complete supporting evidence and review the control’s implementation as work progresses."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "FW-04 — Mark a control Not Applicable and record the justification",
+              "articleId": "mark-a-control-not-applicable-and-record-the-justification"
+            },
+            {
+              "text": "FW-05 — Understand framework requirements",
+              "articleId": "understand-framework-requirements"
+            },
+            {
+              "text": "FW-11 — Submit, approve or request changes to a control",
+              "articleId": "submit-approve-or-request-changes-to-a-control"
+            },
+            {
+              "text": "DP-04 — Link a policy to controls",
+              "articleId": "link-a-policy-to-controls"
+            },
+            {
+              "text": "EV-01 — Upload evidence in Folderize and link it to controls",
+              "articleId": "upload-and-link-evidence"
+            }
           ]
         }
       ]
     }
   ]
 }
-

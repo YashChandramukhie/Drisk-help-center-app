@@ -1,0 +1,405 @@
+{
+  "id": "choose-a-treatment-and-record-residual-risk",
+  "slug": "choose-a-treatment-and-record-residual-risk",
+  "collectionId": "risk-management",
+  "type": "instructional",
+  "title": "Choose a treatment and record residual risk",
+  "summary": "Record how your organisation will respond to a risk, plan the required actions and track their completion.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "how-drisk-scores-risk",
+    "create-a-risk",
+    "review-the-risk-register-and-heatmap"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Record how your organisation will respond to a risk, plan the required actions and track their completion."
+        },
+        {
+          "type": "paragraph",
+          "text": "Residual risk is calculated through the assessment and action-plan information. The treatment form does not contain separate residual likelihood and impact fields."
+        },
+        {
+          "type": "paragraph",
+          "text": "Saving a treatment plan, completing its actions and obtaining approval are separate steps."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure that:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The risk’s identification and assessment have been approved.",
+            "The risk is available in Risk Treatment.",
+            "You have permission to treat the risk.",
+            "You know the proposed treatment, responsible people and implementation date."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A risk awaiting approval may be locked against editing."
+        },
+        {
+          "type": "heading",
+          "text": "1. Review the assessment and residual risk"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Risk Management → Risk Assessment & Treatment.",
+            "Open the relevant department, sub-department if applicable, and core process.",
+            "Go to Risk Assessment.",
+            "Review the risk’s assessment information."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "What to review"
+          ],
+          "rows": [
+            [
+              "Impact",
+              "The assessed consequence level."
+            ],
+            [
+              "Likelihood",
+              "The assessed likelihood level."
+            ],
+            [
+              "Inherent Risk Rating",
+              "The calculated rating before considering control effectiveness."
+            ],
+            [
+              "Current Control Description",
+              "The existing controls considered during assessment."
+            ],
+            [
+              "Effectiveness of Current Controls",
+              "The recorded effectiveness level."
+            ],
+            [
+              "Residual Risk Rating",
+              "The calculated remaining risk rating."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Check that the assessment reflects controls actually operating. Planned work should not be recorded as an effective existing control."
+        },
+        {
+          "type": "paragraph",
+          "text": "Editing an approved assessment can send it back for approval. Read any warning before saving changes."
+        },
+        {
+          "type": "heading",
+          "text": "2. Choose the treatment"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Risk Treatment.",
+            "Locate the risk.",
+            "Open its actions menu and select Edit risk treatment.",
+            "Select a Risk Treatment Option."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Option",
+            "General meaning"
+          ],
+          "rows": [
+            [
+              "Avoid",
+              "Stop or change the activity creating the risk."
+            ],
+            [
+              "Control",
+              "Introduce or improve measures addressing the risk."
+            ],
+            [
+              "Transfer",
+              "Allocate aspects of the risk through arrangements such as insurance or contracts."
+            ],
+            [
+              "Accept",
+              "Retain the risk according to the organisation’s acceptance criteria."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Choose the option appropriate to the decision. Transferring a risk does not necessarily remove all responsibility or consequences."
+        },
+        {
+          "type": "heading",
+          "text": "3. Complete the treatment details"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "What to enter"
+          ],
+          "rows": [
+            [
+              "Reason/Justification",
+              "Explain the decision. Maximum 512 characters."
+            ],
+            [
+              "Review Cycle",
+              "Select Monthly, Quarterly, Semi-annually or Annually, as appropriate."
+            ],
+            [
+              "Action Plan Owner",
+              "Select the person coordinating the plan, where applicable."
+            ],
+            [
+              "Mapped Controls",
+              "Select relevant framework controls, where applicable."
+            ],
+            [
+              "Implementation Date",
+              "Enter the planned implementation date. Required by the form."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Review existing control mappings before changing them."
+        },
+        {
+          "type": "heading",
+          "text": "4. Add action-plan items"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Select Manage Action Plan Items.",
+            "Select Add New Action Item.",
+            "Complete the required information."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Task Title",
+              "Maximum 100 characters. Emojis are not accepted."
+            ],
+            [
+              "Task Description",
+              "Maximum 250 characters."
+            ],
+            [
+              "Assignee",
+              "Select the person responsible."
+            ],
+            [
+              "Status",
+              "Select To-Do, In Progress or Done."
+            ],
+            [
+              "Task Start Date",
+              "Cannot be before today when adding the item."
+            ],
+            [
+              "Task Due Date",
+              "Cannot be before the start date."
+            ],
+            [
+              "Weightage",
+              "Enter a whole-number percentage from 1–100."
+            ]
+          ]
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Select Add.",
+            "Repeat for additional actions.",
+            "Make sure the action-item weightages total 100%.",
+            "Select Back to return to the treatment form.",
+            "Select Save and check the result."
+          ],
+          "start": 4
+        },
+        {
+          "type": "paragraph",
+          "text": "Saving records the treatment plan. It does not submit the treatment for approval."
+        },
+        {
+          "type": "heading",
+          "text": "5. Update progress and review residual risk"
+        },
+        {
+          "type": "paragraph",
+          "text": "As actions are implemented:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open Edit risk treatment.",
+            "Select Manage Action Plan Items.",
+            "Update each item’s status to reflect actual progress.",
+            "Return to the treatment form and save.",
+            "Review the resulting assessment and residual-risk information."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "DRisk uses action-item progress when adjusting control effectiveness and residual risk. Mark an item Done only when the work has been completed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review any calculated reduction against the implemented controls and supporting information."
+        },
+        {
+          "type": "heading",
+          "text": "6. Mark the treatment complete"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Confirm that every saved action item is Done.",
+            "Confirm that the Implementation Date is today or earlier.",
+            "Save the updated information.",
+            "Select Mark as Done when available.",
+            "Select Save again."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mark as Done becomes locked after it is saved. Check the completion information carefully before saving."
+        },
+        {
+          "type": "heading",
+          "text": "7. Submit for approval"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Confirm that the treatment has been marked done and saved.",
+            "Select Submit for Approval.",
+            "Check the confirmation message and resulting status."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "With an approval workflow configured, the treatment enters Treatment Approval Pending. Without one, it can be approved automatically."
+        },
+        {
+          "type": "paragraph",
+          "text": "Treatment approval is separate from the later risk-review process. It does not necessarily mean the entire risk record is complete."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The treatment decision and action plan are recorded, progress reflects the work performed, and completion has been saved or submitted through the applicable approval process."
+        },
+        {
+          "type": "paragraph",
+          "text": "Residual risk has been reviewed against the assessment, implemented controls and action progress."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "The risk does not appear in Risk Treatment",
+              "Confirm that identification and assessment are approved."
+            ],
+            [
+              "The form cannot be saved",
+              "Check the treatment option, implementation date, required action fields and weightage total."
+            ],
+            [
+              "Refine Weightage appears",
+              "Correct the action-item weightages so they total 100%."
+            ],
+            [
+              "Mark as Done is unavailable",
+              "Check that saved action items exist, all are Done, and the implementation date is today or earlier."
+            ],
+            [
+              "Approval submission is blocked",
+              "Save outstanding changes and confirm that Mark as Done has been selected and saved."
+            ],
+            [
+              "The residual rating is unexpected",
+              "Review assessment inputs, control effectiveness and action-item progress. Report unexplained differences."
+            ],
+            [
+              "Changes have been requested",
+              "Read the approver’s comments, make the required updates, save and resubmit when ready."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Monitor the approval result and follow the agreed review cycle."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reassess the risk when controls, treatment effectiveness or circumstances change."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "RM-01 — How DRisk scores risk",
+              "articleId": "how-drisk-scores-risk"
+            },
+            {
+              "text": "RM-02 — Create a risk",
+              "articleId": "create-a-risk"
+            },
+            {
+              "text": "RM-05 — Review the risk register and heatmap",
+              "articleId": "review-the-risk-register-and-heatmap"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

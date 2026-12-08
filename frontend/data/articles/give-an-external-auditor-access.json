@@ -1,0 +1,242 @@
+{
+  "id": "give-an-external-auditor-access",
+  "slug": "give-an-external-auditor-access",
+  "collectionId": "audit-management",
+  "type": "instructional",
+  "title": "Give an External Auditor Access",
+  "summary": "Before arranging DRisk access for an external auditor, confirm their identity, the agreed audit scope and the information they are authorised to review.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "review-compliance-readiness",
+    "prepare-for-an-external-audit-using-audit-view",
+    "understand-users-roles-permissions",
+    "invite-edit-and-deactivate-users"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before arranging DRisk access for an external auditor, confirm their identity, the agreed audit scope and the information they are authorised to review."
+        },
+        {
+          "type": "paragraph",
+          "text": "Work with your organisation’s DRisk administrator to establish an appropriate access arrangement. Recording an audit as External or selecting a Lead Auditor should not be treated as confirmation that the auditor has an account or access to the audit records."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm that:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The auditor’s identity and business email address have been verified.",
+            "The audit scope and engagement dates are agreed.",
+            "The information intended for review has been checked.",
+            "You have obtained any approval required by your organisation.",
+            "An authorised administrator will arrange and verify access."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "1. Define the access required"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Identify the audit and framework being reviewed.",
+            "List the records and supporting documents the auditor needs.",
+            "Identify information that must remain restricted.",
+            "Agree when access is required and when it should end.",
+            "Confirm who will handle access questions and removal."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not request broad administrative access simply to make audit records available."
+        },
+        {
+          "type": "heading",
+          "text": "2. Confirm the supported access arrangement"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Provide the access requirements to your organisation’s DRisk administrator.",
+            "Ask the administrator to confirm the account and permission options available.",
+            "Check whether those options can restrict access to the intended information.",
+            "Agree how access will be provided and subsequently removed."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If the required restrictions cannot be established, agree another authorised method for providing the audit material."
+        },
+        {
+          "type": "heading",
+          "text": "3. Arrange access through the administrator"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Provide the auditor’s verified details.",
+            "Confirm the agreed role or permission configuration.",
+            "Follow your organisation’s account-provisioning process.",
+            "Ask the auditor to complete any required account setup.",
+            "Confirm that the intended account and access arrangement are in place."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each auditor should use their own account. Do not share an employee’s credentials."
+        },
+        {
+          "type": "heading",
+          "text": "4. Verify access before the audit review"
+        },
+        {
+          "type": "paragraph",
+          "text": "With the administrator and auditor:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Confirm that the intended records and supporting documents can be opened.",
+            "Check that unrelated or restricted information is unavailable.",
+            "Confirm that available actions match the agreed responsibilities.",
+            "Resolve access differences before the auditor begins reviewing sensitive material."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A successful sign-in does not establish that the permissions are correct."
+        },
+        {
+          "type": "heading",
+          "text": "5. Manage access during the engagement"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Direct access questions to the agreed contact.",
+            "Review requests for additional records before making them available.",
+            "Reassess access if the audit scope changes.",
+            "Keep a record of access decisions according to your organisation’s procedures."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not assume that adding a record to an audit automatically makes it available to the auditor."
+        },
+        {
+          "type": "heading",
+          "text": "6. End access when it is no longer required"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Notify the administrator when the engagement ends or access is withdrawn.",
+            "Arrange removal through the applicable account-management process.",
+            "Confirm that access has ended.",
+            "Review any outstanding audit requests and reassign follow-up work where necessary."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not rely on automatic expiry unless it has been configured and verified."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The auditor has an authorised access arrangement appropriate to the engagement, with access checked before use and removed when no longer required."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "The auditor cannot sign in",
+              "Ask the administrator to check account setup and status."
+            ],
+            [
+              "A required document cannot be opened",
+              "Confirm that it is part of the authorised material and check its availability and permissions."
+            ],
+            [
+              "The auditor can access unrelated information",
+              "Ask the administrator to restrict or suspend access promptly and follow your organisation’s incident-reporting process."
+            ],
+            [
+              "No suitable restricted-access arrangement is available",
+              "Agree another authorised method of sharing the required material."
+            ],
+            [
+              "The engagement ends early",
+              "Arrange access removal promptly."
+            ],
+            [
+              "Access appears to continue after removal",
+              "Report the issue immediately and ask the administrator to investigate."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Track outstanding audit requests and findings through your organisation’s agreed process."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review access again whenever the engagement scope, participants or dates change."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "AU-01 — Review Compliance Readiness",
+              "articleId": "review-compliance-readiness"
+            },
+            {
+              "text": "AU-02 — Plan an audit",
+              "articleId": "prepare-for-an-external-audit-using-audit-view"
+            },
+            {
+              "text": "AD-01 — Understand users, roles and permissions",
+              "articleId": "understand-users-roles-permissions"
+            },
+            {
+              "text": "AD-02 — Invite, edit and deactivate users",
+              "articleId": "invite-edit-and-deactivate-users"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

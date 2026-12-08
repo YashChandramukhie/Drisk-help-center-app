@@ -1,0 +1,303 @@
+{
+  "id": "run-a-compliance-report",
+  "slug": "run-a-compliance-report",
+  "collectionId": "reports-and-dashboards",
+  "type": "instructional",
+  "title": "Run a compliance report",
+  "summary": "Use Compliance Reports to build a report for a selected compliance framework. You can start with a template or create a blank report, choose its sections and review the document preview.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "export-and-share-a-report",
+    "review-compliance-readiness",
+    "find-controls-with-missing-evidence"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use Compliance Reports to build a report for a selected compliance framework. You can start with a template or create a blank report, choose its sections and review the document preview."
+        },
+        {
+          "type": "paragraph",
+          "text": "This article explains how to create a report from a template."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "You have access to Compliance Reports and the relevant framework.",
+            "You know which framework you want to report on.",
+            "The underlying compliance records have been updated and saved."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Report contents depend on the selected framework, included sections and available data."
+        },
+        {
+          "type": "heading",
+          "text": "1. Open Compliance Reports"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Expand Compliance Management in the navigation menu.",
+            "Select Compliance Reports.",
+            "Open the Templates tab."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The page displays report templates alongside Start from scratch and Build with AI."
+        },
+        {
+          "type": "paragraph",
+          "text": "Available templates shown in the current environment include:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Template",
+            "Description shown in DRisk"
+          ],
+          "rows": [
+            [
+              "Certification Readiness (Executive)",
+              "Executive snapshot for certification readiness."
+            ],
+            [
+              "Generic Applicability Snapshot",
+              "Requirements, themes, gaps and sign-off for PCI/GDPR/ISO MSS."
+            ],
+            [
+              "Internal Audit Working Paper",
+              "Scope, readiness, clauses, SoA register, evidence, findings and risks."
+            ],
+            [
+              "ISO 27001 Gap Assessment & SoA",
+              "Gap assessment layout with clauses, themes, SoA extract and sign-off."
+            ],
+            [
+              "NIST CSF Overview",
+              "NIST CSF function breakdown and tier gaps."
+            ],
+            [
+              "SoA / Applicability Register",
+              "Applicability register with Not Applicable justifications."
+            ]
+          ]
+        },
+        {
+          "type": "caption",
+          "text": "Choose a report template from Compliance Reports"
+        },
+        {
+          "type": "heading",
+          "text": "2. Create a report from a template"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Find the template you want to use.",
+            "Select + Use on its card.",
+            "In Create from template, review the selected template.",
+            "Enter or update the required Report name. The field allows up to 120 characters.",
+            "Review or update the Description, which allows up to 500 characters.",
+            "Select the relevant Framework.",
+            "Select Create."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, use ISO 27001 Gap Assessment & SoA to open a report layout containing sections such as clause conformance, theme conformance and an SoA extract."
+        },
+        {
+          "type": "image",
+          "src": "/images/reports-and-dashboards/rp-01-02.png",
+          "width": 1430,
+          "height": 673,
+          "alt": "Create from template panel with report name, description and framework fields",
+          "caption": "Name the report and select the framework before creating it"
+        },
+        {
+          "type": "heading",
+          "text": "3. Review the report preview"
+        },
+        {
+          "type": "paragraph",
+          "text": "The report editor displays three main areas:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Area",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Contents",
+              "Lists the pages and sections included in the report."
+            ],
+            [
+              "Document preview",
+              "Displays the report layout and available data."
+            ],
+            [
+              "Section gallery",
+              "Lists sections available to include in the report."
+            ]
+          ]
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Check the framework selector at the top of the editor.",
+            "Review the report title and cover information.",
+            "Scroll through the Document preview to inspect the included sections.",
+            "Check that the tables, summaries and charts contain the information needed for your review."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The preview identifies itself as a Print-ready A4 layout · live data view. Review the displayed information before exporting or distributing the report."
+        },
+        {
+          "type": "caption",
+          "text": "Review the report contents, document preview and available sections"
+        },
+        {
+          "type": "heading",
+          "text": "4. Review the included sections"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Use Contents to review the sections already included.",
+            "Browse Section gallery, or use Search by keyword to find a section.",
+            "Select the + beside an available section to include it.",
+            "Review the resulting preview to check its content and layout."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The available sections and starting layout may differ between templates. Include sections relevant to the report’s purpose."
+        },
+        {
+          "type": "heading",
+          "text": "Understand the results"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before using the report to make a decision:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Confirm that the correct framework is selected.",
+            "Review the underlying records when a figure is unexpected or incomplete.",
+            "Check what each section measures before comparing percentages or totals.",
+            "Distinguish missing data from completed work."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A generated report does not itself confirm compliance, certification or audit success. Its results must be interpreted alongside the organisation’s records and review process."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "DRisk displays a compliance report preview for the selected framework, using the chosen template and included sections."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the editor shows unsaved changes, do not assume that your latest layout changes have been saved."
+        },
+        {
+          "type": "heading",
+          "text": "Common problems"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Issue",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Create is unavailable.",
+              "Enter a report name, select a framework and check for validation messages."
+            ],
+            [
+              "A section is missing.",
+              "Check Contents and look for the section in Section gallery."
+            ],
+            [
+              "The report shows zero values or missing information.",
+              "Check the selected framework and the underlying compliance records before interpreting the result."
+            ],
+            [
+              "The preview remains on a loading message.",
+              "Allow it to load. If it does not complete, record the report name, framework and any error message for support."
+            ],
+            [
+              "A result differs from another screen.",
+              "Compare the framework, included information and calculation definitions before treating the difference as an error."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "After reviewing the report, follow RP-03 — Export and share a report for the verified export and sharing procedure.",
+          "links": [
+            {
+              "start": 35,
+              "end": 40,
+              "href": "/articles/export-and-share-a-report/"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "RP-03 — Export and share a report",
+              "articleId": "export-and-share-a-report"
+            },
+            {
+              "text": "AU-01 — Review compliance readiness",
+              "articleId": "review-compliance-readiness"
+            },
+            {
+              "text": "EV-03 — Find controls with missing evidence",
+              "articleId": "find-controls-with-missing-evidence"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

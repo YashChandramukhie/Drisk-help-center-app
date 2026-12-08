@@ -1,0 +1,224 @@
+{
+  "id": "export-and-share-a-report",
+  "slug": "export-and-share-a-report",
+  "collectionId": "reports-and-dashboards",
+  "type": "instructional",
+  "title": "Export and share a report",
+  "summary": "Export a compliance report as a PDF to use in an authorised review, meeting or other business activity.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "run-a-compliance-report",
+    "review-compliance-readiness"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Export a compliance report as a PDF to use in an authorised review, meeting or other business activity."
+        },
+        {
+          "type": "paragraph",
+          "text": "This article covers downloading a report from Compliance Reports and sharing the downloaded file through your organisation’s approved channel."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "You can access the relevant compliance report.",
+            "You have selected the correct framework and included the required sections.",
+            "The preview has finished loading.",
+            "The intended recipients are authorised to receive the report."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For instructions on preparing the report, see RP-01 — Run a compliance report.",
+          "links": [
+            {
+              "start": 46,
+              "end": 51,
+              "href": "/articles/run-a-compliance-report/"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "1. Review the report"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open Compliance Management → Compliance Reports.",
+            "Open the report you want to export.",
+            "Check the report name and selected framework.",
+            "Review Contents to confirm which sections are included.",
+            "Scroll through Document preview and check the information."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Investigate unexpected figures or missing data before distributing the report."
+        },
+        {
+          "type": "heading",
+          "text": "2. Download the PDF"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Locate the toolbar at the top right of the report editor.",
+            "Select the PDF document icon, positioned between the save icon and the paper-plane icon.",
+            "Allow the PDF download to complete.",
+            "Open the downloaded file."
+          ]
+        },
+        {
+          "type": "caption",
+          "text": "Select the PDF document icon to download the compliance report"
+        },
+        {
+          "type": "heading",
+          "text": "3. Check the downloaded report"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the PDF before sharing it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Check",
+            "What to confirm"
+          ],
+          "rows": [
+            [
+              "Report identity",
+              "The title and organisation match the intended report."
+            ],
+            [
+              "Framework and scope",
+              "The content relates to the framework and information you intended to review."
+            ],
+            [
+              "Generation date",
+              "The displayed generation date and time are appropriate for the review."
+            ],
+            [
+              "Sections",
+              "The expected summaries, tables and other sections are included."
+            ],
+            [
+              "Readability",
+              "Text, tables, charts and page breaks are readable throughout the file."
+            ],
+            [
+              "Classification",
+              "Any confidentiality or handling labels are appropriate for the recipients."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Check the exported file itself rather than relying only on the on-screen preview."
+        },
+        {
+          "type": "heading",
+          "text": "4. Share the downloaded file"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Use your organisation’s approved email or file-sharing channel.",
+            "Check the recipients before sending or granting access.",
+            "Include the report’s purpose, framework and generation date in the accompanying message.",
+            "Apply any access restrictions required by your organisation.",
+            "Share the reviewed PDF."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For example:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Please find attached the ISO 27001 Gap Assessment & SoA report generated on [date]. It is provided for [review purpose]. Please handle it according to the classification shown in the document."
+        },
+        {
+          "type": "paragraph",
+          "text": "A downloaded PDF is a separate copy. Later changes to DRisk records do not update a file that has already been downloaded or shared. Export and review a new copy when updated information is required."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The compliance report downloads as a PDF that you can review and share with authorised recipients."
+        },
+        {
+          "type": "heading",
+          "text": "Common problems"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Issue",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "The download does not appear.",
+              "Check your browser’s download list and any download-blocking message."
+            ],
+            [
+              "The PDF contains unexpected figures or empty sections.",
+              "Check the selected framework, included sections and underlying records."
+            ],
+            [
+              "The PDF layout differs from the preview.",
+              "Review all exported pages. Report missing, clipped or unreadable content before distributing it."
+            ],
+            [
+              "The downloaded file will not open.",
+              "Record any error message and try downloading it again. Contact support if the problem continues."
+            ],
+            [
+              "A recipient needs newer information.",
+              "Export a fresh PDF, review it and identify the new generation date when sharing it."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "RP-01 — Run a compliance report",
+              "articleId": "run-a-compliance-report"
+            },
+            {
+              "text": "AU-01 — Review compliance readiness",
+              "articleId": "review-compliance-readiness"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

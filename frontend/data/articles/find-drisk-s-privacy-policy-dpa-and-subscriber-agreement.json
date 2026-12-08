@@ -1,0 +1,225 @@
+{
+  "id": "find-drisk-s-privacy-policy-dpa-and-subscriber-agreement",
+  "slug": "find-drisk-s-privacy-policy-dpa-and-subscriber-agreement",
+  "collectionId": "trust-and-data-protection",
+  "type": "concept",
+  "title": "Find DRisk’s Privacy Policy, DPA and Subscriber Agreement",
+  "summary": "Use this guide to locate DRisk’s public privacy information and request the contractual documents applicable to your organisation’s subscription.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "how-drisk-protects-your-data"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use this guide to locate DRisk’s public privacy information and request the contractual documents applicable to your organisation’s subscription."
+        },
+        {
+          "type": "paragraph",
+          "text": "The website footer displays links labelled Privacy Policy, Terms and Conditions, and Cookie Policy. For a DPA or the agreement applicable to your subscription, consult your organisation’s contract records or request the appropriate copy."
+        },
+        {
+          "type": "heading",
+          "text": "Which document do you need?"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Document",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Privacy Policy",
+              "The personal-data processing covered by the policy, its purposes, disclosures and contact information."
+            ],
+            [
+              "Data Processing Agreement or Addendum (DPA)",
+              "Terms addressing the processing of covered customer personal data under the service arrangement."
+            ],
+            [
+              "Subscriber or subscription agreement",
+              "Terms governing the subscription, together with applicable order forms, schedules and amendments."
+            ],
+            [
+              "Terms and Conditions",
+              "The published terms and their stated scope. Check whether they concern website use, the service or another arrangement."
+            ],
+            [
+              "Cookie Policy",
+              "Information about cookies and related technologies within the policy’s stated scope."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the document’s actual title when requesting or referring to it. Do not assume that Terms and Conditions and your organisation’s subscription agreement are the same document."
+        },
+        {
+          "type": "heading",
+          "text": "1. Find the Privacy Policy"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open driskglobal.com.",
+            "Scroll to the website footer.",
+            "Find the Resources column.",
+            "Select Privacy Policy.",
+            "Review the policy’s scope, date and contact details."
+          ],
+          "itemLinks": [
+            {
+              "item": 0,
+              "links": [
+                {
+                  "start": 5,
+                  "end": 20,
+                  "href": "https://driskglobal.com/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The same footer also provides Terms and Conditions and Cookie Policy links."
+        },
+        {
+          "type": "image",
+          "src": "/images/trust-and-data-protection/tr-02-01.png",
+          "width": 1431,
+          "height": 724,
+          "alt": "DRisk website footer showing Privacy Policy, Terms and Conditions, and Cookie Policy under Resources",
+          "caption": "Find the public policy links under Resources in the website footer"
+        },
+        {
+          "type": "heading",
+          "text": "2. Find the DPA"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Check the agreement pack or contract records held by your organisation’s procurement, legal or privacy team.",
+            "Look for a Data Processing Agreement, Data Processing Addendum or similarly titled document.",
+            "If you cannot find it, ask your DRisk account contact for the copy applicable to your subscription.",
+            "Check whether the document refers to schedules, processing details or other documents that you also need."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "When requesting it, explain whether you need information for a prospective subscription or a copy applicable to an existing contract."
+        },
+        {
+          "type": "heading",
+          "text": "3. Find the Subscriber Agreement"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Check your organisation’s accepted or signed subscription documents.",
+            "Locate the agreement together with its order form, schedules and amendments.",
+            "Confirm its exact title and the named contracting entity.",
+            "If the documents are unavailable, ask your organisation’s contract owner or DRisk account contact for the applicable copy."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A current public document may differ from the version accepted by your organisation or from separately negotiated terms."
+        },
+        {
+          "type": "heading",
+          "text": "4. Check that you have the right version"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before relying on a document, confirm:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Its full title.",
+            "The named operating or contracting entity.",
+            "Its version or effective date, where provided.",
+            "The service or processing activities it covers.",
+            "Whether it applies to your subscription.",
+            "Whether related schedules, order forms or amendments are needed."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If the relationship between documents is unclear, ask your organisation’s legal or procurement contact to review the applicable terms."
+        },
+        {
+          "type": "heading",
+          "text": "If a link does not open"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Return to the official website and try the footer link again.",
+            "Record the link label and any error displayed.",
+            "Use the website’s Contact navigation or your existing DRisk account contact to request assistance."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not guess a document URL or rely on an unrelated copy found elsewhere."
+        },
+        {
+          "type": "heading",
+          "text": "If you need to request a document"
+        },
+        {
+          "type": "paragraph",
+          "text": "You can use the following wording:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Please provide the [document name] applicable to our DRisk subscription for [organisation]. We need [the current public version / the version applicable to our agreement], including any relevant schedules or amendments."
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep confidential contractual information within your organisation’s approved communication channels."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "You can locate the website’s public policy links and identify or request the privacy and contractual documents relevant to your organisation."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "TR-01 — How DRisk protects your data",
+              "articleId": "how-drisk-protects-your-data"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "[VERIFY: Official document titles. Earlier drafting used â€œSubscription Services Agreementâ€; confirm whether the published title is â€œSubscriber Agreement,â€ â€œSubscription Services Agreement,â€ or another name, and update this article accordingly.]",
+    "[VERIFY: These descriptions against the approved documents, including the Privacy Policyâ€™s scope and the formal title of the DPA.]",
+    "Navigate to [VERIFY: footer or legal-information location].",
+    "Use [VERIFY: public legal page, customer portal, executed agreement pack, or authorised request process].",
+    "[VERIFY: Whether access is public or restricted and whether a separate signature is required. Do not assume either.]",
+    "Use [VERIFY: public agreement page or customer-specific contract location].",
+    "[VERIFY: Approved guidance on document precedence and how customers obtain their contractual copies.]"
+  ]
+}

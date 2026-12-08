@@ -1,0 +1,211 @@
+{
+  "id": "send-a-risk-treatment-action-to-jira-and-track-its-status",
+  "slug": "send-a-risk-treatment-action-to-jira-and-track-its-status",
+  "collectionId": "integrations",
+  "type": "instructional",
+  "title": "Send a risk treatment action to Jira and track its status",
+  "summary": "You can sync risk treatment action-plan items from DRisk to Jira using a selected Jira connection and board.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "connect-jira",
+    "choose-a-treatment-and-record-residual-risk",
+    "track-open-and-overdue-tasks"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "You can sync risk treatment action-plan items from DRisk to Jira using a selected Jira connection and board."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use Save and Sync to Jira to save your treatment changes and push action items to Jira. To bring mapped information back into DRisk, use Sync from Jira."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Your organisation has configured and validated a Jira connection in Integration Hub.",
+            "You have permission to edit the risk treatment and use its Jira sync actions.",
+            "The risk treatment contains the action-plan items you want to sync.",
+            "You know which Jira connection and board to use."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For connection setup, see IN-01 — Connect Jira. For creating treatment action-plan items, see RM-04 — Choose a treatment and record residual risk.",
+          "links": [
+            {
+              "start": 26,
+              "end": 31,
+              "href": "/articles/connect-jira/"
+            },
+            {
+              "start": 94,
+              "end": 99,
+              "href": "/articles/choose-a-treatment-and-record-residual-risk/"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Send action-plan items to Jira"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open the relevant risk in Risk Management → Risk Assessment & Treatment.",
+            "Open its treatment details and select Edit risk treatment.",
+            "Select Manage Action Plan Items.",
+            "Review the action-plan items, including their titles, assignees, dates, statuses and weightages.",
+            "Return to the treatment form.",
+            "Select Sync action plan to Jira.",
+            "Choose the required Jira Connection.",
+            "Choose the required Jira Board."
+          ]
+        },
+        {
+          "type": "caption",
+          "text": "Select the Jira connection and board for the treatment action plan"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the treatment details and selected destination.",
+            "Select Save and Sync to Jira.",
+            "Check the confirmation message to determine whether both saving and syncing succeeded."
+          ],
+          "start": 9
+        },
+        {
+          "type": "paragraph",
+          "text": "DRisk saves the treatment before attempting to push the action items to Jira. If the save succeeds but the Jira sync fails, your treatment changes remain saved in DRisk."
+        },
+        {
+          "type": "heading",
+          "text": "Refresh action-plan information from Jira"
+        },
+        {
+          "type": "paragraph",
+          "text": "After the Jira sync setting has been saved, the treatment displays a Jira Sync panel."
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open the relevant risk treatment.",
+            "Locate the Jira Sync panel.",
+            "Select Sync from Jira.",
+            "Read the confirmation message:"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This will overwrite mapped DRisk action item fields from Jira."
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Select Yes, Sync from Jira to continue.",
+            "After the sync completes, open Action Plan Items or Manage Action Plan Items and review the updated information."
+          ],
+          "start": 5
+        },
+        {
+          "type": "paragraph",
+          "text": "Important: Syncing from Jira can replace mapped values in DRisk. Review any local changes before confirming."
+        },
+        {
+          "type": "heading",
+          "text": "Review progress"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the action-plan items in the treatment to check their current statuses."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use Sync from Jira when you need to retrieve mapped updates from Jira. This article does not assume that Jira changes appear automatically in DRisk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Completing an item in Jira does not, by itself, confirm that the overall risk treatment has completed its DRisk approval process. Follow the treatment completion and approval steps described in RM-04."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Issue",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "DRisk asks you to select a connection and board.",
+              "Choose both Jira Connection and Jira Board before selecting Save and Sync to Jira."
+            ],
+            [
+              "A message says “Saved in DRisk, but Jira sync failed.”",
+              "Your DRisk changes were saved. Check the selected connection and destination with your integration administrator. Before retrying, check whether any Jira items were created or updated."
+            ],
+            [
+              "The save button changes to Refine Weightage.",
+              "Review the action-plan item weightages and resolve the validation message before saving."
+            ],
+            [
+              "Information in DRisk differs from Jira.",
+              "Review the relevant items, then use Sync from Jira if Jira contains the values you want to retrieve."
+            ],
+            [
+              "A field does not update after syncing.",
+              "Ask your administrator to confirm whether that field is included in the integration’s mapping."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Continue monitoring the action plan and complete the required treatment review and approval steps in DRisk."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "IN-01 — Connect Jira",
+              "articleId": "connect-jira"
+            },
+            {
+              "text": "RM-04 — Choose a treatment and record residual risk",
+              "articleId": "choose-a-treatment-and-record-residual-risk"
+            },
+            {
+              "text": "TW-03 — Track open and overdue tasks",
+              "articleId": "track-open-and-overdue-tasks"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": "connect-jira",
+  "slug": "connect-jira",
+  "collectionId": "integrations",
+  "type": "instructional",
+  "title": "Connect Jira",
+  "summary": "Configure a Jira connection through Integration Hub so DRisk can use it for supported integration workflows.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "send-a-risk-treatment-action-to-jira-and-track-its-status",
+    "jira-tickets-not-syncing"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Configure a Jira connection through Integration Hub so DRisk can use it for supported integration workflows."
+        },
+        {
+          "type": "paragraph",
+          "text": "Connection setup, validation and synchronisation are separate activities. A Connected status or successful validation does not, by itself, confirm that tasks have synchronised."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Have permission to manage integration connections in DRisk.",
+            "Have organisational authorisation to connect the intended Jira environment.",
+            "Know the Jira site’s base URL and relevant project keys.",
+            "Have the username or email and API token for the authorised connection account.",
+            "Know which Jira boards the connection should use."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ask your Jira administrator to confirm the account’s required access."
+        },
+        {
+          "type": "paragraph",
+          "text": "Enter API tokens only in the designated connection field. Do not include them in screenshots, comments or support requests."
+        },
+        {
+          "type": "heading",
+          "text": "Open the connection form"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Integration Hub → Integration Connections.",
+            "Select New Connection.",
+            "In Create Integration Connection, select Jira under Provider."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The form displays Jira-specific connection fields."
+        },
+        {
+          "type": "heading",
+          "text": "Enter the Jira configuration"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "What to enter"
+          ],
+          "rows": [
+            [
+              "Provider",
+              "Select Jira."
+            ],
+            [
+              "Connection Name",
+              "A meaningful name identifying the connection’s purpose."
+            ],
+            [
+              "Base URL",
+              "The full URL of the intended Jira site, including its protocol."
+            ],
+            [
+              "Username or Email",
+              "The account identifier associated with the API token."
+            ],
+            [
+              "Project Keys",
+              "The Jira project keys the connection should use."
+            ],
+            [
+              "API Token",
+              "The token supplied for the authorised connection account."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The form also displays Connection Status. Do not treat a selected status as evidence that credentials or synchronisation have been tested."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the configuration before proceeding."
+        },
+        {
+          "type": "caption",
+          "text": "Jira connection configuration, shown here on an existing connection."
+        },
+        {
+          "type": "heading",
+          "text": "Create and test the connection"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Select Create Connection after completing the required fields.",
+            "Open the saved connection from Integration Connections, if needed.",
+            "Select Test Connection.",
+            "Review the test result and Last Validation information."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If validation fails, check the connection details and account access before attempting an integration action."
+        },
+        {
+          "type": "paragraph",
+          "text": "A successful test should be followed by verification of the specific workflow your organisation intends to use."
+        },
+        {
+          "type": "heading",
+          "text": "Select the Jira boards"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Boards section provides the boards available to the connection."
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Test the connection to load accessible boards.",
+            "Use Refresh Boards when you need to reload the available choices.",
+            "Choose the boards intended for the connection.",
+            "Select Save Changes when you have changed the selection.",
+            "Reopen the connection and check Saved boards."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If an expected board is unavailable, ask your Jira administrator to check the connection account’s access."
+        },
+        {
+          "type": "caption",
+          "text": "Review saved boards and use Test Connection to check the configuration."
+        },
+        {
+          "type": "heading",
+          "text": "Check the connection’s position"
+        },
+        {
+          "type": "paragraph",
+          "text": "Return to Integration Connections and review:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Information",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Connection ID",
+              "The identifier of the connection you configured."
+            ],
+            [
+              "Name and Provider",
+              "The intended connection and Jira provider."
+            ],
+            [
+              "Status",
+              "The connection’s displayed status."
+            ],
+            [
+              "Last Validation",
+              "The recorded validation outcome and time."
+            ],
+            [
+              "Last Sync",
+              "Whether synchronisation information has been recorded."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Opening a connection also provides Recent Sync Runs."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the connection shows Not synced, or no sync runs have been recorded, do not assume that creating or testing it has synchronised tasks."
+        },
+        {
+          "type": "heading",
+          "text": "Maintain saved credentials"
+        },
+        {
+          "type": "paragraph",
+          "text": "An existing connection can show its API token as Configured."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use Replace only when an authorised credential change is required. A configured token does not need to be replaced simply to inspect the connection."
+        },
+        {
+          "type": "paragraph",
+          "text": "After an authorised credential update, save the change and test the connection again."
+        },
+        {
+          "type": "heading",
+          "text": "Common problems"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Create Connection is disabled",
+              "Complete the required provider and Jira configuration fields."
+            ],
+            [
+              "Validation fails",
+              "Check the base URL, account identifier, token and account access."
+            ],
+            [
+              "The expected board is missing",
+              "Refresh the board list and confirm the account can access that board."
+            ],
+            [
+              "The connection is Connected, but no sync is recorded",
+              "Review the intended integration workflow. Connection status and synchronisation are separate."
+            ],
+            [
+              "Validation succeeds, but an integration action fails",
+              "Review the error and permissions needed for that action."
+            ],
+            [
+              "Saved credentials display Configured",
+              "This indicates credentials are stored. Use Test Connection to check whether they currently work."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the configured connection in the supported workflow you need, then verify the resulting task or record in Jira."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "IN-04 — Send a risk treatment action to Jira and track its status",
+              "articleId": "send-a-risk-treatment-action-to-jira-and-track-its-status"
+            },
+            {
+              "text": "KI-04 — Jira tickets not syncing",
+              "articleId": "jira-tickets-not-syncing"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

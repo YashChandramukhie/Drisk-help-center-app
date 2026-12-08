@@ -1,0 +1,220 @@
+{
+  "id": "how-drisk-protects-your-data",
+  "slug": "how-drisk-protects-your-data",
+  "collectionId": "trust-and-data-protection",
+  "type": "concept",
+  "title": "How DRisk protects your data",
+  "summary": "When reviewing how your organisation’s information is handled in DRisk, consider the platform’s access settings, the applicable privacy and contractual documents, and the security information relevant to your subscription.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "find-drisk-s-privacy-policy-dpa-and-subscriber-agreement",
+    "understand-users-roles-permissions",
+    "password-reset-email-not-received"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When reviewing how your organisation’s information is handled in DRisk, consider the platform’s access settings, the applicable privacy and contractual documents, and the security information relevant to your subscription."
+        },
+        {
+          "type": "paragraph",
+          "text": "This article explains where to look for that information and how to request clarification. It does not provide a complete technical security specification."
+        },
+        {
+          "type": "heading",
+          "text": "Access to information"
+        },
+        {
+          "type": "paragraph",
+          "text": "DRisk provides user, role and permission management. Your organisation should assign access according to each person’s responsibilities and review that access when responsibilities change."
+        },
+        {
+          "type": "paragraph",
+          "text": "For guidance, see AD-01 — Understand users, roles and permissions.",
+          "links": [
+            {
+              "start": 18,
+              "end": 23,
+              "href": "/articles/understand-users-roles-permissions/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Permissions assigned to customer users are separate from the arrangements governing access by the service operator or its personnel. Ask for the applicable security documentation if you need information about operational or privileged access."
+        },
+        {
+          "type": "heading",
+          "text": "Privacy and contractual information"
+        },
+        {
+          "type": "paragraph",
+          "text": "The DRisk website provides a Privacy Policy link under Resources in the footer."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the policy to understand the processing it covers. For information about customer data processed through the service, also consult your organisation’s applicable agreement and any Data Processing Agreement or Addendum."
+        },
+        {
+          "type": "paragraph",
+          "text": "Check each document’s scope, date and named entity. A website privacy policy and a customer’s contractual processing terms serve different purposes."
+        },
+        {
+          "type": "paragraph",
+          "text": "See TR-02 — Find DRisk’s Privacy Policy, DPA and Subscriber Agreement for document-location guidance.",
+          "links": [
+            {
+              "start": 4,
+              "end": 9,
+              "href": "/articles/find-drisk-s-privacy-policy-dpa-and-subscriber-agreement/"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Technical and operational safeguards"
+        },
+        {
+          "type": "paragraph",
+          "text": "For a security assessment or procurement review, request current information covering the areas relevant to your organisation:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Area",
+            "Information to request"
+          ],
+          "rows": [
+            [
+              "Authentication and access",
+              "Supported sign-in methods, permission controls and arrangements for privileged access."
+            ],
+            [
+              "Data transmission and storage",
+              "Applicable encryption controls, hosting locations and the scope of those protections."
+            ],
+            [
+              "Organisational separation",
+              "How access to different customers’ information is separated."
+            ],
+            [
+              "Monitoring and maintenance",
+              "Relevant logging, vulnerability management and change-management practices."
+            ],
+            [
+              "Backup and recovery",
+              "Backup coverage, recovery arrangements and any applicable contractual commitments."
+            ],
+            [
+              "Incident handling",
+              "How suspected incidents are reported, investigated and communicated."
+            ],
+            [
+              "Service providers",
+              "Applicable sub-processor information and processing locations."
+            ],
+            [
+              "Retention and deletion",
+              "Retention rules, deletion arrangements and treatment of backup copies."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the current service documentation and applicable contractual terms when assessing these areas. Do not infer production safeguards from a test-environment screen."
+        },
+        {
+          "type": "heading",
+          "text": "Retention and deletion enquiries"
+        },
+        {
+          "type": "paragraph",
+          "text": "If your organisation needs information about retaining, exporting or deleting data:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Identify the relevant subscription and data involved.",
+            "Review the applicable privacy and contractual documents.",
+            "Contact your organisation’s DRisk account contact for clarification or routing.",
+            "Confirm the scope and consequences before requesting a change."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not assume that deleting an individual record immediately removes every related copy, retained record or backup."
+        },
+        {
+          "type": "heading",
+          "text": "Your organisation’s responsibilities"
+        },
+        {
+          "type": "paragraph",
+          "text": "Help protect information by:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Keeping passwords and integration credentials confidential.",
+            "Assigning access appropriate to each user’s responsibilities.",
+            "Reviewing access when people change roles or leave.",
+            "Sharing exported reports and documents only with authorised recipients.",
+            "Following your organisation’s information-handling procedures."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not include passwords, API tokens or reset links in support enquiries."
+        },
+        {
+          "type": "heading",
+          "text": "Ask a security or privacy question"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use the contact details in the applicable policy or agreement. If you cannot locate the appropriate contact, ask your DRisk account contact to route the enquiry."
+        },
+        {
+          "type": "paragraph",
+          "text": "Explain the information you need and the purpose of the request. For a suspected incident, also follow your organisation’s incident-reporting procedure promptly."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "TR-02 — Find DRisk’s Privacy Policy, DPA and Subscriber Agreement",
+              "articleId": "find-drisk-s-privacy-policy-dpa-and-subscriber-agreement"
+            },
+            {
+              "text": "AD-01 — Understand users, roles and permissions",
+              "articleId": "understand-users-roles-permissions"
+            },
+            {
+              "text": "KI-03 — Password reset email not received",
+              "articleId": "password-reset-email-not-received"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "[VERIFY: Supported authentication methods, role permissions, privileged access, and access-review practices. Do not claim that MFA or single sign-on is available unless confirmed.]",
+    "[VERIFY: Hosting environment, applicable encryption controls, storage locations, and any exceptions. Do not publish technical specifications or data-residency guarantees without approval.]",
+    "[VERIFY: Which practices apply to the production service. Do not publish recovery targets, monitoring coverage, or testing frequencies unless approved.]",
+    "[VERIFY: Published sub-processor list, responsible operating entity, and the applicable contractual arrangements.]",
+    "[VERIFY: Actual retention periods, deletion timelines, exceptions, and authorised request channels. Avoid promising immediate or complete deletion unless supported.]",
+    "[VERIFY: Alignment with the applicable Acceptable Use Policy and subscription terms.]"
+  ]
+}

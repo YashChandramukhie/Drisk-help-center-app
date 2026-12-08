@@ -1,6 +1,7 @@
 import type { HelpCentreCollection } from "../lib/content";
 import Link from "next/link";
 import type { HelpCentreArticle } from "../lib/content";
+import { ArticleTitle } from "./article-title";
 
 export function CollectionCard({ collection, articleCount, articles }: {
   collection: HelpCentreCollection;
@@ -30,13 +31,8 @@ export function CollectionCard({ collection, articleCount, articles }: {
                       href={`/articles/${article.slug}`}
                       className="font-semibold text-P-600 hover:text-P-800 hover:underline"
                     >
-                      {article.title}
+                      <ArticleTitle>{article.title}</ArticleTitle>
                     </Link>
-                    {article.status !== "published" && (
-                      <span className="ml-2 inline-flex rounded-full bg-amber-100 px-2 py-0.5 text-xs font-semibold text-amber-900">
-                        {article.status[0].toUpperCase() + article.status.slice(1)}
-                      </span>
-                    )}
                     <p className="mt-1 text-sm leading-6 text-N-600">{article.summary}</p>
                   </li>
                 ))}

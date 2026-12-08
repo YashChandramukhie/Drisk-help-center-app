@@ -1,0 +1,286 @@
+{
+  "id": "use-the-policy-template-library",
+  "slug": "use-the-policy-template-library",
+  "collectionId": "document-and-policy-management",
+  "type": "instructional",
+  "title": "Use the policy template library",
+  "summary": "Use a policy template as a starting point for preparing your organisation’s policy.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "upload-a-policy-and-manage-versions",
+    "send-a-policy-for-review-and-approval",
+    "link-a-policy-to-controls"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use a policy template as a starting point for preparing your organisation’s policy."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Import Template picker lets you browse available templates and preview their contents. Review and adapt the wording before submitting the document for review."
+        },
+        {
+          "type": "paragraph",
+          "text": "Using a template does not automatically make a policy approved, implemented or sufficient for a compliance requirement."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Can access the relevant document space.",
+            "Have permission to edit the working document.",
+            "Know which policy your organisation needs.",
+            "Have the information needed to adapt its scope, responsibilities and requirements."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Use a new or empty working page. Avoid importing into an existing policy containing information you need to retain."
+        },
+        {
+          "type": "heading",
+          "text": "1. Open the template picker"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Document Management.",
+            "Select Spaces and open the relevant workspace.",
+            "Open the editable working page intended for the policy.",
+            "Select Import template from the document actions."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Import Template window opens."
+        },
+        {
+          "type": "paragraph",
+          "text": "Depending on the layout, document actions may be available through the document’s three-dot menu."
+        },
+        {
+          "type": "heading",
+          "text": "2. Review the available templates"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open the POLICY category.",
+            "Select a suitable template.",
+            "Review its description, version and content preview."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Examples previously available in the picker include:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Template",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Information Security Policy",
+              "A starting point for documenting information security expectations."
+            ],
+            [
+              "Access Control Policy",
+              "A starting point for rules covering the granting, review and removal of access."
+            ],
+            [
+              "Supplier Security Policy",
+              "A starting point for documenting security expectations for supplier relationships."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Template availability may change. Choose from the options displayed in your workspace."
+        },
+        {
+          "type": "heading",
+          "text": "3. Import the selected template"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Confirm that you have selected the intended template.",
+            "Review its preview.",
+            "Select Import Template.",
+            "Check the resulting document before making further changes."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Select Cancel if you decide not to import a template."
+        },
+        {
+          "type": "heading",
+          "text": "4. Adapt the policy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the entire document and replace sample text, instructions and placeholders with your organisation’s information."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Area",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Purpose",
+              "Why the policy is needed."
+            ],
+            [
+              "Scope",
+              "The people, systems, locations and activities covered."
+            ],
+            [
+              "Responsibilities",
+              "Who implements, maintains and reviews the policy."
+            ],
+            [
+              "Policy requirements",
+              "The actions and rules the organisation has agreed to follow."
+            ],
+            [
+              "Review arrangements",
+              "How the policy will be kept current."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Replace placeholders such as [Company Name] and any instructions asking you to describe a process."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not retain a requirement solely because it appears in the template. Confirm that it reflects the organisation’s practices and applicable obligations."
+        },
+        {
+          "type": "heading",
+          "text": "5. Save and check the working document"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Select Edit if the document is not already in editing mode.",
+            "Make the required changes.",
+            "Select Update to save the working draft.",
+            "Reopen the document and confirm that the intended content appears.",
+            "Check for remaining placeholders, incomplete sections and incorrect organisation details."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Saving a working draft is separate from review, approval and publication."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The selected template’s content is available in the working document, has been adapted to your organisation and has been checked after saving."
+        },
+        {
+          "type": "paragraph",
+          "text": "The policy is ready for the applicable review process; it is not automatically approved."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Import template is unavailable",
+              "Confirm that you opened an editable page and have the required access. Uploaded PDFs may offer different actions."
+            ],
+            [
+              "Import Template is disabled in the picker",
+              "Select a template first."
+            ],
+            [
+              "The required template is not listed",
+              "Ask your administrator or support contact about availability."
+            ],
+            [
+              "Imported content does not appear",
+              "Check the current document and any message displayed before repeating the import."
+            ],
+            [
+              "The wording does not match your organisation",
+              "Adapt it with the responsible policy owner before requesting approval."
+            ],
+            [
+              "Sample text remains",
+              "Review every section and replace placeholders before submission."
+            ],
+            [
+              "Saved changes are missing",
+              "Check that Update completed successfully and that you reopened the intended document."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow your organisation’s policy review and approval process."
+        },
+        {
+          "type": "paragraph",
+          "text": "When appropriate, link the policy to the relevant controls."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "DP-02 — Upload a policy and manage versions",
+              "articleId": "upload-a-policy-and-manage-versions"
+            },
+            {
+              "text": "DP-03 — Send a policy for review and approval",
+              "articleId": "send-a-policy-for-review-and-approval"
+            },
+            {
+              "text": "DP-04 — Link a policy to controls",
+              "articleId": "link-a-policy-to-controls"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

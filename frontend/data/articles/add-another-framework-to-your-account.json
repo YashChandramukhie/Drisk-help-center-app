@@ -1,0 +1,345 @@
+{
+  "id": "add-another-framework-to-your-account",
+  "slug": "add-another-framework-to-your-account",
+  "collectionId": "frameworks-scoping-and-controls",
+  "type": "instructional",
+  "title": "Add Another Framework to Your Account",
+  "summary": "Choose the route appropriate to your organisation’s needs.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "view-and-select-compliance-framework",
+    "define-your-compliance-scope",
+    "understand-framework-requirements",
+    "create-customer-defined-control",
+    "supported-frameworks-and-versions"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Choose the route appropriate to your organisation’s needs."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Route",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Framework Catalog → Request access",
+              "Request a catalogue framework for import into your organisation."
+            ],
+            [
+              "Frameworks → Add Framework",
+              "Create an empty custom framework record."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Creating a custom record does not import the requirements or controls of a catalogue framework."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The required framework and version.",
+            "Whether it already exists in your workspace.",
+            "Whether you need catalogue content or a custom framework.",
+            "Any organisational approval required.",
+            "Your permission to perform the action."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Catalogue access and framework limits depend on your organisation’s plan. Ask your administrator if availability is unclear."
+        },
+        {
+          "type": "heading",
+          "text": "1. Request a catalogue framework"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Framework Catalog.",
+            "Search for the required framework.",
+            "Review its name, version, publisher and description.",
+            "Check its access status.",
+            "Select Request access, where available."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The request is sent directly; the previously inspected implementation does not provide a separate request form."
+        },
+        {
+          "type": "paragraph",
+          "text": "A DRisk operator reviews the request. Approval starts the framework import—it does not mean the import has already completed."
+        },
+        {
+          "type": "caption",
+          "text": "Review the framework’s details and availability before requesting access"
+        },
+        {
+          "type": "heading",
+          "text": "2. Track the request"
+        },
+        {
+          "type": "paragraph",
+          "text": "Return to Framework Catalog and check the framework card."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Displayed state",
+            "Meaning or next action"
+          ],
+          "rows": [
+            [
+              "Locked",
+              "Access has not been provisioned. Request access may be available."
+            ],
+            [
+              "Request pending",
+              "The request is awaiting review."
+            ],
+            [
+              "Importing",
+              "Import is running. Select Track progress, where available."
+            ],
+            [
+              "In use",
+              "The framework has been provisioned. Check it under Frameworks."
+            ],
+            [
+              "Import failed",
+              "Review the displayed information. Request again may be available."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Check the catalogue for progress rather than relying on a notification."
+        },
+        {
+          "type": "heading",
+          "text": "3. Cancel a pending request, if needed"
+        },
+        {
+          "type": "paragraph",
+          "text": "Where Cancel is available:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Select Cancel on the framework card.",
+            "Review Cancel framework request.",
+            "Select Cancel request to withdraw it, or Keep request to retain it."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Only pending requests can be cancelled through this action."
+        },
+        {
+          "type": "heading",
+          "text": "4. Verify the imported framework"
+        },
+        {
+          "type": "paragraph",
+          "text": "After import completes:"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Locate and open the framework.",
+            "Confirm its name and version.",
+            "Review its requirements, sections and controls."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Some catalogue frameworks contain predefined controls. Others provide sections under which your organisation creates controls. Follow the guidance displayed for the selected framework."
+        },
+        {
+          "type": "heading",
+          "text": "5. Create a custom framework instead"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use this route when your organisation intends to create its own framework record."
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Select Add Framework.",
+            "Complete the form."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Name",
+              "Required; maximum 200 characters."
+            ],
+            [
+              "Version",
+              "Optional; maximum 50 characters."
+            ],
+            [
+              "Description",
+              "Optional; maximum 1,000 characters."
+            ],
+            [
+              "Status",
+              "Required; select an available value."
+            ]
+          ]
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the information.",
+            "Select Add.",
+            "Locate the new record and verify its details."
+          ],
+          "start": 4
+        },
+        {
+          "type": "paragraph",
+          "text": "The name-and-version combination must be unique."
+        },
+        {
+          "type": "paragraph",
+          "text": "A custom framework starts empty. Open it and follow the supported control-creation process to add the required content."
+        },
+        {
+          "type": "caption",
+          "text": "Use Add Framework to create a custom framework record"
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "Either:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The requested catalogue framework has completed import and is available under Frameworks; or",
+            "An empty custom framework record has been created with the intended details."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A pending request is not a completed import."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "A framework limit has been reached",
+              "Review the message and contact your administrator. Use View your plan, where offered."
+            ],
+            [
+              "The framework is already In use",
+              "Open the existing record under Frameworks."
+            ],
+            [
+              "A request remains pending",
+              "Contact your administrator or DRisk support for assistance."
+            ],
+            [
+              "Import failed",
+              "Review the failure information. Use Request again, where available, or contact support."
+            ],
+            [
+              "A custom framework already exists",
+              "Check its name and version before creating another record."
+            ],
+            [
+              "The new custom framework has no content",
+              "Custom creation does not import catalogue requirements or controls. Add the required content through the supported process."
+            ],
+            [
+              "An error appears after requesting or adding",
+              "Check the catalogue status or framework list before repeating the action."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm the framework’s content, define its compliance scope and review the relevant controls."
+        },
+        {
+          "type": "paragraph",
+          "text": "For custom frameworks, prepare the organisation-defined controls required for your compliance programme."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "FW-01 — View and select a compliance framework",
+              "articleId": "view-and-select-compliance-framework"
+            },
+            {
+              "text": "FW-02 — Define your compliance scope",
+              "articleId": "define-your-compliance-scope"
+            },
+            {
+              "text": "FW-05 — Understand framework requirements",
+              "articleId": "understand-framework-requirements"
+            },
+            {
+              "text": "FW-08 — Create a customer-defined control",
+              "articleId": "create-customer-defined-control"
+            },
+            {
+              "text": "FW-13 — Supported frameworks and versions",
+              "articleId": "supported-frameworks-and-versions"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

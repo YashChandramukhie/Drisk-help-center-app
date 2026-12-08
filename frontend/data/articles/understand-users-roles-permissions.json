@@ -1,241 +1,242 @@
 {
-    "id":  "understand-users-roles-permissions",
-    "slug":  "understand-users-roles-permissions",
-    "collectionId":  "users-and-administration",
-    "type":  "concept",
-    "title":  "Understand Users, Roles and Permissions",
-    "summary":  "The User Management module allows authorised users to manage users, roles and departments within DRisk.",
-    "keywords":  [
-                     "Understand Users, Roles and Permissions",
-                     "DRisk",
-                     "Users and Administration"
-                 ],
-    "version":  "0.1",
-    "status":  "review",
-    "relatedArticleIds":  [
-                              "welcome-to-drisk",
-                              "drisk-platform-terminology",
-                              "sign-in-and-reset-your-password",
-                              "your-first-30-days",
-                              "invite-edit-and-deactivate-users",
-                              "change-a-user-s-role"
-                          ],
-    "relatedLinks":  [
-                         {
-                             "articleId":  "welcome-to-drisk",
-                             "label":  "GS-01 — Welcome to DRisk",
-                             "resolved":  true
-                         },
-                         {
-                             "articleId":  "drisk-platform-terminology",
-                             "label":  "GS-02 — DRisk platform terminology",
-                             "resolved":  true
-                         },
-                         {
-                             "articleId":  "sign-in-and-reset-your-password",
-                             "label":  "GS-03 — Sign in and reset your password",
-                             "resolved":  true
-                         },
-                         {
-                             "articleId":  "your-first-30-days",
-                             "label":  "GS-05 — Your first 30 days: quick-start checklist",
-                             "resolved":  true
-                         },
-                         {
-                             "articleId":  "invite-edit-and-deactivate-users",
-                             "label":  "AD-02 — Invite, edit and deactivate users",
-                             "resolved":  true
-                         },
-                         {
-                             "articleId":  "change-a-user-s-role",
-                             "label":  "AD-03 — Change a user’s role",
-                             "resolved":  true
-                         }
-                     ],
-    "contentOwner":  "To be assigned",
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The User Management module allows authorised users to manage users, roles and departments within DRisk."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "It may be used to:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Invite users",
-                                                          "Update user information",
-                                                          "Deactivate users",
-                                                          "Create and manage departments",
-                                                          "Assign users to departments",
-                                                          "Create and manage roles",
-                                                          "Assign roles and permissions",
-                                                          "Control access to DRisk modules",
-                                                          "Review user responsibilities"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Access to these functions depends on the permissions assigned to the user."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "users",
-                         "title":  "Users",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A user is an individual who has access to an organisation’s DRisk workspace."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A user record may include:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Name",
-                                                          "Email address",
-                                                          "Department",
-                                                          "Assigned role",
-                                                          "Account status",
-                                                          "Assigned responsibilities"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Each person should use their own account. Users should not share accounts or authentication information."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "roles",
-                         "title":  "Roles",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A role defines what a user is permitted to view or manage in DRisk."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Depending on the permissions available in DRisk, roles determine which actions a user can perform. Examples may include:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "View records",
-                                                          "Create records",
-                                                          "Edit records",
-                                                          "Delete records",
-                                                          "Assign responsibilities",
-                                                          "Review or approve items",
-                                                          "Manage users",
-                                                          "Change organisation settings",
-                                                          "Configure workflows or integrations"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A user should receive only the permissions necessary to perform their responsibilities. Access permissions and assigned responsibilities serve different purposes. A role determines which actions a user is allowed to perform, while an assignment identifies the work they are responsible for completing."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "permissions",
-                         "title":  "Permissions",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A permission is an individual access rule included within a role."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "For example, a role may permit a user to view controls but not approve them. Another role may allow a user to create risks but not manage user accounts."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Permissions should be reviewed when a user’s responsibilities change."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "departments",
-                         "title":  "Departments",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Departments represent organisational teams or business units."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Examples may include:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Information Technology",
-                                                          "Finance",
-                                                          "Human Resources",
-                                                          "Legal and Compliance",
-                                                          "Operations",
-                                                          "Internal Audit"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Departments help organise users according to their organisational teams or business units. Do not assume that assigning a department also grants access permissions or creates tasks."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "account-status",
-                         "title":  "Account status",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A user’s account status indicates their current account state. Review the status displayed in the user record and contact an authorised administrator if clarification or an access change is required."
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "access-management-principles",
-                         "title":  "Access management principles",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Authorised administrators should:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Provide access according to job responsibilities.",
-                                                          "Avoid assigning unnecessary permissions.",
-                                                          "Review access regularly.",
-                                                          "Update access when responsibilities change.",
-                                                          "Deactivate access promptly when it is no longer required.",
-                                                          "Avoid using shared user accounts.",
-                                                          "Maintain separation between submission and approval responsibilities where required."
-                                                      ]
-                                        }
-                                    ]
-                     },
-                     {
-                         "id":  "next-steps",
-                         "title":  "Next steps",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "If you need a new account, a change to your role or an update to your department, contact your organisation’s DRisk administrator. Explain the access required for your responsibilities."
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "understand-users-roles-permissions",
+  "slug": "understand-users-roles-permissions",
+  "collectionId": "users-and-administration",
+  "type": "concept",
+  "title": "Understand Users, Roles and Permissions",
+  "summary": "The User Management module allows authorised users to manage users, roles and departments within DRisk.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "welcome-to-drisk",
+    "drisk-platform-terminology",
+    "sign-in-and-reset-your-password",
+    "your-first-30-days",
+    "invite-edit-and-deactivate-users",
+    "change-a-user-s-role"
+  ],
+  "contentOwner": "To be assigned",
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The User Management module allows authorised users to manage users, roles and departments within DRisk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Available functions depend on your permissions. These may include inviting users, updating user information, assigning roles, managing departments and deactivating accounts."
+        },
+        {
+          "type": "paragraph",
+          "text": "Understanding users, roles and permissions helps your organisation provide appropriate access and assign responsibilities clearly."
+        },
+        {
+          "type": "heading",
+          "text": "Users"
+        },
+        {
+          "type": "paragraph",
+          "text": "A user is an individual with an account in an organisation’s DRisk workspace."
+        },
+        {
+          "type": "paragraph",
+          "text": "A user record may include:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Name.",
+            "Email address.",
+            "Department.",
+            "Assigned role.",
+            "Account status."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Users may also have responsibilities assigned elsewhere in DRisk, such as maintaining controls, reviewing documents or completing tasks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each person should use their own account. Do not share accounts, passwords or other authentication information."
+        },
+        {
+          "type": "heading",
+          "text": "Roles"
+        },
+        {
+          "type": "paragraph",
+          "text": "A role defines the permissions associated with a user’s access."
+        },
+        {
+          "type": "paragraph",
+          "text": "The actions available to a user depend on their assigned role and the permissions supported for each module. Review the role’s permission configuration to confirm what it allows."
+        },
+        {
+          "type": "paragraph",
+          "text": "Users should receive only the access needed for their responsibilities."
+        },
+        {
+          "type": "heading",
+          "text": "Access and assigned responsibilities"
+        },
+        {
+          "type": "paragraph",
+          "text": "Access permissions and assigned responsibilities serve different purposes:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Permissions determine which actions a user is allowed to perform.",
+            "Assignments identify the work a user is responsible for completing."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Assigning someone responsibility for a record does not necessarily give them permission to perform every action on it. Their access and the applicable workflow must also be considered."
+        },
+        {
+          "type": "heading",
+          "text": "Permissions"
+        },
+        {
+          "type": "paragraph",
+          "text": "A permission is an individual access rule associated with a role."
+        },
+        {
+          "type": "paragraph",
+          "text": "Access to a module does not necessarily allow every action within it. For example, being able to view a record does not establish that the user can edit or approve it."
+        },
+        {
+          "type": "paragraph",
+          "text": "If an action is unavailable, ask an authorised administrator to check your permissions. The record’s current state or workflow stage may also affect which actions are available."
+        },
+        {
+          "type": "paragraph",
+          "text": "Permissions should be reviewed when a user’s responsibilities change."
+        },
+        {
+          "type": "heading",
+          "text": "Departments"
+        },
+        {
+          "type": "paragraph",
+          "text": "Departments represent organisational teams or business units."
+        },
+        {
+          "type": "paragraph",
+          "text": "Examples include:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Information Technology.",
+            "Finance.",
+            "Human Resources.",
+            "Legal and Compliance.",
+            "Operations.",
+            "Internal Audit."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These are examples rather than a fixed list of departments supplied by DRisk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Departments help organise users. Do not assume that assigning a department also grants permissions, assigns ownership or creates tasks."
+        },
+        {
+          "type": "heading",
+          "text": "Account status"
+        },
+        {
+          "type": "paragraph",
+          "text": "A user’s account status indicates the account’s current state in DRisk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the status displayed for the user and contact an authorised administrator if clarification or an access change is required."
+        },
+        {
+          "type": "paragraph",
+          "text": "When access is no longer needed, follow your organisation’s access-removal process. Review outstanding responsibilities and arrange reassignment where necessary."
+        },
+        {
+          "type": "heading",
+          "text": "Access-management good practice"
+        },
+        {
+          "type": "paragraph",
+          "text": "Authorised administrators should follow their organisation’s access-management requirements, including:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Providing access according to job responsibilities.",
+            "Avoiding unnecessary permissions.",
+            "Reviewing access regularly.",
+            "Updating access when responsibilities change.",
+            "Deactivating access when it is no longer required.",
+            "Avoiding shared user accounts.",
+            "Separating submission and approval responsibilities where required.",
+            "Reviewing outstanding work when users change roles or leave."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These are organisational practices. Check the available DRisk configuration before relying on the platform to enforce a particular requirement automatically."
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Contact your organisation’s DRisk administrator if you need a new account, a role change or an update to your department."
+        },
+        {
+          "type": "paragraph",
+          "text": "Explain the access needed for your responsibilities and follow any approval process required by your organisation."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "GS-01 — Welcome to DRisk",
+              "articleId": "welcome-to-drisk"
+            },
+            {
+              "text": "GS-02 — DRisk platform terminology",
+              "articleId": "drisk-platform-terminology"
+            },
+            {
+              "text": "GS-03 — Sign in and reset your password",
+              "articleId": "sign-in-and-reset-your-password"
+            },
+            {
+              "text": "GS-05 — Your first 30 days: quick-start checklist",
+              "articleId": "your-first-30-days"
+            },
+            {
+              "text": "AD-02 — Invite, edit and deactivate users",
+              "articleId": "invite-edit-and-deactivate-users"
+            },
+            {
+              "text": "AD-03 — Change a user’s role",
+              "articleId": "change-a-user-s-role"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

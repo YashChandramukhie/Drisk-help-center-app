@@ -1,0 +1,312 @@
+{
+  "id": "upload-a-policy-and-manage-versions",
+  "slug": "upload-a-policy-and-manage-versions",
+  "collectionId": "document-and-policy-management",
+  "type": "instructional",
+  "title": "Upload a policy and manage versions",
+  "summary": "Upload a policy PDF to a document space so authorised users can locate it and manage subsequent revisions.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "use-the-policy-template-library",
+    "send-a-policy-for-review-and-approval",
+    "link-a-policy-to-controls"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Upload a policy PDF to a document space so authorised users can locate it and manage subsequent revisions."
+        },
+        {
+          "type": "paragraph",
+          "text": "The standard Upload route creates a draft. Uploading a document does not mean that it has been reviewed, approved or published."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Have access to the document space and permission to upload.",
+            "Have a readable PDF containing the intended policy.",
+            "Know which folder should contain it.",
+            "Have checked whether the policy already exists."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The standard Upload form has these requirements:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Item",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "File",
+              "One PDF at a time, up to 25 MB."
+            ],
+            [
+              "File Name",
+              "Required. Maximum 20 characters; emojis are not accepted."
+            ],
+            [
+              "Description",
+              "Optional. Maximum 100 characters; emojis are not accepted."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These requirements apply to Upload. Other upload options have different fields and behaviour."
+        },
+        {
+          "type": "heading",
+          "text": "1. Upload a policy PDF"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Document Management.",
+            "Open the relevant document space.",
+            "In the document tree, point to the destination folder.",
+            "Select its + button.",
+            "Select Upload.",
+            "In Upload Document, drag in the PDF or select Browse File.",
+            "Check File Name, which is populated from the selected file.",
+            "Add a Description, if needed.",
+            "Select Upload.",
+            "Open the document from the folder and confirm that the correct PDF appears."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "DRisk adds the .pdf extension when saving."
+        },
+        {
+          "type": "paragraph",
+          "text": "Check the title before uploading. A matching title in the same folder can update an existing document rather than create a separate record."
+        },
+        {
+          "type": "heading",
+          "text": "2. Upload a revised PDF"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use this process when the file is a revision of the same policy."
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Locate the existing policy.",
+            "Confirm its document space, folder and title.",
+            "Check that it is not locked for review.",
+            "From the same folder’s + menu, select Upload.",
+            "Choose the revised PDF.",
+            "Make sure File Name matches the existing policy’s title, excluding .pdf.",
+            "Select Upload.",
+            "Reopen the policy and check its current content, status and version history."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For the standard upload route, a matching document title in the same folder creates a new version of the existing document."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use a different title when the file should be a separate document."
+        },
+        {
+          "type": "paragraph",
+          "text": "Updating a published file through this route returns it to Draft. Complete the applicable review and publication process before treating the revision as approved."
+        },
+        {
+          "type": "heading",
+          "text": "3. View version history"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Open the policy document.",
+            "Open its actions menu and select Version History, or use the Version history toolbar button.",
+            "Review the available entries.",
+            "Check each entry’s status and approval information."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Depending on the document’s history, entries may display:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "A version or release label.",
+            "Current, Draft, Tagged, Not reviewed or Imported badges.",
+            "Creator and creation time.",
+            "Approval or finalised-import information."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A draft version is not the same as a published release."
+        },
+        {
+          "type": "heading",
+          "text": "4. Distinguish editable-page history from PDF history"
+        },
+        {
+          "type": "paragraph",
+          "text": "For editable document pages, version history provides Open and Compare actions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where Restore is available, it creates a new draft from an earlier snapshot. It does not automatically approve or publish the restored content."
+        },
+        {
+          "type": "paragraph",
+          "text": "For uploaded PDFs, do not rely on Open, Compare or Restore to verify or recover an earlier file until their behaviour has been confirmed for your deployment."
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep approved source copies in your organisation’s authorised document location."
+        },
+        {
+          "type": "heading",
+          "text": "5. Check which document action you are using"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Action",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Upload",
+              "Uploads a PDF through the standard draft route. A matching title in the same folder can create a revision."
+            ],
+            [
+              "Upload finalised",
+              "Imports an already-finalised document with version and approval metadata as a published document. Use only when authorised."
+            ],
+            [
+              "Create new version (editable)",
+              "Creates an editable successor to a PDF. It is different from uploading a revised PDF. Read the confirmation before proceeding."
+            ],
+            [
+              "Edit → Update",
+              "Saves changes to an editable working page. Review and publication remain separate."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Choose the action appropriate to the document’s actual approval state."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The intended PDF is available in the correct folder, either as a new document or a revision of an existing policy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Its content, status and version information have been checked. Uploading a revision has not been mistaken for approval or publication."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "The + button is unavailable",
+              "Clear document search, point to a folder and check upload permissions."
+            ],
+            [
+              "The file is rejected",
+              "Check the PDF format, size, filename and description limits."
+            ],
+            [
+              "A file below 25 MB still fails",
+              "Record the error and contact support. The deployed upload limit may differ from the form’s stated maximum."
+            ],
+            [
+              "A separate document was not created",
+              "Check whether its title matched an existing file in the same folder."
+            ],
+            [
+              "The policy is locked for review",
+              "Ask the owner or reviewer to confirm the appropriate revision process."
+            ],
+            [
+              "A published policy now shows Draft",
+              "Complete the required review and publication process for the revision."
+            ],
+            [
+              "Earlier PDF content cannot be opened or restored",
+              "Use your authorised source copies and report the issue. Do not delete the current document to attempt recovery."
+            ],
+            [
+              "Upload reports an unexpected error",
+              "Check whether the document or revision was saved before retrying."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Submit the working policy for review through the applicable process."
+        },
+        {
+          "type": "paragraph",
+          "text": "Check relevant control links after updating a policy; do not assume that every link or approval state behaves identically after revision."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "DP-01 — Use the policy template library",
+              "articleId": "use-the-policy-template-library"
+            },
+            {
+              "text": "DP-03 — Send a policy for review and approval",
+              "articleId": "send-a-policy-for-review-and-approval"
+            },
+            {
+              "text": "DP-04 — Link a policy to controls",
+              "articleId": "link-a-policy-to-controls"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

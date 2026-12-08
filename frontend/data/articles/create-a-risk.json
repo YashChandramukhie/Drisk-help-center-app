@@ -1,0 +1,290 @@
+{
+  "id": "create-a-risk",
+  "slug": "create-a-risk",
+  "collectionId": "risk-management",
+  "type": "instructional",
+  "title": "Create a risk",
+  "summary": "Create a risk within the core process it affects. Record the risk description, potential consequences, relevant confidentiality, integrity and availability impacts, and responsible risk owner.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "how-drisk-scores-risk",
+    "choose-a-treatment-and-record-residual-risk",
+    "review-the-risk-register-and-heatmap"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Create a risk within the core process it affects. Record the risk description, potential consequences, relevant confidentiality, integrity and availability impacts, and responsible risk owner."
+        },
+        {
+          "type": "paragraph",
+          "text": "Creating a risk begins the identification stage. Assessment and treatment are completed separately."
+        },
+        {
+          "type": "heading",
+          "text": "Before you begin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Make sure you:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Have permission to create risks.",
+            "Can access the relevant department and core process.",
+            "Know who should own the risk.",
+            "Have checked whether the same risk has already been recorded."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The department and core process must already be available."
+        },
+        {
+          "type": "heading",
+          "text": "1. Open the risk identification form"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Risk Management → Risk Assessment & Treatment.",
+            "Open the relevant department.",
+            "Open the relevant sub-department, if applicable.",
+            "Open the core process affected by the risk.",
+            "On the Risk Identification step, select Add Risk."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Add New Risk panel opens."
+        },
+        {
+          "type": "heading",
+          "text": "2. Enter the risk information"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "What to enter",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Risk Description",
+              "Describe the event or exposure. Include the affected system or activity where useful.",
+              "Required. Maximum 250 characters. Must be unique within the core process."
+            ],
+            [
+              "CIA Impact",
+              "Select Confidentiality, Integrity and/or Availability, as applicable.",
+              "Optional."
+            ],
+            [
+              "Risk Owner",
+              "Select the person responsible for following up the risk. Type in the selector to search for an active user.",
+              "Required."
+            ],
+            [
+              "Impact Description",
+              "Explain the potential consequences if the risk occurs.",
+              "Required. Maximum 500 characters."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Emojis are not accepted in the risk and impact descriptions."
+        },
+        {
+          "type": "heading",
+          "text": "Example"
+        },
+        {
+          "type": "heading",
+          "text": "Risk Description",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Departing employees retain access to the customer-information system because account removal is delayed."
+        },
+        {
+          "type": "heading",
+          "text": "CIA Impact",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Confidentiality and Integrity."
+        },
+        {
+          "type": "heading",
+          "text": "Impact Description",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Former employees could access or alter customer records after leaving, resulting in unauthorised disclosure, inaccurate information and investigation costs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Adapt the example to your organisation’s circumstances."
+        },
+        {
+          "type": "heading",
+          "text": "3. Add or submit the risk"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Review the risk description, CIA selections, owner and impact description.",
+            "Select the primary action displayed:",
+            "Check the confirmation message.",
+            "Locate the new record in the Risk List and review its status."
+          ],
+          "sublists": [
+            {
+              "after": 1,
+              "list": {
+                "type": "bullet-list",
+                "items": [
+                  "Submit for Approval when an active identification approval workflow is detected.",
+                  "Add Risk when no active identification approval workflow is detected."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "DRisk assigns the Risk ID automatically."
+        },
+        {
+          "type": "paragraph",
+          "text": "The manual creation form does not include a Save Draft button. Complete the required information before submitting."
+        },
+        {
+          "type": "heading",
+          "text": "4. Check the saved record"
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm that:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The risk appears under the intended core process.",
+            "The description and potential consequences are correct.",
+            "The correct owner is selected.",
+            "The CIA selections reflect the risk.",
+            "The displayed status is consistent with the submission result."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If an identification approval workflow is configured, the risk proceeds through that workflow."
+        },
+        {
+          "type": "paragraph",
+          "text": "Without an active identification approval workflow, identification can be approved automatically and the risk can move to Assessment Pending."
+        },
+        {
+          "type": "paragraph",
+          "text": "Check the resulting status before continuing. Successful identification does not mean assessment or treatment is complete."
+        },
+        {
+          "type": "heading",
+          "text": "Expected result"
+        },
+        {
+          "type": "paragraph",
+          "text": "The risk appears in the intended core process with an automatically assigned Risk ID, the recorded information and the resulting workflow status."
+        },
+        {
+          "type": "paragraph",
+          "text": "Once identification is approved, continue with risk assessment."
+        },
+        {
+          "type": "heading",
+          "text": "Troubleshooting"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Problem",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "The primary button is disabled",
+              "Complete Risk Description, Risk Owner and Impact Description. Check character limits and validation messages."
+            ],
+            [
+              "The risk owner does not appear",
+              "Type part of the active user’s name into the selector. The initial list shows a limited number of matches."
+            ],
+            [
+              "A duplicate-description message appears",
+              "Search the core process for the existing risk and review it before creating another record."
+            ],
+            [
+              "The form reports an error starting approval",
+              "Check the Risk List before retrying; the record may already have been saved. Ask the workflow administrator to investigate."
+            ],
+            [
+              "Add Risk is unavailable",
+              "Ask your administrator to check your permissions and access to the relevant department and core process."
+            ],
+            [
+              "The risk is awaiting identification approval",
+              "Follow the applicable approval process before proceeding to assessment."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review the assessment criteria and complete the assessment when the workflow allows."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then record the appropriate treatment and follow-up actions."
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "RM-01 — How DRisk scores risk",
+              "articleId": "how-drisk-scores-risk"
+            },
+            {
+              "text": "RM-04 — Choose a treatment and record residual risk",
+              "articleId": "choose-a-treatment-and-record-residual-risk"
+            },
+            {
+              "text": "RM-05 — Review the risk register and heatmap",
+              "articleId": "review-the-risk-register-and-heatmap"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": "supported-frameworks-and-versions",
+  "slug": "supported-frameworks-and-versions",
+  "collectionId": "frameworks-scoping-and-controls",
+  "type": "concept",
+  "title": "Supported Frameworks and Versions",
+  "summary": "Use Framework Catalog to check the framework entries and versions displayed for your organisation. Use Frameworks to review records already available in your workspace.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "view-and-select-compliance-framework",
+    "define-your-compliance-scope",
+    "understand-framework-requirements",
+    "create-customer-defined-control",
+    "add-another-framework-to-your-account"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use Framework Catalog to check the framework entries and versions displayed for your organisation. Use Frameworks to review records already available in your workspace."
+        },
+        {
+          "type": "paragraph",
+          "text": "Catalogue availability, workspace access and the content represented by a framework record are separate considerations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Confirm the intended framework and version before beginning compliance work."
+        },
+        {
+          "type": "heading",
+          "text": "1. Check the framework catalogue"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Framework Catalog.",
+            "Select All families or a relevant family filter.",
+            "Search for the required framework.",
+            "Review its displayed information."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Information",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Framework name",
+              "Whether it is the framework your organisation intends to use."
+            ],
+            [
+              "Version",
+              "The displayed edition or version identifier."
+            ],
+            [
+              "Publisher",
+              "The publisher recorded for the catalogue entry."
+            ],
+            [
+              "Description",
+              "What the entry represents and which content it covers."
+            ],
+            [
+              "Access information",
+              "Whether access is provisioned or a request is needed."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If a label or description appears incorrect, ask your administrator or support contact to verify it before relying on the entry."
+        },
+        {
+          "type": "heading",
+          "text": "2. Check frameworks already in your workspace"
+        },
+        {
+          "type": "ordered-list",
+          "items": [
+            "Go to Compliance Management → Frameworks.",
+            "Search for the required framework.",
+            "Check its name and version.",
+            "Open it and review its requirements, sections and controls."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A framework record may contain predefined controls, requirement sections for organisation-defined controls, or custom content."
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not assume that its title establishes complete coverage of the corresponding publication."
+        },
+        {
+          "type": "heading",
+          "text": "3. Interpret catalogue access states"
+        },
+        {
+          "type": "paragraph",
+          "text": "Where these states are displayed:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "State",
+            "Meaning or next action"
+          ],
+          "rows": [
+            [
+              "Locked",
+              "Access has not been provisioned. Check whether Request access is available."
+            ],
+            [
+              "Request pending",
+              "The request is awaiting review."
+            ],
+            [
+              "Importing",
+              "Import is in progress."
+            ],
+            [
+              "In use",
+              "The framework has been provisioned; review it under Frameworks."
+            ],
+            [
+              "Import failed",
+              "Review the displayed information and available retry or support options."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These are catalogue-access states. They do not indicate your organisation’s compliance or certification status."
+        },
+        {
+          "type": "paragraph",
+          "text": "An Active status on a workspace framework is also separate from implementation, assessment and approval."
+        },
+        {
+          "type": "heading",
+          "text": "4. Confirm the version required for your work"
+        },
+        {
+          "type": "paragraph",
+          "text": "Check the required version with the responsible compliance owner."
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "The organisation’s agreed compliance programme.",
+            "The scope and criteria of an upcoming audit.",
+            "Relevant customer or contractual requirements.",
+            "Any applicable amendments or transition arrangements."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not substitute another version solely because it is available in the catalogue."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the required version is missing, contact your administrator or DRisk support."
+        },
+        {
+          "type": "heading",
+          "text": "5. Review the effect of a version change"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before adopting another framework version, review:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Differences in requirements and control structure.",
+            "Existing applicability decisions.",
+            "Control relationships and implementation information.",
+            "Supporting evidence.",
+            "Compliance scope.",
+            "Statements of Applicability.",
+            "Audit preparation and outstanding work."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Do not assume that adding a version automatically migrates or updates existing records."
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow your organisation’s change-review process and confirm the supported DRisk procedure before making changes."
+        },
+        {
+          "type": "heading",
+          "text": "Common questions"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question",
+            "Guidance"
+          ],
+          "rows": [
+            [
+              "Is every catalogue entry available to my organisation?",
+              "Check its access information and your organisation’s entitlement with the administrator."
+            ],
+            [
+              "Does In use mean we are compliant?",
+              "No. It indicates framework provisioning, not compliance."
+            ],
+            [
+              "Why does a framework have no predefined controls?",
+              "Some entries provide requirements and sections under which your organisation adds controls."
+            ],
+            [
+              "Does a custom framework import official content?",
+              "Creating an empty custom record does not import catalogue requirements or controls."
+            ],
+            [
+              "Is the displayed version the correct one for our audit?",
+              "Confirm the required version and audit criteria with the responsible owner."
+            ],
+            [
+              "Will a newer version automatically update existing controls?",
+              "Do not assume migration or synchronisation. Confirm the supported process."
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Next steps"
+        },
+        {
+          "type": "paragraph",
+          "text": "Open the intended framework, confirm its content and review the agreed scope."
+        },
+        {
+          "type": "paragraph",
+          "text": "If additional access is required, follow FW-12 — Add another framework to your account.",
+          "links": [
+            {
+              "start": 41,
+              "end": 46,
+              "href": "/articles/add-another-framework-to-your-account/"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Related articles"
+        },
+        {
+          "type": "related-list",
+          "items": [
+            {
+              "text": "FW-01 — View and select a compliance framework",
+              "articleId": "view-and-select-compliance-framework"
+            },
+            {
+              "text": "FW-02 — Define your compliance scope",
+              "articleId": "define-your-compliance-scope"
+            },
+            {
+              "text": "FW-05 — Understand framework requirements",
+              "articleId": "understand-framework-requirements"
+            },
+            {
+              "text": "FW-08 — Create a customer-defined control",
+              "articleId": "create-customer-defined-control"
+            },
+            {
+              "text": "FW-12 — Add another framework to your account",
+              "articleId": "add-another-framework-to-your-account"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
