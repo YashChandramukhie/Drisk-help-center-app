@@ -1,19 +1,18 @@
 import Image from "next/image";
 import Link from "next/link";
 import { createArticleLinkIndex, splitArticleRelated } from "../lib/article-links";
-import { helpCentre } from "../lib/content";
+import { helpCentre, visibleArticles } from "../lib/content";
 import type { ContentBlock, HelpCentreArticle, ListBlock, TextLink } from "../lib/content";
 
-const articleLinks = createArticleLinkIndex(helpCentre.articles);
-const linkStyle = "font-semibold text-P-600 underline hover:text-P-800";
+const articleLinks = createArticleLinkIndex(helpCentre.articles, visibleArticles);
+const externalLinkStyle = "font-semibold text-P-600 underline hover:text-P-800";
 
 function LinkedText({ text, links: existing }: { text: string; links?: TextLink[] }) {
   const { links } = articleLinks.inline(text, existing);
-  const parts = links.map(({ start, end, href }, index) => {
-    const label = text.slice(start, end);
+  const parts = links.map(({ start, href, label }, index) => {
     const content = href.startsWith("/")
-      ? <Link href={href} className={linkStyle}>{label}</Link>
-      : <a href={href} className={linkStyle}>{label}</a>;
+      ? <Link href={href} className="article-link">{label}</Link>
+      : <a href={href} className={externalLinkStyle}>{label}</a>;
     return <span key={start}>{text.slice(links[index - 1]?.end ?? 0, start)}{content}</span>;
   });
   return <>{parts}{text.slice(links.at(-1)?.end ?? 0)}</>;
@@ -36,9 +35,9 @@ function ContentBlockView({ block }: { block: ContentBlock }) {
     case "paragraph":
       return <p className="whitespace-pre-line"><LinkedText text={block.text} links={block.links} /></p>;
     case "caption":
-      return <p className="text-sm italic">{block.text}</p>;
+      return <p className="text-sm italic"><LinkedText text={block.text} /></p>;
     case "heading":
-      return block.level === 3 ? <h4>{block.text}</h4> : <h3>{block.text}</h3>;
+      return block.level === 3 ? <h4><LinkedText text={block.text} /></h4> : <h3><LinkedText text={block.text} /></h3>;
     case "ordered-list":
     case "bullet-list":
       return <ArticleList block={block} />;
@@ -48,7 +47,7 @@ function ContentBlockView({ block }: { block: ContentBlock }) {
       return (
         <div className="overflow-x-auto">
           <table>
-            <thead><tr>{block.headers.map((header) => <th key={header} scope="col">{header}</th>)}</tr></thead>
+            <thead><tr>{block.headers.map((header) => <th key={header} scope="col"><LinkedText text={header} /></th>)}</tr></thead>
             <tbody>{block.rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td className="whitespace-pre-line" key={`${rowIndex}-${cellIndex}`}><LinkedText text={cell} /></td>)}</tr>)}</tbody>
           </table>
         </div>
@@ -59,7 +58,7 @@ function ContentBlockView({ block }: { block: ContentBlock }) {
           <a href={block.src} className="article-image-link" aria-label={`View full-size screenshot: ${block.alt}`}>
             <Image src={block.src} alt={block.alt} width={block.width ?? 1200} height={block.height ?? 675} />
           </a>
-          {block.caption && <figcaption>{block.caption}</figcaption>}
+          {block.caption && <figcaption><LinkedText text={block.caption} /></figcaption>}
         </figure>
       );
   }
@@ -89,7 +88,7 @@ export function ArticleContent({ article }: { article: HelpCentreArticle }) {
           <h2 id="related-heading" className="text-h2-m font-semibold md:text-h2">Related articles</h2>
           <ul className="mt-4 space-y-3">
             {links.map(({ href, label }) => (
-              <li key={href}><Link href={href} className={linkStyle}>{label}</Link></li>
+              <li key={href}><Link href={href} className="article-link">{label}</Link></li>
             ))}
           </ul>
         </section>

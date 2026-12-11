@@ -1,357 +1,391 @@
 {
-    "id":  "overview-of-drisk-modules",
-    "slug":  "overview-of-drisk-modules",
-    "collectionId":  "getting-started",
-    "type":  "concept",
-    "title":  "Overview of DRisk modules",
-    "summary":  "Learn how DRisk brings compliance, risk, audit, third-party management, documents, tasks and workflows together in one connected platform.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-                              "welcome-to-drisk",
-                              "drisk-platform-terminology",
-                              "navigate-drisk-dashboard",
-                              "your-first-30-days",
-                              "understand-users-roles-permissions",
-                              "view-and-select-compliance-framework"
-                          ],
-    "contentOwner":  null,
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "DRisk is an integrated governance, risk and compliance platform that helps organisations manage their compliance obligations, risks, audits, documents, third parties and assigned work within one system."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Instead of managing these activities through separate spreadsheets, emails and disconnected documents, DRisk connects related information across its modules. A compliance control can be linked to a requirement, supported by evidence, assigned to an owner, reviewed through a workflow and examined during an audit."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Use My Tasks and Task Board to review assigned work. The following sections explain the purpose of each module. The modules and features available to you may depend on your organisation’s configuration, subscription plan and assigned permissions."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "DRisk Modules",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Compliance Management",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The Compliance Management module helps organisations manage their compliance programmes."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "It can be used to:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Select applicable frameworks.",
-                                                          "Review framework requirements.",
-                                                          "Define the compliance scope.",
-                                                          "Activate controls from the control library.",
-                                                          "Create customer-defined controls.",
-                                                          "Map controls to requirements.",
-                                                          "Assign control owners.",
-                                                          "Link supporting evidence.",
-                                                          "Monitor compliance readiness.",
-                                                          "Prepare compliance information for audits."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Risk Management",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The Risk Management module helps organisations identify, assess, treat and monitor risks."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "It can be used to:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Create and maintain risks.",
-                                                          "Categorise risks.",
-                                                          "Link risks to assets.",
-                                                          "Assess inherent and residual risk.",
-                                                          "Select risk-treatment actions.",
-                                                          "Assign risk owners.",
-                                                          "Monitor the risk register.",
-                                                          "Review risk information through dashboards and heatmaps."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Audit Management",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The Audit Management module supports the planning, performance and monitoring of audits."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "It can be used to:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Create and schedule audits.",
-                                                          "Define the audit scope.",
-                                                          "Record audit activities.",
-                                                          "Document findings.",
-                                                          "Assign corrective actions.",
-                                                          "Monitor finding statuses.",
-                                                          "Review audit trails.",
-                                                          "Prepare information for internal or external auditors."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "image",
-                                            "src":  "/images/getting-started/audit-dashboard.png",
-                                            "width":  1429,
-                                            "height":  804,
-                                            "alt":  "Audit Dashboard showing findings by severity and status and an audit status trend"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Third-Party Risk Management",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The Third-Party Risk Management module supports the assessment and monitoring of vendors and other third parties."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "It can be used to:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Add and onboard vendors.",
-                                                          "Maintain third-party records.",
-                                                          "Send assessment questionnaires.",
-                                                          "Review assessment responses.",
-                                                          "Record third-party risks and findings.",
-                                                          "Assign follow-up actions.",
-                                                          "Monitor vendor-review schedules."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "My Tasks",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The My Tasks module provides each user with a personalised view of the work assigned to them."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Users may use it to:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "View assigned tasks.",
-                                                          "Check task priorities and due dates.",
-                                                          "Review task instructions.",
-                                                          "Update task progress.",
-                                                          "Submit completed work.",
-                                                          "Monitor overdue activities."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Task Board",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The Task Board provides a broader view of tasks and their progress."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "It may be used to:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Organise tasks by status.",
-                                                          "Monitor work across teams.",
-                                                          "View assigned users and due dates.",
-                                                          "Identify delayed or overdue work.",
-                                                          "Move tasks through the applicable stages.",
-                                                          "Monitor compliance, risk and audit-related activities."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Document Management",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The Document Management module helps organisations maintain documents and policies required for governance and compliance."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "It can be used to:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Upload organisational documents.",
-                                                          "Use approved document or policy templates.",
-                                                          "Maintain document versions.",
-                                                          "Send documents for review and approval.",
-                                                          "Link policies and documents to controls.",
-                                                          "Monitor document ownership and review dates."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "image",
-                                            "src":  "/images/getting-started/document-management.png",
-                                            "width":  1429,
-                                            "height":  804,
-                                            "alt":  "Document Management showing policy, evidence and register spaces"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "User Management",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The User Management module allows authorised users to manage users, roles and departments within DRisk."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "It may be used to:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Invite, update and deactivate users.",
-                                                          "Create and manage departments.",
-                                                          "Assign users to departments.",
-                                                          "Create and manage user roles.",
-                                                          "Assign roles and permissions to users.",
-                                                          "Control access to DRisk modules and functions.",
-                                                          "Review user, role and departmental responsibilities."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "image",
-                                            "src":  "/images/getting-started/user-management-roles.png",
-                                            "width":  1429,
-                                            "height":  804,
-                                            "alt":  "User Management Roles page showing role names, descriptions and statuses"
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Workflow Setup",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Workflow Setup allows authorised users to configure how work moves between users and stages."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "It may support:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "Review and approval processes.",
-                                                          "Status transitions.",
-                                                          "Task assignments.",
-                                                          "Escalation rules.",
-                                                          "Notifications.",
-                                                          "Requests for changes."
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Integration Hub",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The Integration Hub provides a catalogue of integration providers, including:"
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "ClickUp",
-                                                          "Confluence",
-                                                          "Datadog",
-                                                          "GitHub",
-                                                          "Jira",
-                                                          "monday.com",
-                                                          "ServiceNow"
-                                                      ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "The connections available to your organisation depend on its configuration and the capabilities enabled for each provider."
-                                        },
-                                        {
-                                            "type":  "image",
-                                            "src":  "/images/getting-started/integration-connections.png",
-                                            "width":  1429,
-                                            "height":  804,
-                                            "alt":  "Integration Connections showing demo connections, providers and sync statuses"
-                                        },
-                                        {
-                                            "type":  "image",
-                                            "src":  "/images/getting-started/integration-providers.png",
-                                            "width":  1429,
-                                            "height":  804,
-                                            "alt":  "Integration Providers showing provider names, categories and authentication types"
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Reports and DashboardsReports and dashboards provide views of information recorded in DRisk. Use the available views to review progress and identify records requiring attention."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Next stepsChoose the module relevant to your responsibilities and follow its task-specific Help Centre articles. If you need an introduction to the platform, see GS-01 — Welcome to DRisk."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "GS-01 — Welcome to DRisk",
-                                                          "GS-02 — DRisk platform terminology",
-                                                          "GS-04 — Navigate the DRisk dashboard",
-                                                          "GS-05 — Your first 30 days: quick-start checklist",
-                                                          "AD-01 — Understand users, roles and permissions",
-                                                          "FW-01 — View and select a compliance framework"
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "overview-of-drisk-modules",
+  "slug": "overview-of-drisk-modules",
+  "collectionId": "getting-started",
+  "type": "concept",
+  "title": "Overview of DRisk modules",
+  "summary": "Learn how DRisk brings compliance, risk, audit, third-party management, documents, tasks and workflows together in one connected platform.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "welcome-to-drisk",
+    "drisk-platform-terminology",
+    "navigate-drisk-dashboard",
+    "your-first-30-days",
+    "understand-users-roles-permissions",
+    "view-and-select-compliance-framework"
+  ],
+  "contentOwner": null,
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "DRisk is an integrated governance, risk and compliance platform that helps organisations manage their compliance obligations, risks, audits, documents, third parties and assigned work within one system."
+        },
+        {
+          "type": "paragraph",
+          "text": "Instead of managing these activities through separate spreadsheets, emails and disconnected documents, DRisk connects related information across its modules. A compliance control can be linked to a requirement, supported by evidence, assigned to an owner, reviewed through a workflow and examined during an audit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use My Tasks and Task Board to review assigned work. The following sections explain the purpose of each module. The modules and features available to you may depend on your organisation’s configuration, subscription plan and assigned permissions."
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-01.png",
+          "alt": "DRisk Overview screenshot"
+        }
+      ]
+    },
+    {
+      "id": "drisk-modules",
+      "title": "DRisk Modules",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Compliance Management",
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "The Compliance Management module helps organisations manage their compliance programmes."
+        },
+        {
+          "type": "paragraph",
+          "text": "It can be used to:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Select applicable frameworks.",
+            "Review framework requirements.",
+            "Define the compliance scope.",
+            "Activate controls from the control library.",
+            "Create customer-defined controls.",
+            "Map controls to requirements.",
+            "Assign control owners.",
+            "Link supporting evidence.",
+            "Monitor compliance readiness.",
+            "Prepare compliance information for audits."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-01.png",
+          "alt": "DRisk Compliance Management screenshot"
+        }
+      ]
+    },
+    {
+      "id": "risk-management",
+      "title": "Risk Management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Risk Management module helps organisations identify, assess, treat and monitor risks."
+        },
+        {
+          "type": "paragraph",
+          "text": "It can be used to:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Create and maintain risks.",
+            "Categorise risks.",
+            "Link risks to assets.",
+            "Assess inherent and residual risk.",
+            "Select risk-treatment actions.",
+            "Assign risk owners.",
+            "Monitor the risk register.",
+            "Review risk information through dashboards and heatmaps."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-02.png",
+          "alt": "DRisk Risk Management screenshot"
+        }
+      ]
+    },
+    {
+      "id": "audit-management",
+      "title": "Audit Management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Audit Management module supports the planning, performance and monitoring of audits."
+        },
+        {
+          "type": "paragraph",
+          "text": "It can be used to:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Create and schedule audits.",
+            "Define the audit scope.",
+            "Record audit activities.",
+            "Document findings.",
+            "Assign corrective actions.",
+            "Monitor finding statuses.",
+            "Review audit trails.",
+            "Prepare information for internal or external auditors."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-03.png",
+          "alt": "DRisk Audit Management screenshot"
+        }
+      ]
+    },
+    {
+      "id": "third-party-risk-management",
+      "title": "Third-Party Risk Management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Third-Party Risk Management module supports the assessment and monitoring of vendors and other third parties."
+        },
+        {
+          "type": "paragraph",
+          "text": "It can be used to:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Add and onboard vendors.",
+            "Maintain third-party records.",
+            "Send assessment questionnaires.",
+            "Review assessment responses.",
+            "Record third-party risks and findings.",
+            "Assign follow-up actions.",
+            "Monitor vendor-review schedules."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-04.png",
+          "alt": "DRisk Third-Party Risk Management screenshot"
+        }
+      ]
+    },
+    {
+      "id": "my-tasks",
+      "title": "My Tasks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The My Tasks module provides each user with a personalised view of the work assigned to them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Users may use it to:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "View assigned tasks.",
+            "Check task priorities and due dates.",
+            "Review task instructions.",
+            "Update task progress.",
+            "Submit completed work.",
+            "Monitor overdue activities."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-05.png",
+          "alt": "DRisk My Tasks screenshot"
+        }
+      ]
+    },
+    {
+      "id": "task-board",
+      "title": "Task Board",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Task Board provides a broader view of tasks and their progress."
+        },
+        {
+          "type": "paragraph",
+          "text": "It may be used to:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Organise tasks by status.",
+            "Monitor work across teams.",
+            "View assigned users and due dates.",
+            "Identify delayed or overdue work.",
+            "Move tasks through the applicable stages.",
+            "Monitor compliance, risk and audit-related activities."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "document-management",
+      "title": "Document Management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Document Management module helps organisations maintain documents and policies required for governance and compliance."
+        },
+        {
+          "type": "paragraph",
+          "text": "It can be used to:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Upload organisational documents.",
+            "Use approved document or policy templates.",
+            "Maintain document versions.",
+            "Send documents for review and approval.",
+            "Link policies and documents to controls.",
+            "Monitor document ownership and review dates."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-06.png",
+          "alt": "DRisk Document Management screenshot"
+        }
+      ]
+    },
+    {
+      "id": "user-management",
+      "title": "User Management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The User Management module allows authorised users to manage users, roles and departments within DRisk."
+        },
+        {
+          "type": "paragraph",
+          "text": "It may be used to:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Invite, update and deactivate users.",
+            "Create and manage departments.",
+            "Assign users to departments.",
+            "Create and manage user roles.",
+            "Assign roles and permissions to users.",
+            "Control access to DRisk modules and functions.",
+            "Review user, role and departmental responsibilities."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-07.png",
+          "alt": "DRisk User Management screenshot"
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-08.png",
+          "alt": "DRisk User Management screenshot"
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-09.png",
+          "alt": "DRisk User Management screenshot"
+        }
+      ]
+    },
+    {
+      "id": "workflow-setup",
+      "title": "Workflow Setup",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Workflow Setup allows authorised users to configure how work moves between users and stages."
+        },
+        {
+          "type": "paragraph",
+          "text": "It may support:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "Review and approval processes.",
+            "Status transitions.",
+            "Task assignments.",
+            "Escalation rules.",
+            "Notifications.",
+            "Requests for changes."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-10.png",
+          "alt": "DRisk Workflow Setup screenshot"
+        }
+      ]
+    },
+    {
+      "id": "integration-hub",
+      "title": "Integration Hub",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Integration Hub provides a catalogue of integration providers, including:"
+        },
+        {
+          "type": "bullet-list",
+          "items": [
+            "ClickUp",
+            "Confluence",
+            "Datadog",
+            "GitHub",
+            "Jira",
+            "monday.com",
+            "ServiceNow"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The connections available to your organisation depend on its configuration and the capabilities enabled for each provider."
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-11.png",
+          "alt": "DRisk Integration Hub screenshot"
+        },
+        {
+          "type": "image",
+          "src": "/images/getting-started/gs-06-12.png",
+          "alt": "DRisk Integration Hub screenshot"
+        }
+      ]
+    },
+    {
+      "id": "reports-and-dashboards",
+      "title": "Reports and Dashboards",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Reports and dashboards provide views of information recorded in DRisk. Use the available views to review progress and identify records requiring attention."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Next steps",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Choose the module relevant to your responsibilities and follow its task-specific Help Centre articles. If you need an introduction to the platform, see GS-01 — Welcome to DRisk."
+        }
+      ]
+    }
+  ]
 }
