@@ -244,7 +244,7 @@ test("omits withheld screenshot captions and placeholders from production", () =
   assert.ok(preview.some((block) => block.type === "caption"));
   assert.ok(preview.some(placeholder));
   assert.equal(production.some((block) => block.type === "caption" || placeholder(block)), false);
-  assert.equal(images.length, 12);
+  assert.equal(images.length, 21);
   assert.equal(images.filter((block) => block.caption).length, 7);
   assert.deepEqual(images, blocks(helpCentre.articles.filter(({ status }) => status === "published"))
     .filter((block) => block.type === "image"));
