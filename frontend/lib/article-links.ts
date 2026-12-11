@@ -31,9 +31,9 @@ export function splitArticleRelated(article: HelpCentreArticle) {
   return { sections, references };
 }
 
-export function createArticleLinkIndex(articles: HelpCentreArticle[]) {
+export function createArticleLinkIndex(articles: HelpCentreArticle[], visibleArticles: HelpCentreArticle[]) {
   const byId = new Map(articles.map((article) => [article.id, article]));
-  const publishedRoutes = new Set(articles.filter(({ status }) => status === "published").map(({ slug }) => `/articles/${slug}/`));
+  const visibleRoutes = new Map(visibleArticles.map(({ slug, title }) => [`/articles/${slug}/`, title]));
   const labelsByCode = new Map<string, Set<string>>();
   const remember = (code: string, title: string) => {
     const names = labelsByCode.get(code) ?? new Set<string>();
@@ -63,11 +63,11 @@ export function createArticleLinkIndex(articles: HelpCentreArticle[]) {
       const target = id ? byId.get(id) : undefined;
       if (!target || (articleId && articleId !== id)) {
         unavailable.add(`${text} (unresolved catalogue reference)`);
-      } else if (target.status !== "published") {
+      } else if (!visibleRoutes.has(`/articles/${target.slug}/`)) {
         unavailable.add(`${codeById.get(target.id) ?? target.id} — ${target.title} (${target.status})`);
       } else if (target.id !== article.id) {
         const code = codeById.get(target.id);
-        if (code) targets.set(target.id, { href: `/articles/${target.slug}/`, label: `${code} — ${target.title}` });
+        if (code) targets.set(target.id, { href: `/articles/${target.slug}/`, label: target.title });
         else unavailable.add(`${target.title} (no source article ID)`);
       }
     }
@@ -75,8 +75,8 @@ export function createArticleLinkIndex(articles: HelpCentreArticle[]) {
   }
 
   function inline(text: string, existing: TextLink[] = []) {
-    const links = existing.filter(({ href }) => !href.startsWith("/") || publishedRoutes.has(href));
-    const unavailable = new Set(existing.filter(({ href }) => href.startsWith("/") && !publishedRoutes.has(href)).map(({ href }) => href));
+    const links = existing.filter(({ href }) => !href.startsWith("/") || visibleRoutes.has(href));
+    const unavailable = new Set(existing.filter(({ href }) => href.startsWith("/") && !visibleRoutes.has(href)).map(({ href }) => href));
     for (const match of text.matchAll(referenceCode)) {
       const code = match[0];
       const start = match.index;
@@ -84,7 +84,7 @@ export function createArticleLinkIndex(articles: HelpCentreArticle[]) {
       const separator = text.slice(codeEnd).match(/^\s*(?:—|–|â€”|â€“|-)\s+/);
       const target = byId.get(articleIdsByCode[code]);
       if (!target && !separator) continue;
-      if (!target || target.status !== "published") {
+      if (!target || !visibleRoutes.has(`/articles/${target.slug}/`)) {
         unavailable.add(`${code} (${target?.status ?? "unknown article ID"})`);
         continue;
       }
@@ -102,7 +102,13 @@ export function createArticleLinkIndex(articles: HelpCentreArticle[]) {
         links[overlap] = { start, end, href };
       }
     }
-    return { links: links.sort((a, b) => a.start - b.start), unavailable: [...unavailable] };
+    return {
+      links: links.sort((a, b) => a.start - b.start).map((link) => ({
+        ...link,
+        label: visibleRoutes.get(link.href) ?? text.slice(link.start, link.end),
+      })),
+      unavailable: [...unavailable],
+    };
   }
 
   return { related, inline };
