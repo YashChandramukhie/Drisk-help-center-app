@@ -26,7 +26,7 @@ const baseArticle = {
   lastReviewedDate: null,
 };
 
-function article(status: HelpCentreArticle["status"], id = status): HelpCentreArticle {
+function article(status: HelpCentreArticle["status"], id: string = status): HelpCentreArticle {
   return { ...baseArticle, id, slug: id, status };
 }
 
@@ -144,35 +144,72 @@ test("uses the 60-article source inventory and intended collection mappings", ()
 });
 
 test("consolidates GS-06 references and excludes held articles from public discovery", () => {
-  const index = createArticleLinkIndex(helpCentre.articles);
   const article = helpCentre.articles.find(({ id }) => id === articleIdsByCode["GS-06"]);
   assert.ok(article);
   const { sections } = splitArticleRelated(article);
   const blocks = sections?.flatMap((section) => section.blocks) ?? [];
   assert.equal(blocks.some((block) => block.type === "heading" && block.text === "Related articles"), false);
+  const publicArticles = filterVisibleArticles(helpCentre.articles, false);
+  const previewArticles = filterVisibleArticles(helpCentre.articles, true);
+  const catalogue = createArticleLinkIndex(helpCentre.articles, publicArticles);
+  const { links: currentLinks } = catalogue.related(article);
+  assert.deepEqual(currentLinks, article.relatedArticleIds.flatMap((id) => {
+    const target = helpCentre.articles.find((entry) => entry.id === id);
+    return target?.status === "published" ? [{ label: target.title, href: `/articles/${target.slug}/` }] : [];
+  }));
+
+  const index = createArticleLinkIndex(helpCentre.articles, previewArticles);
   const { links } = index.related(article);
-  assert.equal(links.length, 6);
-  assert.deepEqual(links[0], { label: "GS-01 — Welcome to DRisk", href: "/articles/welcome-to-drisk/" });
+  assert.deepEqual(links, article.relatedArticleIds.map((id) => {
+    const target = previewArticles.find((entry) => entry.id === id);
+    assert.ok(target);
+    return { label: target.title, href: `/articles/${target.slug}/` };
+  }));
+  assert.deepEqual(links[0], { label: "Welcome to DRisk", href: "/articles/welcome-to-drisk/" });
   const paragraph = blocks.find((block) => block.type === "paragraph" && block.text.includes("see GS-01"));
   assert.ok(paragraph?.type === "paragraph");
   const [inline] = index.inline(paragraph.text).links;
   assert.equal(inline.href, links[0].href);
-  assert.equal(paragraph.text.slice(inline.start, inline.end), links[0].label);
+  assert.equal(inline.label, links[0].label);
+  assert.equal(paragraph.text.slice(inline.start, inline.end), "GS-01 — Welcome to DRisk");
+  assert.equal(paragraph.text.slice(inline.end), ".");
+  if (!currentLinks.some(({ href }) => href === inline.href)) {
+    assert.deepEqual(catalogue.inline(paragraph.text).links, []);
+  }
 
-  const publicArticles = filterVisibleArticles(helpCentre.articles, false);
   const publicSearch = publicArticles.map(toSearchArticle);
-  const previewArticles = filterVisibleArticles(helpCentre.articles, true);
   for (const code of ["EV-02", "TW-02", "IN-02", "IN-03"]) {
     const id = articleIdsByCode[code];
     assert.equal(getVisibleArticle(id, publicArticles), undefined);
     assert.equal(getVisibleArticle(id, previewArticles)?.status, "hold");
     assert.equal(publicSearch.some(({ slug }) => slug === id), false);
-    assert.equal(publicArticles.some((item) => index.related(item).links.some(({ href }) => href === `/articles/${id}/`)), false);
-    assert.deepEqual(index.inline(`See ${code} — Held article.`).links, []);
+    assert.equal(publicArticles.some((item) => catalogue.related(item).links.some(({ href }) => href === `/articles/${id}/`)), false);
+    assert.deepEqual(catalogue.inline(`See ${code} — Held article.`).links, []);
+    assert.equal(index.inline(`See ${code}`).links[0]?.href, `/articles/${id}/`);
   }
   assert.equal(getCollectionArticleCount("evidence", publicArticles), 2);
   assert.equal(getCollectionArticleCount("tasks-and-workflows", publicArticles), 2);
   assert.equal(getCollectionArticleCount("integrations", publicArticles), 2);
+});
+
+test("uses canonical inline titles while preserving offsets and external link text", () => {
+  const id = articleIdsByCode["AD-01"];
+  const target = { ...article("published", id), title: "Understand Users, Roles and Permissions" };
+  const index = createArticleLinkIndex([target], [target]);
+  const href = `/articles/${id}/`;
+  const text = "See AD-01 — Understand users, roles and permissions, then read more.";
+  const start = text.indexOf("AD-01");
+  const end = text.indexOf(", then");
+  assert.deepEqual(index.inline(text, [{ start, end: start + 5, href }]).links, [
+    { start, end, href, label: target.title },
+  ]);
+  assert.deepEqual(index.inline("AD-01", [{ start: 0, end: 5, href: "https://example.com/" }]).links, [
+    { start: 0, end: 5, href: "https://example.com/", label: "AD-01" },
+  ]);
+  assert.deepEqual(index.inline("See ZZ-99 — Missing article."), {
+    links: [],
+    unavailable: ["ZZ-99 (unknown article ID)"],
+  });
 });
 
 test("keeps verification notes in source data and out of visible article content", () => {

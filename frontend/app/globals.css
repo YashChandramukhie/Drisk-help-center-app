@@ -121,6 +121,22 @@
     color: var(--color-P-900);
   }
 
+  .article-link {
+    color: var(--color-P-600);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .article-link:hover {
+    color: var(--color-P-800);
+    background-color: var(--color-P-50);
+  }
+
+  .article-link:focus-visible {
+    outline: 2px solid var(--color-P-700);
+    outline-offset: 2px;
+  }
+
   .article-content {
     margin-top: 3rem;
     max-width: 46rem;
