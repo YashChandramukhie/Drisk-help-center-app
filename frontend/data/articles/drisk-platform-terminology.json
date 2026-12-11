@@ -1,588 +1,579 @@
 {
-    "id":  "drisk-platform-terminology",
-    "slug":  "drisk-platform-terminology",
-    "collectionId":  "getting-started",
-    "type":  "concept",
-    "title":  "DRisk Platform Terminology",
-    "summary":  "This article explains the common terms used throughout the DRisk platform and Help Centre. Understanding these terms will help users navigate the platform and follow the instructions provided in other articles.",
-    "keywords":  [
-
-                 ],
-    "status":  "published",
-    "relatedArticleIds":  [
-                              "welcome-to-drisk",
-                              "navigate-drisk-dashboard",
-                              "overview-of-drisk-modules",
-                              "understand-users-roles-permissions",
-                              "how-drisk-scores-risk",
-                              "understand-vendor-risk-scores"
-                          ],
-    "contentOwner":  "To be assigned",
-    "lastReviewedDate":  null,
-    "sections":  [
-                     {
-                         "id":  "overview",
-                         "title":  "Overview",
-                         "blocks":  [
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "This article explains terms used in DRisk and the Help Centre."
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "Some terms describe general governance, risk and compliance concepts. Others are labels for particular DRisk screens or fields. The features and actions available to you depend on your organisation’s configuration and your assigned access."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "General platform terminology",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "table",
-                                            "headers":  [
-                                                            "Term",
-                                                            "Meaning"
-                                                        ],
-                                            "rows":  [
-                                                         [
-                                                             "Organisation",
-                                                             "The organisation whose information and activities you access in DRisk."
-                                                         ],
-                                                         [
-                                                             "User",
-                                                             "A person with an account providing access to DRisk."
-                                                         ],
-                                                         [
-                                                             "Role",
-                                                             "An access configuration associated with a user’s responsibilities. Check its assigned permissions rather than relying on its name alone."
-                                                         ],
-                                                         [
-                                                             "Permission",
-                                                             "An access rule governing whether a user can view information or perform an action."
-                                                         ],
-                                                         [
-                                                             "Department",
-                                                             "An organisational unit used to structure relevant records and responsibilities."
-                                                         ],
-                                                         [
-                                                             "Module",
-                                                             "A functional area, such as Compliance Management or Risk Management."
-                                                         ],
-                                                         [
-                                                             "Dashboard",
-                                                             "A summary view of selected information, measures or activities."
-                                                         ],
-                                                         [
-                                                             "Record",
-                                                             "Information maintained in DRisk, such as a risk, control, vendor or task."
-                                                         ],
-                                                         [
-                                                             "Status",
-                                                             "The recorded state of an item or activity. Its meaning depends on the relevant workflow."
-                                                         ],
-                                                         [
-                                                             "Owner",
-                                                             "The person recorded as responsible for an item."
-                                                         ],
-                                                         [
-                                                             "Assignee",
-                                                             "The person assigned to carry out a task or action."
-                                                         ],
-                                                         [
-                                                             "Due date",
-                                                             "The date by which an activity is expected to be completed."
-                                                         ],
-                                                         [
-                                                             "Notification",
-                                                             "A message about an assignment, event or required action."
-                                                         ]
-                                                     ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Frameworks, scoping and controls",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "table",
-                                            "headers":  [
-                                                            "Term",
-                                                            "Meaning"
-                                                        ],
-                                            "rows":  [
-                                                         [
-                                                             "Compliance framework",
-                                                             "A set of requirements or criteria used to organise a compliance programme."
-                                                         ],
-                                                         [
-                                                             "Framework version",
-                                                             "The edition or release of a framework recorded in DRisk."
-                                                         ],
-                                                         [
-                                                             "Requirement",
-                                                             "An obligation or criterion within a framework."
-                                                         ],
-                                                         [
-                                                             "Compliance scope",
-                                                             "The boundaries of the compliance activity, including relevant organisational areas and processes."
-                                                         ],
-                                                         [
-                                                             "ISMS",
-                                                             "Information Security Management System."
-                                                         ],
-                                                         [
-                                                             "ISMS Scope",
-                                                             "The DRisk area used to review and define scope information for the selected framework."
-                                                         ],
-                                                         [
-                                                             "Control",
-                                                             "A measure used to address a risk or compliance requirement."
-                                                         ],
-                                                         [
-                                                             "Control library",
-                                                             "A collection of controls available for use in the platform."
-                                                         ],
-                                                         [
-                                                             "Customer-defined control",
-                                                             "A control created to address the organisation’s particular needs."
-                                                         ],
-                                                         [
-                                                             "Control owner",
-                                                             "The person responsible for the control’s implementation, maintenance or review."
-                                                         ],
-                                                         [
-                                                             "Control mapping",
-                                                             "A recorded relationship between a control and a framework requirement."
-                                                         ],
-                                                         [
-                                                             "Applicable / Not Applicable",
-                                                             "An indication of whether an item is relevant to the defined scope. Follow the relevant procedure for recording the decision and supporting information."
-                                                         ],
-                                                         [
-                                                             "Statement of Applicability (SoA)",
-                                                             "A document recording control applicability and related information, including implementation and justification information where provided."
-                                                         ],
-                                                         [
-                                                             "Compliance readiness",
-                                                             "A view of recorded progress and gaps relevant to a compliance review. It is not a guarantee of certification or compliance."
-                                                         ],
-                                                         [
-                                                             "Control Gap Score (CGS)",
-                                                             "A score representing control gaps under the applicable scoring method."
-                                                         ]
-                                                     ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Evidence",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "table",
-                                            "headers":  [
-                                                            "Term",
-                                                            "Meaning"
-                                                        ],
-                                            "rows":  [
-                                                         [
-                                                             "Evidence",
-                                                             "Information supporting the assessment of a control, requirement or activity."
-                                                         ],
-                                                         [
-                                                             "Folderize",
-                                                             "The evidence organisation and file-management feature referred to in the Help Centre."
-                                                         ],
-                                                         [
-                                                             "Evidence link",
-                                                             "A recorded association between supporting information and the relevant item."
-                                                         ],
-                                                         [
-                                                             "Missing evidence",
-                                                             "Expected supporting information that is absent or has not been associated with the relevant item."
-                                                         ],
-                                                         [
-                                                             "Evidence coverage",
-                                                             "A measure of evidence availability under the relevant calculation. It does not, by itself, establish evidence quality or control effectiveness."
-                                                         ]
-                                                     ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Risk Management",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "table",
-                                            "headers":  [
-                                                            "Term",
-                                                            "Meaning"
-                                                        ],
-                                            "rows":  [
-                                                         [
-                                                             "Risk",
-                                                             "An uncertain event or condition that could affect organisational objectives."
-                                                         ],
-                                                         [
-                                                             "Risk Registry",
-                                                             "The DRisk screen listing organisational risks and their available status and scoring information."
-                                                         ],
-                                                         [
-                                                             "Risk register",
-                                                             "The general term for a maintained record of risks."
-                                                         ],
-                                                         [
-                                                             "Risk Bank",
-                                                             "A collection of potential risk descriptions and associated information available in DRisk."
-                                                         ],
-                                                         [
-                                                             "Likelihood",
-                                                             "An assessment of how likely a risk event is to occur."
-                                                         ],
-                                                         [
-                                                             "Impact",
-                                                             "The assessed consequence of a risk event."
-                                                         ],
-                                                         [
-                                                             "Inherent risk",
-                                                             "Risk assessed before considering the effects of relevant controls or treatment."
-                                                         ],
-                                                         [
-                                                             "Residual risk",
-                                                             "Risk remaining after the effects of relevant controls or treatment are considered."
-                                                         ],
-                                                         [
-                                                             "Risk treatment",
-                                                             "The selected approach to managing a risk. The treatment form provides Avoid, Accept, Transfer and Control options."
-                                                         ],
-                                                         [
-                                                             "Action-plan item",
-                                                             "An individual action recorded within a risk treatment plan."
-                                                         ],
-                                                         [
-                                                             "Weightage",
-                                                             "The contribution assigned to an item within a weighted calculation or action plan."
-                                                         ],
-                                                         [
-                                                             "Risk owner",
-                                                             "The person responsible for overseeing a risk."
-                                                         ],
-                                                         [
-                                                             "Risk Matrix",
-                                                             "The view opened through View Matrix, arranged by risk likelihood and business impact."
-                                                         ],
-                                                         [
-                                                             "CIA Impact",
-                                                             "Indicators for Confidentiality, Integrity and Availability."
-                                                         ],
-                                                         [
-                                                             "Composite Risk Score (CRS)",
-                                                             "A combined score using residual risk, control gap and treatment-status components under the configured method."
-                                                         ],
-                                                         [
-                                                             "CRS Band",
-                                                             "The classification assigned to a CRS using configured thresholds."
-                                                         ],
-                                                         [
-                                                             "Residual Risk Score (RRS)",
-                                                             "The residual-risk component used in the CRS calculation."
-                                                         ],
-                                                         [
-                                                             "Treatment Status Factor (TSF)",
-                                                             "The treatment-related component used in the CRS calculation."
-                                                         ]
-                                                     ]
-                                        },
-                                        {
-                                            "type":  "paragraph",
-                                            "text":  "A matrix colour, CRS band and workflow status are different indicators. Read them according to their respective definitions."
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Audit Management",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "table",
-                                            "headers":  [
-                                                            "Term",
-                                                            "Meaning"
-                                                        ],
-                                            "rows":  [
-                                                         [
-                                                             "Audit",
-                                                             "An examination of information and evidence against defined criteria."
-                                                         ],
-                                                         [
-                                                             "Internal audit",
-                                                             "An audit conducted by or on behalf of the organisation for internal evaluation."
-                                                         ],
-                                                         [
-                                                             "External audit",
-                                                             "An audit conducted by an external party against agreed criteria."
-                                                         ],
-                                                         [
-                                                             "Audit scope",
-                                                             "The boundaries and subject matter included in an audit."
-                                                         ],
-                                                         [
-                                                             "Auditor",
-                                                             "A person assigned to examine information and evidence for an audit."
-                                                         ],
-                                                         [
-                                                             "Finding",
-                                                             "A recorded result, observation or issue arising from a review."
-                                                         ],
-                                                         [
-                                                             "Corrective action",
-                                                             "Work intended to address the cause of an identified problem."
-                                                         ],
-                                                         [
-                                                             "Activity history",
-                                                             "The history available for a particular record. Its contents depend on the record and feature."
-                                                         ],
-                                                         [
-                                                             "Audit trail",
-                                                             "A chronological record of relevant events or changes. This term does not establish that a single platform-wide export is available."
-                                                         ]
-                                                     ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Tasks and workflows",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "table",
-                                            "headers":  [
-                                                            "Term",
-                                                            "Meaning"
-                                                        ],
-                                            "rows":  [
-                                                         [
-                                                             "My Tasks",
-                                                             "The screen for workflow tasks available to the signed-in user, with Pending and Completed views."
-                                                         ],
-                                                         [
-                                                             "Task Board",
-                                                             "A workspace containing boards and tasks organised into status columns."
-                                                         ],
-                                                         [
-                                                             "Workflow template",
-                                                             "A configured sequence of steps used for a particular process."
-                                                         ],
-                                                         [
-                                                             "Workflow instance",
-                                                             "An individual execution of a workflow for a particular item."
-                                                         ],
-                                                         [
-                                                             "Workflow History",
-                                                             "The area for reviewing recorded workflow instances and their progress."
-                                                         ],
-                                                         [
-                                                             "Approval",
-                                                             "A decision recorded at an approval stage. Its effect depends on the workflow."
-                                                         ],
-                                                         [
-                                                             "Request Changes",
-                                                             "An action requesting correction or additional information through the applicable workflow."
-                                                         ],
-                                                         [
-                                                             "Escalation",
-                                                             "Referral for further attention or decision. Automatic escalation availability must be checked for the relevant process."
-                                                         ]
-                                                     ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Documents and policies",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "table",
-                                            "headers":  [
-                                                            "Term",
-                                                            "Meaning"
-                                                        ],
-                                            "rows":  [
-                                                         [
-                                                             "Document",
-                                                             "A file or page maintained in Document Management."
-                                                         ],
-                                                         [
-                                                             "Space",
-                                                             "A workspace used to organise document folders and pages."
-                                                         ],
-                                                         [
-                                                             "Policy",
-                                                             "A document setting out organisational rules, principles or expectations."
-                                                         ],
-                                                         [
-                                                             "Template",
-                                                             "Predefined content used as a starting point for a document."
-                                                         ],
-                                                         [
-                                                             "Draft",
-                                                             "Working content that has not reached the relevant publication or approval state."
-                                                         ],
-                                                         [
-                                                             "Version history",
-                                                             "The versions made available by the document’s history feature. Available actions may differ between page content and uploaded files."
-                                                         ],
-                                                         [
-                                                             "Publish",
-                                                             "A document action associated with creating a tagged version. Follow the applicable review and approval process."
-                                                         ],
-                                                         [
-                                                             "Document reference",
-                                                             "A recorded association with a document, such as a policy linked to a control."
-                                                         ]
-                                                     ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Third-Party Risk Management",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "table",
-                                            "headers":  [
-                                                            "Term",
-                                                            "Meaning"
-                                                        ],
-                                            "rows":  [
-                                                         [
-                                                             "Third party / Vendor",
-                                                             "An external organisation providing a product or service. DRisk uses vendor records to manage these relationships."
-                                                         ],
-                                                         [
-                                                             "Vendor Registry",
-                                                             "The list of recorded vendors, ownership, risk information and review dates."
-                                                         ],
-                                                         [
-                                                             "Vendor onboarding",
-                                                             "Recording and evaluating a vendor relationship. Registration alone does not establish approval."
-                                                         ],
-                                                         [
-                                                             "Data screening",
-                                                             "Initial questions about the vendor’s data processing and business exposure."
-                                                         ],
-                                                         [
-                                                             "Assessment questionnaire",
-                                                             "Questions used to record assessment responses. The term alone does not imply external email delivery."
-                                                         ],
-                                                         [
-                                                             "Inherent Risk Score (IRS)",
-                                                             "A score combining data access, criticality, integration access and sub-processor exposure inputs."
-                                                         ],
-                                                         [
-                                                             "Assessment Gap Score (AGS)",
-                                                             "A gap score derived from questionnaire and evidence components."
-                                                         ],
-                                                         [
-                                                             "Remediation Status Factor (RSF)",
-                                                             "A component based on remediation task statuses and applicable overdue settings."
-                                                         ],
-                                                         [
-                                                             "Vendor Risk Score (VRS)",
-                                                             "A weighted combination of IRS, AGS and RSF."
-                                                         ],
-                                                         [
-                                                             "Tier",
-                                                             "The vendor’s inherent-risk classification."
-                                                         ],
-                                                         [
-                                                             "VRS Band",
-                                                             "The classification associated with the overall VRS."
-                                                         ],
-                                                         [
-                                                             "Remediation task",
-                                                             "Follow-up work recorded to address an issue."
-                                                         ],
-                                                         [
-                                                             "Sub-processor",
-                                                             "Another organisation involved in processing data on behalf of a processor."
-                                                         ],
-                                                         [
-                                                             "DPA",
-                                                             "Data Processing Agreement or Addendum; use the exact title of the applicable document."
-                                                         ],
-                                                         [
-                                                             "Next Review Date",
-                                                             "The recorded date planned for the next vendor review."
-                                                         ]
-                                                     ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Integrations, reports and exports",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "table",
-                                            "headers":  [
-                                                            "Term",
-                                                            "Meaning"
-                                                        ],
-                                            "rows":  [
-                                                         [
-                                                             "Integration Provider",
-                                                             "An application listed in the provider catalogue. A listing does not establish that a working connection exists."
-                                                         ],
-                                                         [
-                                                             "Integration Connection",
-                                                             "A configured connection to an external application."
-                                                         ],
-                                                         [
-                                                             "Validation",
-                                                             "A connection check, separate from successful task synchronisation."
-                                                         ],
-                                                         [
-                                                             "Sync / Synchronisation",
-                                                             "Exchange of supported information between systems through the relevant integration action."
-                                                         ],
-                                                         [
-                                                             "Push / Pull",
-                                                             "Sending updates to another system / retrieving updates from it."
-                                                         ],
-                                                         [
-                                                             "External Task",
-                                                             "An external work-item reference recorded against a task, where available."
-                                                         ],
-                                                         [
-                                                             "Report template",
-                                                             "A predefined selection or layout of report sections."
-                                                         ],
-                                                         [
-                                                             "Document preview",
-                                                             "The on-screen report representation for review."
-                                                         ],
-                                                         [
-                                                             "Export",
-                                                             "Downloading information in a format supported by the relevant feature."
-                                                         ],
-                                                         [
-                                                             "Filter",
-                                                             "A condition used to narrow displayed information."
-                                                         ]
-                                                     ]
-                                        },
-                                        {
-                                            "type":  "heading",
-                                            "text":  "Related articles",
-                                            "level":  3
-                                        },
-                                        {
-                                            "type":  "bullet-list",
-                                            "items":  [
-                                                          "GS-01 — Welcome to DRisk",
-                                                          "GS-04 — Navigate the DRisk dashboard",
-                                                          "GS-06 — Overview of DRisk modules",
-                                                          "AD-01 — Understand users, roles and permissions",
-                                                          "RM-01 — How DRisk scores risk",
-                                                          "TP-04 — Understand vendor risk scores"
-                                                      ]
-                                        }
-                                    ]
-                     }
-                 ]
+  "id": "drisk-platform-terminology",
+  "slug": "drisk-platform-terminology",
+  "collectionId": "getting-started",
+  "type": "concept",
+  "title": "DRisk platform terminology",
+  "summary": "This article explains terms used in DRisk and the Help Centre.",
+  "keywords": [],
+  "status": "published",
+  "relatedArticleIds": [
+    "welcome-to-drisk",
+    "navigate-drisk-dashboard",
+    "overview-of-drisk-modules",
+    "understand-users-roles-permissions",
+    "how-drisk-scores-risk",
+    "understand-vendor-risk-scores"
+  ],
+  "contentOwner": "To be assigned",
+  "lastReviewedDate": null,
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This article explains terms used in DRisk and the Help Centre."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some terms describe general governance, risk and compliance concepts. Others are labels for particular DRisk screens or fields. The features and actions available to you depend on your organisation’s configuration and your assigned access."
+        }
+      ]
+    },
+    {
+      "id": "general-platform-terminology",
+      "title": "General platform terminology",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Organisation",
+              "The organisation whose information and activities you access in DRisk."
+            ],
+            [
+              "User",
+              "A person with an account providing access to DRisk."
+            ],
+            [
+              "Role",
+              "An access configuration associated with a user’s responsibilities. Check its assigned permissions rather than relying on its name alone."
+            ],
+            [
+              "Permission",
+              "An access rule governing whether a user can view information or perform an action."
+            ],
+            [
+              "Department",
+              "An organisational unit used to structure relevant records and responsibilities."
+            ],
+            [
+              "Module",
+              "A functional area, such as Compliance Management or Risk Management."
+            ],
+            [
+              "Dashboard",
+              "A summary view of selected information, measures or activities."
+            ],
+            [
+              "Record",
+              "Information maintained in DRisk, such as a risk, control, vendor or task."
+            ],
+            [
+              "Status",
+              "The recorded state of an item or activity. Its meaning depends on the relevant workflow."
+            ],
+            [
+              "Owner",
+              "The person recorded as responsible for an item."
+            ],
+            [
+              "Assignee",
+              "The person assigned to carry out a task or action."
+            ],
+            [
+              "Due date",
+              "The date by which an activity is expected to be completed."
+            ],
+            [
+              "Notification",
+              "A message about an assignment, event or required action."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frameworks-scoping-and-controls",
+      "title": "Frameworks, scoping and controls",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Compliance framework",
+              "A set of requirements or criteria used to organise a compliance programme."
+            ],
+            [
+              "Framework version",
+              "The edition or release of a framework recorded in DRisk."
+            ],
+            [
+              "Requirement",
+              "An obligation or criterion within a framework."
+            ],
+            [
+              "Compliance scope",
+              "The boundaries of the compliance activity, including relevant organisational areas and processes."
+            ],
+            [
+              "ISMS",
+              "Information Security Management System."
+            ],
+            [
+              "ISMS Scope",
+              "The DRisk area used to review and define scope information for the selected framework."
+            ],
+            [
+              "Control",
+              "A measure used to address a risk or compliance requirement."
+            ],
+            [
+              "Control library",
+              "A collection of controls available for use in the platform."
+            ],
+            [
+              "Customer-defined control",
+              "A control created to address the organisation’s particular needs."
+            ],
+            [
+              "Control owner",
+              "The person responsible for the control’s implementation, maintenance or review."
+            ],
+            [
+              "Control mapping",
+              "A recorded relationship between a control and a framework requirement."
+            ],
+            [
+              "Applicable / Not Applicable",
+              "An indication of whether an item is relevant to the defined scope. Follow the relevant procedure for recording the decision and supporting information."
+            ],
+            [
+              "Statement of Applicability (SoA)",
+              "A document recording control applicability and related information, including implementation and justification information where provided."
+            ],
+            [
+              "Compliance readiness",
+              "A view of recorded progress and gaps relevant to a compliance review. It is not a guarantee of certification or compliance."
+            ],
+            [
+              "Control Gap Score (CGS)",
+              "A score representing control gaps under the applicable scoring method."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "Information supporting the assessment of a control, requirement or activity."
+            ],
+            [
+              "Folderize",
+              "The evidence organisation and file-management feature referred to in the Help Centre."
+            ],
+            [
+              "Evidence link",
+              "A recorded association between supporting information and the relevant item."
+            ],
+            [
+              "Missing evidence",
+              "Expected supporting information that is absent or has not been associated with the relevant item."
+            ],
+            [
+              "Evidence coverage",
+              "A measure of evidence availability under the relevant calculation. It does not, by itself, establish evidence quality or control effectiveness."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "risk-management",
+      "title": "Risk Management",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Risk",
+              "An uncertain event or condition that could affect organisational objectives."
+            ],
+            [
+              "Risk Registry",
+              "The DRisk screen listing organisational risks and their available status and scoring information."
+            ],
+            [
+              "Risk register",
+              "The general term for a maintained record of risks."
+            ],
+            [
+              "Risk Bank",
+              "A collection of potential risk descriptions and associated information available in DRisk."
+            ],
+            [
+              "Likelihood",
+              "An assessment of how likely a risk event is to occur."
+            ],
+            [
+              "Impact",
+              "The assessed consequence of a risk event."
+            ],
+            [
+              "Inherent risk",
+              "Risk assessed before considering the effects of relevant controls or treatment."
+            ],
+            [
+              "Residual risk",
+              "Risk remaining after the effects of relevant controls or treatment are considered."
+            ],
+            [
+              "Risk treatment",
+              "The selected approach to managing a risk. The treatment form provides Avoid, Accept, Transfer and Control options."
+            ],
+            [
+              "Action-plan item",
+              "An individual action recorded within a risk treatment plan."
+            ],
+            [
+              "Weightage",
+              "The contribution assigned to an item within a weighted calculation or action plan."
+            ],
+            [
+              "Risk owner",
+              "The person responsible for overseeing a risk."
+            ],
+            [
+              "Risk Matrix",
+              "The view opened through View Matrix, arranged by risk likelihood and business impact."
+            ],
+            [
+              "CIA Impact",
+              "Indicators for Confidentiality, Integrity and Availability."
+            ],
+            [
+              "Composite Risk Score (CRS)",
+              "A combined score using residual risk, control gap and treatment-status components under the configured method."
+            ],
+            [
+              "CRS Band",
+              "The classification assigned to a CRS using configured thresholds."
+            ],
+            [
+              "Residual Risk Score (RRS)",
+              "The residual-risk component used in the CRS calculation."
+            ],
+            [
+              "Treatment Status Factor (TSF)",
+              "The treatment-related component used in the CRS calculation."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A matrix colour, CRS band and workflow status are different indicators. Read them according to their respective definitions."
+        }
+      ]
+    },
+    {
+      "id": "audit-management",
+      "title": "Audit Management",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Audit",
+              "An examination of information and evidence against defined criteria."
+            ],
+            [
+              "Internal audit",
+              "An audit conducted by or on behalf of the organisation for internal evaluation."
+            ],
+            [
+              "External audit",
+              "An audit conducted by an external party against agreed criteria."
+            ],
+            [
+              "Audit scope",
+              "The boundaries and subject matter included in an audit."
+            ],
+            [
+              "Auditor",
+              "A person assigned to examine information and evidence for an audit."
+            ],
+            [
+              "Finding",
+              "A recorded result, observation or issue arising from a review."
+            ],
+            [
+              "Corrective action",
+              "Work intended to address the cause of an identified problem."
+            ],
+            [
+              "Activity history",
+              "The history available for a particular record. Its contents depend on the record and feature."
+            ],
+            [
+              "Audit trail",
+              "A chronological record of relevant events or changes. This term does not establish that a single platform-wide export is available."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tasks-and-workflows",
+      "title": "Tasks and workflows",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "My Tasks",
+              "The screen for workflow tasks available to the signed-in user, with Pending and Completed views."
+            ],
+            [
+              "Task Board",
+              "A workspace containing boards and tasks organised into status columns."
+            ],
+            [
+              "Workflow template",
+              "A configured sequence of steps used for a particular process."
+            ],
+            [
+              "Workflow instance",
+              "An individual execution of a workflow for a particular item."
+            ],
+            [
+              "Workflow History",
+              "The area for reviewing recorded workflow instances and their progress."
+            ],
+            [
+              "Approval",
+              "A decision recorded at an approval stage. Its effect depends on the workflow."
+            ],
+            [
+              "Request Changes",
+              "An action requesting correction or additional information through the applicable workflow."
+            ],
+            [
+              "Escalation",
+              "Referral for further attention or decision. Automatic escalation availability must be checked for the relevant process."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "documents-and-policies",
+      "title": "Documents and policies",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Document",
+              "A file or page maintained in Document Management."
+            ],
+            [
+              "Space",
+              "A workspace used to organise document folders and pages."
+            ],
+            [
+              "Policy",
+              "A document setting out organisational rules, principles or expectations."
+            ],
+            [
+              "Template",
+              "Predefined content used as a starting point for a document."
+            ],
+            [
+              "Draft",
+              "Working content that has not reached the relevant publication or approval state."
+            ],
+            [
+              "Version history",
+              "The versions made available by the document’s history feature. Available actions may differ between page content and uploaded files."
+            ],
+            [
+              "Publish",
+              "A document action associated with creating a tagged version. Follow the applicable review and approval process."
+            ],
+            [
+              "Document reference",
+              "A recorded association with a document, such as a policy linked to a control."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "third-party-risk-management",
+      "title": "Third-Party Risk Management",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Third party / Vendor",
+              "An external organisation providing a product or service. DRisk uses vendor records to manage these relationships."
+            ],
+            [
+              "Vendor Registry",
+              "The list of recorded vendors, ownership, risk information and review dates."
+            ],
+            [
+              "Vendor onboarding",
+              "Recording and evaluating a vendor relationship. Registration alone does not establish approval."
+            ],
+            [
+              "Data screening",
+              "Initial questions about the vendor’s data processing and business exposure."
+            ],
+            [
+              "Assessment questionnaire",
+              "Questions used to record assessment responses. The term alone does not imply external email delivery."
+            ],
+            [
+              "Inherent Risk Score (IRS)",
+              "A score combining data access, criticality, integration access and sub-processor exposure inputs."
+            ],
+            [
+              "Assessment Gap Score (AGS)",
+              "A gap score derived from questionnaire and evidence components."
+            ],
+            [
+              "Remediation Status Factor (RSF)",
+              "A component based on remediation task statuses and applicable overdue settings."
+            ],
+            [
+              "Vendor Risk Score (VRS)",
+              "A weighted combination of IRS, AGS and RSF."
+            ],
+            [
+              "Tier",
+              "The vendor’s inherent-risk classification."
+            ],
+            [
+              "VRS Band",
+              "The classification associated with the overall VRS."
+            ],
+            [
+              "Remediation task",
+              "Follow-up work recorded to address an issue."
+            ],
+            [
+              "Sub-processor",
+              "Another organisation involved in processing data on behalf of a processor."
+            ],
+            [
+              "DPA",
+              "Data Processing Agreement or Addendum; use the exact title of the applicable document."
+            ],
+            [
+              "Next Review Date",
+              "The recorded date planned for the next vendor review."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "integrations-reports-and-exports",
+      "title": "Integrations, reports and exports",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Integration Provider",
+              "An application listed in the provider catalogue. A listing does not establish that a working connection exists."
+            ],
+            [
+              "Integration Connection",
+              "A configured connection to an external application."
+            ],
+            [
+              "Validation",
+              "A connection check, separate from successful task synchronisation."
+            ],
+            [
+              "Sync / Synchronisation",
+              "Exchange of supported information between systems through the relevant integration action."
+            ],
+            [
+              "Push / Pull",
+              "Sending updates to another system / retrieving updates from it."
+            ],
+            [
+              "External Task",
+              "An external work-item reference recorded against a task, where available."
+            ],
+            [
+              "Report template",
+              "A predefined selection or layout of report sections."
+            ],
+            [
+              "Document preview",
+              "The on-screen report representation for review."
+            ],
+            [
+              "Export",
+              "Downloading information in a format supported by the relevant feature."
+            ],
+            [
+              "Filter",
+              "A condition used to narrow displayed information."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
 }
